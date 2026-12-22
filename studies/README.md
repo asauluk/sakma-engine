@@ -4,7 +4,7 @@
 |---|---|---|
 | `engine/` | What makes a fog chess engine play better? | `PLAN.md`: every pass rule and result |
 | `risk/` | How much risk should it take? | `RESULTS.md`, then `PLAN.md` and `PRIOR_WORK.md` |
-| `stale-alarm/` | Can the engine tell when its guesses are out of date? | `RESULTS.md`, then `look/RESULTS.md` |
+| `stale-alarm/` | Can the engine tell when its guesses are out of date? | `RESULTS.md`, `look/RESULTS.md`, then `repeat/RESULTS.md` |
 | `castling/` | When should you castle? | `CASTLING.md` |
 | `art-of-war/` | Which of Sun Tzu's ideas can a chess game test? | `CROSSWALK.md`, then `STEP2.md` |
 

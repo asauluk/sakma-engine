@@ -1,0 +1,17 @@
+known_old  never looks  by 50 0.030 [0.01, 0.08] by 100 0.081 [0.04, 0.18] median 101 | checks 0.67 said 0.78 right 0.74 | all turns said 0.83 right 0.82 | score 0.556 | results alarm by 50 0.03 by 100 0.08
+known_old  looks 0.15   by 50 0.013 [0.0, 0.03] by 100 0.034 [0.01, 0.08] median 101 | checks 1.16 said 0.77 right 0.75 | all turns said 0.84 right 0.83 | score 0.529 | results alarm by 50 0.06 by 100 0.16
+past       never looks  by 50 0.846 [0.72, 0.93] by 100 0.995 [0.97, 1.0] median 29 | checks 0.51 said 0.74 right 0.35 | all turns said 0.83 right 0.46 | score 0.500 | results alarm by 50 0.11 by 100 0.29
+past       looks 0.15   by 50 0.998 [0.99, 1.0] by 100 1.000 [1.0, 1.0] median 17 | checks 0.95 said 0.73 right 0.28 | all turns said 0.83 right 0.49 | score 0.498 | results alarm by 50 0.12 by 100 0.30
+nomove7    never looks  by 50 0.005 [0.0, 0.02] by 100 0.016 [0.0, 0.05] median 101 | checks 0.43 said 0.76 right 0.72 | all turns said 0.77 right 0.64 | score 0.456 | results alarm by 50 0.06 by 100 0.15
+nomove7    looks 0.15   by 50 0.013 [0.0, 0.04] by 100 0.039 [0.01, 0.1] median 101 | checks 0.82 said 0.73 right 0.68 | all turns said 0.78 right 0.67 | score 0.481 | results alarm by 50 0.04 by 100 0.09
+long       never looks  by 50 0.067 [0.02, 0.15] by 100 0.188 [0.06, 0.36] median 101 | checks 0.31 said 0.69 right 0.48 | all turns said 0.76 right 0.55 | score 0.465 | results alarm by 50 0.04 by 100 0.12
+long       looks 0.15   by 50 0.312 [0.18, 0.46] by 100 0.660 [0.45, 0.83] median 74 | checks 0.64 said 0.66 right 0.43 | all turns said 0.76 right 0.55 | score 0.471 | results alarm by 50 0.04 by 100 0.10
+walker     never looks  by 50 0.018 [0.0, 0.05] by 100 0.052 [0.01, 0.12] median 101 | checks 0.40 said 0.70 right 0.62 | all turns said 0.77 right 0.59 | score 0.550 | results alarm by 50 0.00 by 100 0.01
+walker     looks 0.15   by 50 0.023 [0.0, 0.08] by 100 0.068 [0.02, 0.17] median 101 | checks 0.64 said 0.69 right 0.60 | all turns said 0.78 right 0.61 | score 0.503 | results alarm by 50 0.02 by 100 0.04
+known_new  never looks  by 50 0.018 [0.0, 0.05] by 100 0.044 [0.01, 0.11] median 101 | checks 0.41 said 0.71 right 0.64 | all turns said 0.75 right 0.73 | score 0.500 | results alarm by 50 0.02 by 100 0.05
+known_new  looks 0.15   by 50 0.037 [0.01, 0.07] by 100 0.087 [0.04, 0.14] median 101 | checks 0.83 said 0.69 right 0.64 | all turns said 0.76 right 0.73 | score 0.494 | results alarm by 50 0.02 by 100 0.06
+R1 True
+R2 False
+R3 False
+R4a True ratio 0.54 diff [-22.5 -15.3  -9.6] | R4b True diff [-29.1 -18.8 -10.7] waits reset 36.2 17.0 | R4c True 0.087 | R4d True price 0.4944 [0.4831 0.5056]
+R4 True

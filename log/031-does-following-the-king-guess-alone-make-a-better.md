@@ -3,7 +3,7 @@ title: Does following the king guess alone make a better alarm?
 date: 2026-12-22
 study: stale-alarm
 verdict: mixed
-short: Caught the known failure in 93% of runs, missed a second kind
+short: 93% on the failure it was built on, 85% in the repeat (032)
 ---
 # Does following the king guess alone make a better alarm?
 
@@ -17,6 +17,6 @@ short: Caught the known failure in 93% of runs, missed a second kind
 
 **What it misses.** An opponent that stopped following the opening rule: caught in 4% of runs. The engine was too sure overall, but about right on the squares it could check.
 
-**Limit.** The alarm was designed around the one failure it catches. Looking on purpose needs a repeat on new seeds and is not switched on.
+**Limit.** The alarm was designed around the one failure it catches. The repeat is [032](032-does-the-king-guess-alarm-hold-up-on-new-games.md): the catch rate was 85%, and it did not carry over to new opponents.
 
 **Files.** `studies/stale-alarm/look/RESULTS.md`
