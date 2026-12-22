@@ -1,0 +1,200 @@
+# refs | label F fits, G fits only in fog, N does not fit | zugzwang S supports, C conflicts, - neither | idea | chess rule or concept | measures | note
+1.1-2|N|-|War is serious; study it|None||States importance, prescribes nothing
+1.3-4|N|-|Five factors to weigh|None||A heading
+1.5-6|N|-|People follow the ruler without fear|None||Pieces always obey, so there is nothing to vary
+1.7|N|-|Weather and seasons|None||The board has no weather
+1.8|N|-|What the ground is: distances, open ground, narrow passes|None||A definition. The advice about ground is in chapter 10
+1.9|N|-|Virtues of a commander|None||Character of the player, not visible in a position
+1.10|N|-|Organisation, ranks, supply|None||No supply or chain of command
+1.11|N|-|Know the five factors|None||A heading
+1.12,14|F|-|Compare both sides point by point to forecast the winner|Position evaluation|ALL|This is step 2 itself: fit the winner from the differences
+1.13|N|-|Seven comparisons: rulers, generals, discipline, training, rewards|None||Mostly about people. Only the strength of the two sides fits, and 6.24 covers it
+1.15|N|-|Keep the general who takes advice|None||About employment
+1.16-17|N|-|Adapt the plan to circumstances|None||True, but too general to count
+1.18-19|G|-|Hide your strength and your distance|Ordinary chess shows the whole board to both sides|THEIRDOUBT, UNSEEN|
+1.20|F|-|Offer bait, then strike|Sacrifice, decoy|BAIT|Feigned disorder works only in fog
+1.21|F|-|Prepare against a secure enemy, evade a stronger one|Avoid trades when behind in material|TRADES, KING|
+1.22|N|-|Irritate a hot-tempered enemy|None||FIDE 11.5 also bans annoying the opponent
+1.23|F|S|Give him no rest; separate his forces|Initiative (Capablanca 20); cutting off pieces (Capablanca 24)|FORCING, CUTOFF|
+1.24|F|-|Attack where he is unprepared|Undefended pieces|LOOSE, UNSEEN|The surprise half needs fog
+1.25|G|-|Do not reveal the plan beforehand|Hidden pieces|THEIRDOUBT|
+1.26|F|-|More calculation wins|Search depth|DEPTH|Already checked: one move deeper scored 82 to 88%
+2.1|N|-|The daily cost of an army|None||Pieces cost nothing to keep
+2.2-4|N|C|Long campaigns dull the army and drain the state|None||Pieces do not tire. A long squeeze costs nothing by itself
+2.5-6,19|F|C|Finish quickly; long wars help nobody|Trade down once clearly ahead (Chess strategy, Wikipedia); draw limits (FIDE 9.3, 9.6.2)|TRADES, CONVERT|Only the draw limits and new mistakes punish delay. Patience is allowed in chess
+2.7|N|-|Know the evils of war|None||
+2.8|N|-|Do not levy troops twice|None||No reinforcements
+2.9,15|N|-|Live off the enemy's supplies|Captured men leave the board (FIDE 3.1.1)||Would fit the trophy chess variant
+2.10-14|N|-|War impoverishes the people|None||
+2.16|N|-|Anger and rewards drive soldiers|None||
+2.17-18|N|-|Add captured troops to your own|Captured men leave the board (FIDE 3.1.1)||Would fit the trophy chess variant
+2.20|N|-|The general holds the nation's fate|None||
+3.1|N|-|Better to take the enemy whole than to destroy him|None||Captured or untouched, enemy men are worth nothing extra to the winner
+3.2,6-7|F|S|Break his resistance without fighting|Zugzwang, domination, resignation (FIDE 5.1.2)|SAFEMOVES, PASSTEST|Also count wins with few captures. Closest line to the squeeze style
+3.3|F|S|Best: spoil his plan. Then: keep his forces apart. Then: fight. Worst: siege|Prevention, cutting off pieces, exchanges, storming a castled king|SAFEMOVES, CUTOFF, TRADES, CROWD|A ranking that can be tested directly
+3.4-5|F|C|Sieges are slow, and storming in anger loses a third of the men|Storming a well-guarded king|CROWD, KING|A long blockade is a kind of siege, so a slow squeeze needs its own evidence
+3.8|F|-|Ten to one surround, five to one attack, two to one divide|Local majority|CROWD|The ratios themselves can be fitted
+3.9-10|F|-|Do not fight when weaker|Trade when ahead, not when behind|TRADES|Chess Strategy (Wikipedia) says the same
+3.11|N|-|The general is the state's bulwark|None||
+3.12-16|N|-|A ruler who meddles ruins the army|Outside advice is banned (FIDE 11.3.1)||The rules remove the problem
+3.17|F|-|Five essentials: when to fight, handling any odds, unity, readiness, no meddling|Trading choice and readiness only|TRADES, DEVELOP|Unity and meddling do not fit
+3.18|F|-|Know the enemy and yourself|Studying an opponent's habits; in fog, also his hidden pieces|HABIT, OURDOUBT|In fog, knowing an opponent's habits was worth +7 points, but -8 when the habits changed
+4.1-3|F|S|First be unbeatable, then wait for the enemy's opening|King safety first|KING, LOOSE|The safety half scored 57.4% in fog against the plain engine. Sun Tzu waits for the opening; zugzwang manufactures it
+4.4|N|-|Knowing how to win is not winning|None||
+4.5-6,15|F|S|Attack only once you are already stronger|Build the advantage first, then attack|CROWD|Compare attacks begun with and without a local majority
+4.7|G|-|Hide completely in defence, strike from nowhere in attack|Hidden pieces|THEIRDOUBT, UNSEEN|
+4.8-12|N|-|Great victories look easy and earn no fame|None||About reputation
+4.13|F|-|Win by making no mistakes|Avoiding blunders|ERRORS|Nearly circular: a mistake is defined as what loses. Control only
+4.14|F|-|Stand where you cannot lose, and do not miss the moment|King safety, then taking chances offered|KING, TAKEN|
+4.16|N|-|Cultivate moral law and discipline|None||
+4.17-18|N|-|Measure, estimate, calculate, weigh, win|None||A list of steps. 1.12 and 6.24 carry the usable part
+4.19-20|N|-|A winning army is like a flood|None||An image
+5.1-2|N|-|Command many as you command few|None||
+5.3,5,10-11|F|-|Engage directly, win indirectly; combine the two|A threat on one side, the blow on the other (Capablanca 22)|TWOFRONT|
+5.6-9|N|-|Notes, colours and tastes combine without end|None||Images
+5.4|F|-|Strike weakness with strength|Undefended pieces, local majority|LOOSE, CROWD|
+5.12,22-23|N|-|Momentum like torrents and rolling stones|None||Images. Pieces carry no momentum from move to move
+5.13-14|F|-|Store force, then release it at the right moment|Bring all pieces, then strike together (Capablanca 19)|CROWD, FORCING|Count men aimed at the target when the first blow lands
+5.15|N|-|A bent crossbow and its trigger|None||An image of 5.13
+5.16|N|-|Apparent chaos can be ordered|None||
+5.17-18|G|-|Fake disorder, fear and weakness|Hidden defenders|THEIRDOUBT, BAIT|In ordinary chess the strength is on view
+5.19-20|F|-|Sacrifice something so he snatches at it, then ambush him|Decoy sacrifice|BAIT|
+5.21|F|-|Rely on combined force, not single heroes|Pieces working together (Capablanca 19)|COVER, CROWD|
+6.1|F|-|Be first on the field|Development|DEVELOP|
+6.2|F|S|Impose your will; do not accept his|Initiative (Capablanca 20)|FORCING, SAFEMOVES|
+6.3|F|S|Draw him with gain, bar him with harm|Bait; taking squares away|BAIT, SAFEMOVES|
+6.4|F|S|If he sits quietly, force him to move|No passing: players must alternate moves (FIDE 1.2-1.3)|PASSTEST, FORCING|The clearest zugzwang line in the book
+6.5|F|S|Appear where he must rush to defend|Threats that force a reply|FORCING, TWOFRONT|
+6.6|F|-|March where the enemy is not|Moving through unattacked squares|SAFEMOVES|
+6.7|F|-|Attack the undefended, hold the unattackable|Undefended pieces, king safety|LOOSE, KING|
+6.8|G|-|He does not know what to defend or attack|Hidden pieces|THEIRDOUBT|
+6.9|G|-|Be invisible, hold his fate|Hidden pieces|THEIRDOUBT|
+6.10|F|-|Advance on weak points; retreat faster than pursuit|Undefended pieces|LOOSE|
+6.11|F|S|Attack what he must relieve and he has to fight|Forcing threats|FORCING, TWOFRONT|
+6.12|N|-|Put him off with something odd|None||No chess counterpart that can be counted
+6.13|G|-|See him while staying unseen|Difference in sight|OURDOUBT, THEIRDOUBT|
+6.14-15|F|-|One whole against his separate parts|Local majority|CROWD, CUTOFF|
+6.16|G|S|Hide where you will strike, so he must guard everywhere|Hidden pieces; overworked defenders|THEIRDOUBT, STRETCHED, TWOFRONT|
+6.17-18|F|S|Many possible targets make him weak everywhere|Threat held in hand (Capablanca 22); overworked defenders|STRETCHED, TWOFRONT|Hiding the target adds more in fog
+6.19-20|G|-|Knowing place and time lets you concentrate|Hidden pieces|OURDOUBT|
+6.21|N|-|The larger army of Yueh will not win by numbers|None||A claim about one enemy
+6.22|F|S|Keep a larger army from fighting|Pieces cut off (Capablanca 24)|CUTOFF|
+6.23|G|-|Provoke him to reveal himself|Threaten, then read the reply|OURDOUBT|Tested, did not pass: replies to threats told our network less than ordinary replies
+6.24|F|-|Compare armies: where is strength ample or lacking|Position evaluation|ALL|The same test as 1.12-14
+6.25|G|-|Conceal your dispositions|Hidden pieces|THEIRDOUBT|
+6.26-27|N|-|Few see the strategy behind the win|None||
+6.28|F|-|Do not repeat the winning trick|Predictability|HABIT|
+6.29|N|-|Water runs downhill|None||An image of 6.30
+6.30|F|-|Avoid strength, strike weakness|Undefended pieces|LOOSE|
+6.31,33|F|-|Adapt to the opponent you face|Learning an opponent's habits|HABIT|
+6.32|N|-|War, like water, keeps no constant shape|None||An image
+6.34|N|-|Seasons and elements change|None||
+7.1|N|-|The general is commissioned|None||
+7.2|F|-|Bring the army into order before manoeuvring|Development|DEVELOP|
+7.3-4,22|F|S|Take the long way, lure him aside, arrive first|Threaten one side, shift to the other (Capablanca 22)|TWOFRONT|
+7.5|N|-|An undisciplined army is dangerous to manoeuvre|None||
+7.6-7|F|-|Rushing strings out the army|Attacking before development; unsupported advances|DEVELOP, STRANDED|The book also praises speed (11.19), so the two can be played against each other
+7.8-10|N|-|How much of the army arrives after each length of march|None||No marching losses on a board
+7.11|N|-|An army without supplies is lost|None||
+7.12-14|N|-|Know allies' plans, the country, local guides|None||Two players, and the board is known
+7.15|G|-|Practise deception|Hidden pieces|THEIRDOUBT|
+7.16|N|-|Concentrate or divide as circumstances require|None||Too general to count
+7.17-18|N|-|Fast as wind, still as a mountain|None||Images
+7.19|G|-|Plans dark as night, blows like thunder|Hidden pieces|THEIRDOUBT, UNSEEN|
+7.20|N|-|Share the plunder|None||
+7.21|F|-|Think before you move|Search depth|DEPTH|
+7.23-26|N|-|Drums and banners to signal|None||
+7.27-30|N|-|Read and use the army's mood|None||No morale
+7.31|N|-|Rest while he toils|None||Pieces do not tire
+7.32|F|-|Leave a well-ordered enemy alone|Do not storm a well-guarded king|CROWD, KING|
+7.33|N|-|Do not fight uphill|None||The board is flat
+7.34-35|F|-|Do not chase fake retreats or swallow bait|Declining a poisoned capture|POISON|The keen-temper and going-home parts do not fit
+7.36|F|C|Leave a surrounded enemy an outlet|Stalemate is a draw (FIDE 5.2.1)|EXITS, PASSTEST|Tried in fog on the king's exits: leaving one false way out scored 50.4%, no real difference
+7.37|N|-|Closing line|None||
+8.1|N|-|The general gathers the army|None||
+8.2|F|-|Leave isolated positions; use cunning when hemmed in; fight when desperate|Stranded and trapped pieces; complicate when losing|STRANDED, CUTOFF, TRADES|Camping and allies do not fit
+8.3|F|-|Some fights must be refused|Declining a poisoned capture|POISON|
+8.4-6|N|-|Vary your tactics|None||Too general to count
+8.7-9|N|-|Weigh gain and harm together|None||Too general to count
+8.10|F|S|Hurt him, keep him busy, lure him|Forcing threats, bait|FORCING, BAIT|
+8.11|F|-|Rely on being ready, not on his staying away|King safety, guarded pieces|KING, COVER|Matters more in fog, where no check is announced
+8.12-14|N|-|Five faults of a general|None||Traits of a person, not of a position
+9.1-3|N|-|Mountains and rivers|None||
+9.4-5|N|-|Strike when half his army has crossed|None||No rivers. Punishing slow development is already counted in 6.1
+9.6-16|N|-|Marshes, high ground, health of the camp|None||
+9.17|G|-|Search nearby cover for ambushers|Unseen squares that can reach our king|SCOUT|
+9.18|N|-|A quiet enemy nearby trusts his position|None||
+9.19-20|F|-|An easy target is a bait|Declining a poisoned capture|POISON|
+9.21|G|-|Read hidden movement from small signs|Guessing hidden pieces from what is visible|OURDOUBT|The principle fits, not the trees. Our network does this and scored 86% against random guessing
+9.22-23,25|N|-|Birds, dust and chariots as signs|None||The signs themselves have no match. 9.21 carries the principle
+9.24,26-30|N|-|Reading words, thirst and hunger|None||
+9.31|G|-|If he ignores a gain, something is wrong with him|A capture not taken|OURDOUBT|In fog it can mean that he does not see it
+9.32-39|N|-|Reading noise, anger, envoys|None||
+9.40|F|-|With equal numbers, concentrate and watch|Local majority|CROWD|
+9.41|N|-|Do not despise the enemy|None||
+9.42-45|N|-|Discipline and kindness|None||
+10.1|N|-|Six kinds of ground|None||A heading
+10.2|N|-|What accessible ground is|None||A definition
+10.3|F|-|Take the best open ground first|Open files and centre (Capablanca on the centre)|KEY|Supply lines do not fit
+10.4-5|F|-|Ground easy to leave and hard to regain|One-way moves: pawns never go back (FIDE 3.7), castling rights lost (3.8.2.1)|ONEWAY|
+10.6-7|F|S|Neither side gains by moving first, so draw back and let him come|Mutual zugzwang; the waiting move|PASSTEST|Sun Tzu's army can wait. In chess someone must move
+10.8-9|F|-|Hold the pass first; attack it only if weakly held|Open files and entry squares|KEY, CROWD|
+10.10-11|N|-|Hold the heights|None||The board has no height, and 10.8 covers the idea
+10.12|N|-|Do not fight far from home|None||
+10.13-14|N|-|Six ways an army fails|None||A heading
+10.15,19|F|-|Weak against strong ends in rout|Local majority|CROWD|
+10.16-18|N|-|Weak or angry officers|None||
+10.20-22|N|-|Study these things|None||
+10.23-24|N|-|Fight for the result, not for orders or fame|None||
+10.25-26|N|-|Treat soldiers as sons, but firmly|None||
+10.27-29|F|-|Check three things: our readiness, his weakness, the ground|Attack readiness|CROWD, LOOSE, KING|Test all three together against each alone
+10.30|N|-|The experienced are never lost|None||
+10.31|F|-|Know enemy, self, heaven and earth|Studying an opponent's habits; in fog, also his hidden pieces|HABIT, OURDOUBT|Repeats 3.18
+11.1-3|N|-|Nine kinds of ground; home and shallow ground|None||Rests on soldiers wanting to go home
+11.4|F|-|Ground valuable to both sides|Contested key squares|KEY|
+11.5-6|N|-|Open ground and crossroads|None||Crossroads concern allies
+11.7|N|-|What serious ground is|None||A definition
+11.8|N|-|Hard country|None||
+11.9,45|F|-|Hemmed-in ground, where a few can crush many|Trapped pieces|CUTOFF|
+11.10|F|S|Ground where only fighting at once saves you|Every quiet move loses|PASSTEST|
+11.11|F|-|Do not attack contested ground head-on|Contested key squares|KEY|Only the contentious-ground clause fits
+11.12-13|N|-|Allies, plunder, marching|None||
+11.14|F|-|Cunning when hemmed in, fight when desperate|Complicate when losing|TRADES|
+11.15|F|S|Split front from rear so they cannot help each other|Cut lines between pieces|CUTOFF, STRETCHED|
+11.16|N|-|Keep a united enemy in disorder|None||No disorder on a board
+11.17|N|S|Move if it helps, otherwise stand still|No passing (FIDE 1.2-1.3)||Chess forbids standing still. That ban is what makes zugzwang possible
+11.18,66|F|S|Seize what he holds dear and he will obey|Threat to queen or king|FORCING|
+11.19|F|C|Speed: use his unreadiness, strike unguarded spots|Development lead, undefended pieces|DEVELOP, LOOSE, UNSEEN|Favours an early strike over a slow squeeze
+11.20-22|N|-|Deep invasion binds the army; feed it|None||
+11.23-24,26,28|N|C|Trapped soldiers fight hardest|None||Pieces have no courage. A trapped piece is only weaker
+11.25,27|N|-|Soldiers in danger need no orders; they are not rich|None||
+11.29|F|-|Strike the head and the tail answers|Pieces guarding each other, recapture|COVER|
+11.30|N|-|Enemies in one boat help each other|None||An image of 11.29
+11.31-36|N|-|Courage, order, secrecy from your own men|None||
+11.37|G|-|Change plans so he cannot predict you|Hidden pieces, predictability|THEIRDOUBT, HABIT|
+11.38-44|N|-|Burn the boats; depth binds the army|None||Morale
+11.46-50|N|-|Orders for each kind of ground|None||Morale, supply and allies
+11.51|N|C|The surrounded resist stubbornly|None||Same reason as 11.23-28
+11.52-53|N|-|Allies and local guides|None||
+11.54|F|S|Keep a strong enemy from concentrating|Cutting off pieces (Capablanca 24)|CUTOFF|Allies do not fit
+11.55-57|N|-|Allies, rewards, orders|None||
+11.58-59|N|C|Put the army in mortal danger and it survives|None||Same reason as 11.23-28
+11.60|N|-|Go along with the enemy's purpose|None||
+11.61|F|S|Keep pressing the flank and you kill the commander|Lasting pressure on the king|KING, EXITS|
+11.62-64|N|-|Cunning, sealed borders, stern councils|None||
+11.65|F|-|If he leaves a door open, rush in|Taking the chance offered|TAKEN|
+11.67|N|-|Follow the rules until the decisive battle|None||
+11.68|F|S|Coy at first, then too fast to stop|Safety first, then forcing moves|KING, FORCING|Checks the order of events, like 4.1-3
+12.1-14|N|-|Fire, wind and water|None||
+12.15-16|N|-|Follow through and plan ahead|None||Too general to count
+12.17,19|N|S|Move only for advantage, otherwise stay put|No passing (FIDE 1.2-1.3)||The same clash as 11.17
+12.18,20-22|N|-|Do not fight from anger|None||
+13.1|N|-|The cost of armies|None||
+13.2,4,27|G|-|Knowledge of the enemy is worth its price|Scouting|OURDOUBT, SCOUT|Measured in fog: his king's half of the board was worth about 3.5 points, its square about 10, before scouting costs
+13.3|N|-|Who neglects this is no leader|None||
+13.5-6|G|-|Knowledge comes only from men, not from calculation|Seeing against guessing|OURDOUBT, SCOUT|Our results disagree in part: calculated guesses beat random ones 86% of the time
+13.7-12|N|-|Kinds of spies|None||No agents or defectors
+13.13|G|-|The spy who comes back with news|A scout that survives|SCOUT|
+13.14-19|N|-|Paying and punishing spies|None||
+13.20|G|-|Before striking a leader, learn who guards him|Finding the hidden king and its defenders|OURDOUBT, SCOUT|
+13.21-26|N|-|Turning enemy spies; history|None||

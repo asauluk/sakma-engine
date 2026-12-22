@@ -1,0 +1,24 @@
+develop         gain   0.43 [  0.12   0.73] bits/1000 games  effect +0.56 points/100 games per step  PASS
+key_centre      gain   0.29 [  0.04   0.54] bits/1000 games  effect +0.48 points/100 games per step  -
+cutoff_own      gain   0.27 [  0.04   0.49] bits/1000 games  effect -0.66 points/100 games per step  PASS
+safemoves       gain   0.25 [  0.02   0.48] bits/1000 games  effect +0.60 points/100 games per step  PASS
+forcing         gain   0.21 [ -0.04   0.45] bits/1000 games  effect +0.42 points/100 games per step  -
+loose_own       gain   0.13 [ -0.04   0.30] bits/1000 games  effect -0.38 points/100 games per step  -
+taken           gain   0.11 [ -0.07   0.28] bits/1000 games  effect +0.30 points/100 games per step  -
+bait_paid       gain   0.07 [ -0.06   0.21] bits/1000 games  effect -0.26 points/100 games per step  -
+exits_open      gain   0.07 [ -0.05   0.19] bits/1000 games  effect +0.22 points/100 games per step  -
+key_files       gain   0.06 [ -0.06   0.17] bits/1000 games  effect +0.20 points/100 games per step  -
+king_ringhits   gain   0.05 [ -0.06   0.15] bits/1000 games  effect -0.22 points/100 games per step  -
+crowd_king      gain   0.04 [ -0.06   0.15] bits/1000 games  effect +0.20 points/100 games per step  -
+trades          gain   0.01 [ -0.05   0.07] bits/1000 games  effect +0.12 points/100 games per step  -
+cover           gain   0.01 [ -0.06   0.08] bits/1000 games  effect +0.12 points/100 games per step  -
+king_castled    gain   0.01 [ -0.05   0.07] bits/1000 games  effect +0.09 points/100 games per step  -
+king_openfiles  gain   0.00 [ -0.08   0.08] bits/1000 games  effect -0.15 points/100 games per step  -
+crowd_fights    gain  -0.00 [ -0.05   0.05] bits/1000 games  effect +0.08 points/100 games per step  -
+poisoned        gain  -0.00 [ -0.04   0.03] bits/1000 games  effect +0.07 points/100 games per step  -
+stretched       gain  -0.01 [ -0.04   0.02] bits/1000 games  effect -0.03 points/100 games per step  -
+switch          gain  -0.01 [ -0.07   0.06] bits/1000 games  effect +0.11 points/100 games per step  -
+oneway          gain  -0.01 [ -0.04   0.01] bits/1000 games  effect -0.01 points/100 games per step  -
+stranded        gain  -0.01 [ -0.08   0.05] bits/1000 games  effect -0.03 points/100 games per step  -
+twofront        gain  -0.02 [ -0.06   0.03] bits/1000 games  effect +0.08 points/100 games per step  -
+on their own feet: []

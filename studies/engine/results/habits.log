@@ -1,0 +1,12 @@
+games 63.65479516983032 41965
+epoch 0 train 0.3808 held-out 0.3707 6s
+epoch 1 train 0.3588 held-out 0.3666 10s
+epoch 2 train 0.3484 held-out 0.3634 15s
+epoch 3 train 0.3428 held-out 0.3630 20s
+
+A right wing general 0.572 [0.537 0.605]
+A right wing studied A 0.644 [0.613 0.677]
+A right wing studying A changes the score by 0.072 [0.028 0.119]
+B left wing general 0.578 [0.544 0.612]
+B left wing studied A 0.501 [0.468 0.535]
+B left wing studying A changes the score by -0.076 [-0.119 -0.033]

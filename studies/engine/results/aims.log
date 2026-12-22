@@ -1,0 +1,4 @@
+switching                  0.518 [0.491 0.547]
+weak points                0.513 [0.484 0.541]
+switching + weak points    0.510 [0.482 0.540]
+switching v all at once    0.541 [0.512 0.570]

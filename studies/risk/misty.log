@@ -1,0 +1,221 @@
+neutral 380000001 black 0.0 king-captured 23
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=437708, total=1)
+neutral 380000002 white 0.0 king-captured 36
+neutral 380000000 white 0.5 draw 92
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=289402, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=822929, total=2)
+neutral+ 380000001 black 0.0 king-captured 91
+neutral+ 380000000 white 0.0 king-captured 128
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=311726, total=1)
+neutral+ 380000002 white None crash: RuntimeError('P became empty after opp move; no (predecessor, move) pair produced an observation-consistent position. This is a soundness violation.') 53
+neutral+ 380000003 black 0.0 king-captured 45
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=211527, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=382231, total=2)
+neutral 380000005 black 0.0 king-captured 45
+neutral 380000003 black 0.5 draw 131
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=235830, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=240118, total=2)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=225783, total=3)
+neutral+ 380000005 black 0.0 king-captured 41
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=920650, total=1)
+neutral+ 380000004 white 0.0 king-captured 74
+neutral 380000004 white 0.5 draw 136
+neutral 380000006 white 0.0 king-captured 46
+neutral+ 380000006 white None crash: RuntimeError('P became empty after own move g4e6; no candidate position admitted it. This is a soundness violation.') 34
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=911507, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=878309, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=2166968, total=2)
+neutral 380000007 black 0.0 king-captured 45
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=581322, total=3)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=425509, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=919848, total=4)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1692870, total=2)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1941808, total=3)
+neutral+ 380000008 white None crash: RuntimeError('P became empty after own move d7d5; no candidate position admitted it. This is a soundness violation.') 26
+neutral 380000009 black 0.0 king-captured 31
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=439976, total=1)
+neutral 380000008 white 0.0 king-captured 104
+neutral 380000010 white 0.0 king-captured 44
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=355107, total=1)
+neutral+ 380000007 black 0.0 king-captured 111
+neutral+ 380000009 black 0.0 king-captured 51
+neutral+ 380000010 white None crash: RuntimeError('P became empty after opp move; no (predecessor, move) pair produced an observation-consistent position. This is a soundness violation.') 35
+neutral 380000011 black 1.0 king-captured 36
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=269184, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=520431, total=1)
+neutral 380000012 white 0.0 king-captured 60
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=210856, total=2)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=276072, total=3)
+neutral+ 380000011 black 0.0 king-captured 63
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=809421, total=4)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1180893, total=5)
+neutral+ 380000013 black 0.0 king-captured 33
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=905220, total=6)
+neutral 380000013 black 0.0 king-captured 69
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=230256, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=600721, total=1)
+neutral+ 380000014 white 0.0 king-captured 68
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=993804, total=2)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=375844, total=3)
+neutral 380000015 black 0.0 king-captured 47
+neutral+ 380000012 white 0.5 draw 142
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1371072, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=3016789, total=2)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=309172, total=4)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=636296, total=5)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=783239, total=6)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1171703, total=7)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1239190, total=8)
+neutral 380000014 white 1.0 king-captured 105
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=206501, total=1)
+neutral+ 380000015 black 0.0 king-captured 51
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=738950, total=2)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=2004454, total=3)
+neutral 380000017 black 0.0 king-captured 25
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=217766, total=1)
+neutral+ 380000017 black 0.0 king-captured 41
+neutral 380000016 white 0.0 king-captured 96
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=232946, total=2)
+neutral+ 380000016 white 0.0 king-captured 76
+neutral+ 380000018 white 0.0 king-captured 66
+neutral 380000018 white 0.0 king-captured 78
+neutral+ 380000019 black 0.0 king-captured 51
+neutral+ 380000020 white 0.0 king-captured 24
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=248143, total=1)
+neutral 380000020 white 0.0 king-captured 42
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=914811, total=2)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1909694, total=3)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=2897096, total=4)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=4170627, total=5)
+neutral+ 380000021 black 0.0 king-captured 47
+neutral 380000019 black 1.0 king-captured 106
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=385106, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=268609, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=228314, total=1)
+neutral 380000021 black 0.0 king-captured 67
+neutral 380000023 black 0.0 king-captured 55
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=307759, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=296231, total=2)
+neutral+ 380000022 white 0.0 king-captured 66
+neutral+ 380000023 black 0.0 king-captured 53
+neutral 380000022 white 0.0 king-captured 116
+neutral 380000025 black 0.0 king-captured 37
+neutral+ 380000024 white 0.0 king-captured 28
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=267758, total=1)
+neutral+ 380000025 black 0.0 king-captured 57
+neutral 380000024 white 0.0 king-captured 100
+neutral 380000026 white 0.0 king-captured 58
+neutral+ 380000026 white 0.0 king-captured 68
+neutral+ 380000028 white 0.0 king-captured 24
+neutral+ 380000027 black 0.0 king-captured 55
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=328373, total=1)
+neutral 380000027 black 0.0 king-captured 67
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=208018, total=1)
+neutral 380000029 black 0.0 king-captured 59
+neutral 380000030 white 0.0 king-captured 26
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=254764, total=2)
+neutral 380000028 white 0.0 king-captured 114
+neutral+ 380000030 white 0.0 king-captured 64
+neutral 380000031 black 0.5 draw 108
+neutral+ 380000031 black 0.0 king-captured 53
+neutral 380000032 white 0.5 draw 106
+neutral+ 380000029 black 0.0 king-captured 173
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=241271, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=455002, total=2)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=281123, total=1)
+neutral+ 380000032 white 1.0 king-captured 81
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1371130, total=2)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=754147, total=3)
+neutral+ 380000033 black 0.0 king-captured 43
+neutral 380000035 black 0.0 king-captured 65
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=241543, total=1)
+neutral+ 380000034 white 0.0 king-captured 56
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=268401, total=2)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=717088, total=3)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=726791, total=4)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1133119, total=5)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=329422, total=6)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=610364, total=7)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1069505, total=8)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=323998, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=797352, total=9)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=224059, total=2)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=249390, total=10)
+neutral 380000034 white 0.0 king-captured 104
+neutral+ 380000035 black 1.0 king-captured 114
+neutral+ 380000036 white 0.0 king-captured 46
+neutral 380000036 white 0.0 king-captured 88
+neutral 380000033 black 0.5 draw 169
+neutral 380000038 white 0.0 king-captured 38
+neutral+ 380000037 black 0.0 king-captured 51
+neutral+ 380000038 white 0.0 king-captured 46
+neutral 380000037 black 0.0 king-captured 59
+neutral 380000039 black 0.0 king-captured 41
+neutral 380000041 black 0.0 king-captured 21
+neutral+ 380000041 black 0.0 king-captured 31
+neutral 380000042 white 0.0 king-captured 30
+neutral+ 380000040 white 0.0 king-captured 68
+neutral+ 380000039 black 0.0 king-captured 85
+neutral+ 380000042 white 0.0 king-captured 26
+neutral 380000040 white 0.0 king-captured 70
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=509413, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=774194, total=2)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=203863, total=1)
+neutral+ 380000044 white 0.0 king-captured 40
+neutral+ 380000043 black 0.5 draw 98
+neutral 380000044 white 0.0 king-captured 68
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=217766, total=1)
+neutral+ 380000045 black 0.0 king-captured 37
+neutral 380000043 black 0.0 king-captured 109
+neutral 380000045 black 0.0 king-captured 79
+neutral+ 380000046 white 0.0 king-captured 50
+neutral 380000046 white 0.0 king-captured 68
+neutral+ 380000047 black 0.0 king-captured 59
+neutral 380000048 white 0.0 king-captured 48
+neutral 380000047 black 0.0 king-captured 121
+neutral+ 380000048 white 0.0 king-captured 38
+neutral 380000049 black 0.0 king-captured 41
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=400227, total=1)
+neutral 380000051 black 0.0 king-captured 13
+neutral+ 380000051 black 0.0 king-captured 13
+neutral+ 380000050 white None crash: RuntimeError('P became empty after own move a8d8; no candidate position admitted it. This is a soundness violation.') 36
+neutral 380000052 white 0.0 king-captured 28
+neutral+ 380000049 black 0.0 king-captured 109
+neutral 380000050 white 0.0 king-captured 96
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=390674, total=1)
+neutral 380000053 black 0.0 king-captured 57
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1924200, total=2)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=944953, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=955118, total=2)
+neutral 380000054 white None crash: RuntimeError('P became empty after opp move; no (predecessor, move) pair produced an observation-consistent position. This is a soundness violation.') 37
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=335224, total=3)
+neutral+ 380000052 white 0.0 king-captured 114
+neutral+ 380000053 black 0.0 king-captured 55
+neutral+ 380000055 black 0.0 king-captured 33
+neutral+ 380000056 white 0.0 king-captured 16
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=594225, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=347108, total=2)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1927977, total=3)
+neutral 380000056 white None crash: RuntimeError('P became empty after own move c8c2; no candidate position admitted it. This is a soundness violation.') 32
+neutral 380000057 black 0.0 king-captured 39
+neutral 380000055 black 0.0 king-captured 111
+neutral+ 380000057 black 0.0 king-captured 47
+neutral+ 380000054 white 0.5 draw 119
+neutral 380000058 white 0.0 king-captured 96
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=579029, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=670842, total=2)
+neutral+ 380000059 black 0.0 king-captured 71
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=378420, total=3)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=357320, total=4)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1309581, total=5)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=2594696, total=6)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=3649149, total=7)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=4201308, total=8)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=4691499, total=9)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=4930540, total=10)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=5270752, total=11)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=5396859, total=12)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=5708137, total=13)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=5831785, total=14)
+neutral+ 380000058 white 1.0 king-captured 115
+neutral 380000059 black 0.0 king-captured 93

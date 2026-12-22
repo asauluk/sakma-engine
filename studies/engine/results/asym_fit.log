@@ -1,0 +1,20 @@
+games 10560 usable 9564
+handicap 0.7985 bits a game
+plus_material 0.7519 bits a game
+plus_squeeze 0.7478 bits a game
+both 0.7228 bits a game
+squeeze adds beyond handicap+material 0.0291 [0.0234 0.0349]
+material adds beyond handicap+squeeze 0.0250 [0.0198 0.0302]
+tempo weight 3.91 -> 3.50, sight weight 3.27 -> 3.12 once the squeeze is known
+win rate by safe-move edge at plies 16-23:
+   -99 to  -10: 0.34 (962 games)
+   -10 to   -5: 0.50 (1439 games)
+    -5 to    0: 0.57 (2155 games)
+     0 to    5: 0.67 (2133 games)
+     5 to   10: 0.77 (1479 games)
+    10 to   99: 0.90 (1396 games)
+same, material level only:
+   -99 to   -5: 0.62 (110 games)
+    -5 to    0: 0.68 (167 games)
+     0 to    5: 0.73 (188 games)
+     5 to   99: 0.84 (278 games)

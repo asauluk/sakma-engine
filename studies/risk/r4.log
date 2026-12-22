@@ -1,0 +1,5 @@
+batch standing 6000 games 960s
+batch stage 6000 games 924s
+batch hidden 6000 games 930s
+batch king 6000 games 944s
+batch queen 6000 games 910s

@@ -1,0 +1,17 @@
+no rook v no knight    normal  0.391 [0.363 0.417] 17s
+no rook v no knight    sniper  0.493 [0.467 0.522] 15s
+   sniper minus normal +0.102 [+0.069 +0.138]
+no rook v no bishop    normal  0.414 [0.388 0.441] 17s
+no rook v no bishop    sniper  0.486 [0.462 0.512] 16s
+   sniper minus normal +0.072 [+0.036 +0.107]
+pawn down              normal  0.435 [0.416 0.454] 39s
+pawn down              sniper  0.454 [0.435 0.474] 33s
+   sniper minus normal +0.019 [-0.010 +0.048]
+rook valued 400 v 500  normal  0.473 [0.454 0.493] 20s
+rook valued 400 v 500  sniper  0.509 [0.492 0.527] 18s
+rook valued 325 v 500  normal  0.438 [0.414 0.461] 20s
+rook valued 325 v 500  sniper  0.494 [0.473 0.513] 18s
+rook valued 250 v 500  normal  0.342 [0.318 0.365] 19s
+rook valued 250 v 500  sniper  0.451 [0.429 0.472] 18s
+normal rooks guarded 0.258 | sole guards per turn 0.279 | rooks on board 1.33 | rooks sniped per game 0.00
+sniper rooks guarded 0.290 | sole guards per turn 0.314 | rooks on board 1.34 | rooks sniped per game 0.26

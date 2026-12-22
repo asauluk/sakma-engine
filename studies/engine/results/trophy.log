@@ -1,0 +1,10 @@
+normal plies 99 draws 0.21 drops a game 0.0 42s
+trophy plies 67 draws 0.04 drops a game 6.3 60s
+rook guarded         normal 0.284 trophy 0.304 diff +0.020 [+0.010 +0.028] chances 178390 170416
+bishop guarded       normal 0.637 trophy 0.677 diff +0.040 [+0.031 +0.050] chances 131108 167474
+knight guarded       normal 0.726 trophy 0.803 diff +0.077 [+0.067 +0.086] chances 138808 120460
+rook trade taken     normal 0.400 trophy 0.398 diff -0.002 [-0.039 +0.037] chances 1880 1964
+bishop trade taken   normal 0.352 trophy 0.298 diff -0.054 [-0.075 -0.034] chances 3938 5750
+knight trade taken   normal 0.331 trophy 0.263 diff -0.067 [-0.105 -0.028] chances 1670 1542
+no rook v no knight normal 0.400 [0.372 0.427]
+no rook v no knight trophy 0.539 [0.510 0.570]

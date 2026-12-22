@@ -1,0 +1,9 @@
+test 0 4818 rows [200 780  18   2] 118s
+test 1 4846 rows [194 790  16   0] 121s
+train 0 5178 rows [214 756  30   0] 138s
+train 1 4738 rows [214 764  22   0] 136s
+train 2 4460 rows [200 788  12   0] 117s
+train 3 4592 rows [216 770  14   0] 112s
+train 4 4564 rows [212 776  12   0] 115s
+train 5 5124 rows [230 736  34   0] 123s
+done

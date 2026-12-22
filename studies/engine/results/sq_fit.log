@@ -1,0 +1,10 @@
+906 test games, 9664 turns; bits: {'equal odds': np.float64(2.752), 'position': np.float64(2.639), 'position + treatment': np.float64(1.842)} top guess right: {'position': np.float64(0.239), 'position + treatment': np.float64(0.507)} chance 0.155
+position better than equal odds +0.113 [+0.094 +0.132]
+treatment adds +0.797 [+0.732 +0.860]
+treatment odds as is (hot): bits 2.188, gain over equal odds +0.564 [+0.498 +0.630]
+treatment odds as is (cold): bits 2.012, gain +0.740 [+0.628 +0.847]
+ply 6 12 1662 top right: position 0.16, plus treatment 0.27 chance 0.13
+ply 12 18 2540 top right: position 0.21, plus treatment 0.34 chance 0.13
+ply 18 26 1710 top right: position 0.25, plus treatment 0.49 chance 0.14
+ply 26 40 1632 top right: position 0.26, plus treatment 0.66 chance 0.16
+ply 40 300 2120 top right: position 0.31, plus treatment 0.78 chance 0.21

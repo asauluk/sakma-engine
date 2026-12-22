@@ -1,0 +1,5 @@
+without 115 crashed 5 0.391 [0.309 0.474] W 37 D 16 king lost by ply 35: 0.14 plies 73 ms 692
+with 115 crashed 5 0.470 [0.387 0.557] W 46 D 16 king lost by ply 35: 0.09 plies 79 ms 720
+with minus without, all 110 0.073 [-0.045 0.191]
+with minus without, old seeds 56 0.098 [-0.071 0.268]
+with minus without, new seeds 54 0.046 [-0.111 0.204]

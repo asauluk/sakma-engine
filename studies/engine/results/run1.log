@@ -1,0 +1,14 @@
+epoch 0 train 0.6639 held-out 0.4633 53s
+epoch 1 train 0.4534 held-out 0.4402 70s
+epoch 2 train 0.4356 held-out 0.4305 99s
+epoch 3 train 0.4255 held-out 0.4244 165s
+epoch 4 train 0.4204 held-out 0.4227 220s
+C++ vs torch max diff 5.066395e-07
+net0 v uniform (np.float64(0.825), np.float64(0.7816666666666666), np.float64(0.8683333333333333), np.float64(0.8233333333333334), np.float64(0.0033333333333333335))
+l1 (85315, 31, 64)
+epoch 0 train 0.4397 held-out 0.4518 23s
+epoch 1 train 0.4318 held-out 0.4429 43s
+epoch 2 train 0.4226 held-out 0.4357 64s
+epoch 3 train 0.4151 held-out 0.4320 83s
+epoch 4 train 0.4102 held-out 0.4312 102s
+DONE

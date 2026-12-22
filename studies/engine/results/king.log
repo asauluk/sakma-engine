@@ -1,0 +1,17 @@
+hidden-king positions 32751 | network better than usual king squares by bits: 1.050 [0.978 1.124]
+  moves 1-5  network: true square gets 99% (typical), top guess right 99% | usual squares: 98%, 99% | hidden squares 29 | n 3507
+  6-10       network: true square gets 93% (typical), top guess right 76% | usual squares: 64%, 75% | hidden squares 27 | n 4307
+  11-15      network: true square gets 27% (typical), top guess right 48% | usual squares:  2%,  7% | hidden squares 27 | n 4123
+  16-20      network: true square gets 15% (typical), top guess right 38% | usual squares:  6%,  7% | hidden squares 28 | n 3921
+  21-30      network: true square gets 12% (typical), top guess right 29% | usual squares:  5%,  4% | hidden squares 32 | n 6903
+  31+        network: true square gets  9% (typical), top guess right 22% | usual squares:  7%,  9% | hidden squares 40 | n 9990
+information about the hidden king from the reply, beyond direct sight (bits)
+  ordinary moves                         0.028 [0.024 0.032] 28190
+  provocations                           -0.003 [-0.020 0.015] 3944
+  provocation, enemy sees the attacker   -0.010 [-0.032 0.010] 2509
+  provocation, enemy does not see it     0.010 [-0.014 0.035] 1435
+  provocation, we see the reply          -0.017 [-0.036 0.003] 3058
+  provocation, we do not see it          0.044 [0.019 0.072] 886
+  ordinary, we see the reply             0.046 [0.035 0.056] 8337
+  ordinary, we do not see it             0.021 [0.017 0.024] 19853
+provocation minus ordinary, matched on move number: -0.042 [-0.057 -0.024]

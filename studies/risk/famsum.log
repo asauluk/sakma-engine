@@ -1,0 +1,18 @@
+standing overall 0.459 all neutral 0.500
+  behind          33% of turns | bold -0.029 [-0.056 -0.004] | cautious +0.024 [-0.000 +0.050]
+  level           36% of turns | bold -0.043 [-0.068 -0.018] | cautious -0.009 [-0.033 +0.015]
+  ahead           32% of turns | bold -0.024 [-0.049 +0.004] | cautious -0.001 [-0.027 +0.024]
+stage overall 0.454 all neutral 0.500
+  early           23% of turns | bold +0.000 [-0.024 +0.024] | cautious -0.002 [-0.026 +0.025]
+  middle          32% of turns | bold -0.066 [-0.089 -0.037] | cautious -0.004 [-0.028 +0.023]
+  late            44% of turns | bold -0.046 [-0.074 -0.019] | cautious -0.001 [-0.026 +0.025]
+hidden overall 0.456 all neutral 0.500
+  few hidden       3% of turns | bold +0.007 [-0.018 +0.032] | cautious +0.004 [-0.022 +0.029]
+  some hidden     51% of turns | bold -0.060 [-0.086 -0.037] | cautious +0.017 [-0.006 +0.039]
+  many hidden     45% of turns | bold -0.078 [-0.101 -0.055] | cautious -0.013 [-0.037 +0.010]
+king overall 0.457 all neutral 0.500
+  king safe       77% of turns | bold -0.101 [-0.121 -0.079] | cautious +0.019 [-0.004 +0.039]
+  king exposed    23% of turns | bold -0.036 [-0.059 -0.013] | cautious -0.010 [-0.031 +0.013]
+queen overall 0.456 all neutral 0.500
+  queen gone      40% of turns | bold -0.031 [-0.057 -0.009] | cautious -0.006 [-0.027 +0.018]
+  queen on        60% of turns | bold -0.087 [-0.110 -0.065] | cautious -0.015 [-0.037 +0.007]

@@ -1,0 +1,21 @@
+old surprise -0.0267 [-0.0280 -0.0254] | fell below stated floor 0.147 [0.142 0.151] | value gap to clear sight 0.048 | regret 0.0425 | {'lost games': 946, np.str_('fine even on the true board'): 0.096, np.str_('knew better'): 0.055, np.str_('known gamble'): 0.433, np.str_('not foreseen'): 0.415, 'struck by unseen piece': 0.906, 'queen lost': 0.406}
+    early -0.0125 [-0.0137 -0.0113]
+    middle -0.0461 [-0.0477 -0.0446]
+    late -0.0204 [-0.0228 -0.0182]
+repaired surprise -0.0239 [-0.0258 -0.0224] | fell below stated floor 0.129 [0.124 0.135] | value gap to clear sight 0.047 | regret 0.0415 | {'lost games': 477, np.str_('fine even on the true board'): 0.147, np.str_('knew better'): 0.067, np.str_('known gamble'): 0.382, np.str_('not foreseen'): 0.405, 'struck by unseen piece': 0.889, 'queen lost': 0.319}
+    early -0.0125 [-0.0141 -0.0109]
+    middle -0.0362 [-0.0385 -0.0339]
+    late -0.0209 [-0.0245 -0.0179]
+repaired minus old surprise +0.0028 [+0.0006 +0.0049]
+   ('king', 'their side centre', 'middle') actual/predicted old 0.24 repaired 0.56
+   ('king', 'their side wings', 'middle') actual/predicted old 4.14 repaired 1.16
+   ('rook', 'their side wings', 'middle') actual/predicted old 0.65 repaired 0.96
+   ('rook', 'their side centre', 'middle') actual/predicted old 2.78 repaired 1.06
+   ('knight', 'their side wings', 'early') actual/predicted old 0.67 repaired 0.77
+   ('knight', 'their side centre', 'early') actual/predicted old 2.10 repaired 1.46
+   ('king', 'their side centre', 'late') actual/predicted old 0.44 repaired 0.78
+   ('rook', 'their side wings', 'early') actual/predicted old 0.86 repaired 0.93
+   ('rook', 'their side centre', 'early') actual/predicted old 23.83 repaired 1.66
+   ('king', 'their side wings', 'late') actual/predicted old 1.54 repaired 1.10
+   ('king', 'their side centre', 'early') actual/predicted old 0.76 repaired 0.88
+   ('king', 'their side wings', 'early') actual/predicted old 42.56 repaired 1.81

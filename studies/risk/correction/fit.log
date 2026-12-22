@@ -1,0 +1,7 @@
+turns 39241 10154 moves 1137768
+C1 captures share of within-turn shortfall explained 0.007
+   takes pawn -0.007, takes minor -0.018, takes rook +0.001, takes queen -0.009, taker value -0.076, taker king -0.009
+   true value gained per turn on other games +0.0007 [-0.0000 +0.0015], changes the move in 0.06 of turns (plain shortfall -0.0302)
+C2 full share of within-turn shortfall explained 0.011
+   takes pawn -0.000, takes minor -0.000, takes rook +0.036, takes queen +0.021, taker value -0.056, taker king -0.013, average -0.073, floor-avg -0.053, ceil-avg -0.181, N +0.006, B +0.005, R +0.004, Q +0.001, K -0.005, advance +0.007, rank +0.005, new squares -0.008, cap mid +0.005, cap late -0.012, cap many hidden +0.002, distance +0.002, floor behind -0.016, floor ahead +0.008, floor middle +0.044
+   true value gained per turn on other games +0.0009 [-0.0005 +0.0023], changes the move in 0.22 of turns (plain shortfall -0.0302)

@@ -1,0 +1,5 @@
+squeeze style              score 0.459 [0.426 0.494] | safe moves left to enemy 22.1 | squeezed turns 4.10/game | squeeze->king opened by own move 0.083 | full sequence to king capture: 0.040 of games, 0.093 of wins | wins 3+ down 6+ plies 0.24
+balanced                   score 0.500 [0.500 0.500] | safe moves left to enemy 23.9 | squeezed turns 2.85/game | squeeze->king opened by own move 0.106 | full sequence to king capture: 0.077 of games, 0.163 of wins | wins 3+ down 6+ plies 0.17
+squeezed turns difference 1.249 [0.529 1.994]
+squeeze then king opened difference -0.024 [-0.052 0.004]
+full sequence difference -0.037 [-0.060 -0.015]

@@ -1,0 +1,4 @@
+FOG: false way out v close all     score 0.504 [0.479 0.531] | boxed turns a game: sealed 0.15, false exit 0.38 | king steps: 0.00, 0.07 | won within 10 moves: 0.11, 0.28
+squeezed enemy turns 2600: better off skipping 0.000, no harmless quiet move 0.000 | all enemy turns: better off skipping 0.000 (21491 turns)
+plies to win 61 | ours lost, plies 63
+FULL SIGHT: false way out v close all score 0.483 [0.467 0.500] | boxed turns a game: sealed 0.35, false exit 3.72 | king steps: 0.01, 0.01 | won within 10 moves: 0.11, 0.26

@@ -1,0 +1,8 @@
+train moves 278158 danger 0.0128
+base +0.32, share +1.15, share new -0.12, share old -0.12, fog odds +0.46, fog lines +0.02, knight squares -0.01, defended -0.08, queen moves +0.55, rank -0.48, unseen Q -0.29, unseen R +0.05, unseen minors +0.05, middle +0.17, late +0.02, just lost one -0.42, capture +0.43
+test games 1000 moves 136357 dangers 1930 bits a move: share 0.0489 learned 0.0481, saved +0.0007 [+0.0002 +0.0012]
+turns 22833 with a danger among the six 1491 of them with a safe move too 1464
+right order within a turn: share +0.9532 [+0.9456 +0.9603] learned +0.9565 [+0.9487 +0.9635] gain +0.0032 [-0.0004 +0.0069]
+rated under 5%: 128795 moves, real 0.0024, and 0.16 of all dangers
+  by fifth of learned estimate: says>real 0.0003>0.0002 0.0004>0.0000 0.0004>0.0002 0.0005>0.0001 0.0073>0.0117
+catching half the dangers, false warnings: share 0.39 learned 0.39; safe moves warned 0.0045 and 0.0047

@@ -1,0 +1,28 @@
+id,name,what is counted,already have it?,needs fog
+SAFEMOVES,Safe moves,Moves that do not lose material at once: ours minus theirs,Yes. Predicted the winner beyond material,no
+PASSTEST,Pass test,"How much better the side to move would be if it could skip its turn; and whether it still has a harmless quiet move","Yes, but it fired in about 0% of 21,491 fog turns. The engine study is checking it against known zugzwang puzzles",no
+EXITS,King exits,"Squares next to the enemy king that are open, closed, or only look safe","Yes. Tried as a reward, no gain",no
+KING,King safety,"Castled or not, open lines to the king, attacked squares around it: ours against theirs",Yes. Passed as a reward against the plain engine,no
+DEVELOP,Development,Knights and bishops off their first squares plus castling at move 10: ours minus theirs,Partly,no
+LOOSE,Loose pieces,Value of men attacked more often than guarded: theirs minus ours,New,no
+CROWD,Local majority,Attackers minus defenders at the target when the first capture lands there,New,no
+STRETCHED,Stretched defenders,Enemy men that are the only guard of two or more attacked men,New,no
+FORCING,Forcing moves,Share of our moves that create a new threat to win material or the king: ours minus theirs,New,no
+TWOFRONT,Two fronts,"Turns with live threats at least four files apart; captures on the side away from the previous threat",New,no
+BAIT,Bait that paid,"A man worth a pawn or more is given and taken, and we have more back within six turns",New,no
+POISON,Poisoned captures,Captures that cost the taker more within four turns: theirs minus ours,New,no
+CUTOFF,Cut-off pieces,Value of pieces with no safe move: theirs minus ours,New,no
+STRANDED,Stranded advances,Unguarded men past the middle of the board: theirs minus ours,New,no
+ONEWAY,One-way moves,"Pawn moves in front of our own king, and castling rights lost without castling",Partly,no
+KEY,Key squares,Control of the four centre squares and open files: ours minus theirs,New,no
+COVER,Mutual cover,Share of our men guarded by another; share of captures answered by a recapture,New,no
+TRADES,Trades,Equal exchanges made while ahead against while behind,New,no
+CONVERT,Time to convert,"Turns from the first three-pawn lead to the win, and share of such leads lost",New,no
+TAKEN,Chances taken,Share of free captures offered that we take,New,no
+HABIT,Predictability,How well a model trained on a player's earlier games guesses the next move,Partly,no
+DEPTH,Depth,Moves searched ahead. A player setting rather than a feature of a position,Yes. Checked,no
+ERRORS,Mistakes,Share of moves that lose a pawn or more by a deeper search. Control only,New,no
+OURDOUBT,Our doubt,How unsure our network is about the enemy's hidden men and king,Yes,yes
+THEIRDOUBT,Their doubt,How many of our men and whether our king are hidden from them,Partly,yes
+UNSEEN,Unseen strike,Captures by a man the victim could not see on the turn before,New,yes
+SCOUT,Scouting,"Hidden squares newly seen per turn, whether the scout survives, and the material and development it cost",Partly,yes

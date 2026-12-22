@@ -1,0 +1,4 @@
+confirmed in study games 51
+hold on sealed games 48 | did not: [('pawn', 'our side wings', 'late'), ('knight', 'middle centre', 'late'), ('bishop', 'their side centre', 'late')]
+sealed mean surprise -0.0280 [-0.0310 -0.0256]
+{'lost games': 322, np.str_('fine even on the true board'): 0.084, np.str_('knew better'): 0.043, np.str_('known gamble'): 0.453, np.str_('not foreseen'): 0.419, 'struck by unseen piece': 0.907, 'queen lost': 0.394}

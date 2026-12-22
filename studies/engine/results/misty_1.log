@@ -1,0 +1,5 @@
+GAME 100 ours white 0.0 king-captured 42 41s, ours 0.04s a move
+GAME 101 ours black 0.0 king-captured 57 34s, ours 0.04s a move
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=246085, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1076172, total=2)
+GAME 102 ours white 0.0 king-captured 46 52s, ours 0.04s a move

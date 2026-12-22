@@ -1,0 +1,6 @@
+1025 turns
+base 16    value lost per move 0.02112 [0.01120 0.03334] | against base 0.00000 [0.00000 0.00000]
+check      value lost per move 0.00858 [0.00423 0.01487] | against base -0.01255 [-0.02158 -0.00497]
+18 boards  value lost per move 0.01554 [0.00706 0.02723] | against base -0.00558 [-0.01182 -0.00102]
+32 boards  value lost per move 0.01161 [0.00385 0.02256] | against base -0.00952 [-0.01708 -0.00381]
+64 boards  value lost per move 0.01038 [0.00252 0.02147] | against base -0.01075 [-0.01818 -0.00503]

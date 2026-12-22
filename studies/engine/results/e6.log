@@ -1,0 +1,43 @@
+1400000 3661.748368740082 results [0.32144286 0.35409786 0.32445929]
+rows 1400000 share of enemy pieces hidden in fog 0.8368940752577303
+Traceback (most recent call last):
+  File "e6.py", line 36, in <module>
+    W={a:train(a,bud,s) for a in 'NFR'};keep[bud,s]=W['N'];q=40000000+s*10000;fn.append(play(W['F'],W['N'],1000,q));rn.append(play(W['R'],W['N'],1000,q));fr.append(play(W['F'],W['R'],1000,q))
+         ~~~~~^^^^^^^^^
+  File "e6.py", line 26, in train
+    J=I[k*B:k*B+B];m=arm if arm!='N' and k<T//2 else 'N';l=nn.functional.binary_cross_entropy_with_logits(net(feats(J,m)),torch.from_numpy((Z[J]+1)/2).float());opt.zero_grad();l.backward();opt.step()
+                                                                                                          ~~~^^^^^^^^^^^^
+  File "torch/nn/modules/module.py", line 1788, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "torch/nn/modules/module.py", line 1799, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "e6.py", line 20, in forward
+    def forward(s,i): return s.o(torch.relu(s.h(torch.relu(s.e(i)+s.b))))[:,0]
+                                                           ~~~^^^
+  File "torch/nn/modules/module.py", line 1788, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "torch/nn/modules/module.py", line 1799, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "torch/nn/modules/sparse.py", line 461, in forward
+    return F.embedding_bag(
+           ~~~~~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<9 lines>...
+        self.padding_idx,
+        ^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "torch/nn/functional.py", line 2875, in embedding_bag
+    ret, _, _, _ = torch.embedding_bag(
+                   ~~~~~~~~~~~~~~~~~~~^
+        weight,
+        ^^^^^^^
+    ...<7 lines>...
+        padding_idx,
+        ^^^^^^^^^^^^
+    )
+    ^
+RuntimeError: embedding_bag: Expected idx >= 0 && idx < num_embeddings but found idx to be -123

@@ -1,0 +1,14 @@
+# Never publish: personal games, sealed test data, private notes
+*.pgn
+*sealed*DO_NOT_OPEN*
+*.parquet
+private/
+.private-words
+
+# Built or downloaded
+__pycache__/
+*.so
+*.wasm
+.venv/
+.DS_Store
+puzzles/

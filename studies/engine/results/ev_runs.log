@@ -1,0 +1,47 @@
+/tmp/ete_6_3.npz 9336 rows 150s
+/tmp/ete_6_2.npz 9443 rows 150s
+/tmp/ete_6_4.npz 9416 rows 153s
+/tmp/ete_6_1.npz 9863 rows 159s
+/tmp/ete_6_5.npz 9131 rows 150s
+/tmp/ete_6_6.npz 9305 rows 150s
+/tmp/ete_6_8.npz 9066 rows 143s
+/tmp/ete_6_7.npz 9303 rows 152s
+/tmp/ete_5_2.npz 9443 rows 131s
+/tmp/ete_5_3.npz 9336 rows 134s
+/tmp/ete_5_1.npz 9863 rows 142s
+/tmp/ete_5_4.npz 9416 rows 144s
+/tmp/ete_5_5.npz 9131 rows 134s
+/tmp/ete_5_6.npz 9305 rows 131s
+/tmp/ete_5_8.npz 9066 rows 127s
+/tmp/ete_5_7.npz 9303 rows 142s
+/tmp/eop_squeeze_6_2.npz 4493 rows 98s
+/tmp/eop_squeeze_6_1.npz 5108 rows 116s
+/tmp/eop_unlearned_6_1.npz 4143 rows 107s
+/tmp/eop_unlearned_6_2.npz 3980 rows 98s
+/tmp/eop_greedy_6_2.npz 2530 rows 38s
+/tmp/eop_greedy_6_1.npz 2695 rows 43s
+/tmp/eop_deep_6_2.npz 4668 rows 306s
+/tmp/eop_deep_6_1.npz 5008 rows 333s
+/tmp/eop_squeeze_5_1.npz 5108 rows 115s
+/tmp/eop_squeeze_5_2.npz 4493 rows 104s
+/tmp/eop_unlearned_5_1.npz 4143 rows 84s
+/tmp/eop_unlearned_5_2.npz 3980 rows 79s
+/tmp/eop_greedy_5_1.npz 2695 rows 30s
+/tmp/eop_greedy_5_2.npz 2530 rows 29s
+/tmp/eop_deep_5_2.npz 4668 rows 301s
+/tmp/eop_misty_6_1.npz 2863 rows 35s
+/tmp/eop_deep_5_1.npz 5008 rows 323s
+/tmp/eop_misty_5_1.npz 2863 rows 34s
+Traceback (most recent call last):
+  File "ev.py", line 41, in <module>
+    gid+=1;game(gid,(s0,),pick)
+           ~~~~^^^^^^^^^^^^^^^^
+  File "ev.py", line 25, in game
+    n=L.g_moves(i(buf));j=pick(s,ply,n);c=int(buf[j]);a,b=c&63,c>>6&63
+                          ~~~~^^^^^^^^^
+  File "ev.py", line 40, in pick
+    u=mvs[ply];w=(ord(u[0])-97+8*(int(u[1])-1))|(ord(u[2])-97+8*(int(u[3])-1))<<6|(' nbrq'.index(u[4])+1 if len(u)>4 else 0)<<12;return int(np.where(buf[:n]==w)[0][0])
+      ~~~^^^^^
+IndexError: list index out of range
+xargs: sh: terminated by signal 15
+xargs: sh: terminated by signal 15

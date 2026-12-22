@@ -1,0 +1,26 @@
+800 never      score 0.484 [0.466 0.501] white 0.504 black 0.465 | castled 0.00 median move 0 queen side 0.00 | king lost by move 18: ours 0.090 (black 0.113) theirs 0.086 | opp castled 0.17 | plies 76
+      new seeds only 0.486 [0.468 0.506]
+800 by7        score 0.494 [0.464 0.523] white 0.509 black 0.480 | castled 0.69 median move 11 queen side 0.51 | king lost by move 18: ours 0.102 (black 0.138) theirs 0.105 | opp castled 0.18 | plies 75
+      new seeds only 0.492 [0.457 0.523]
+800 by10       score 0.493 [0.466 0.520] white 0.502 black 0.484 | castled 0.67 median move 11 queen side 0.49 | king lost by move 18: ours 0.106 (black 0.138) theirs 0.105 | opp castled 0.18 | plies 74
+      new seeds only 0.487 [0.454 0.519]
+800 by13       score 0.481 [0.453 0.511] white 0.497 black 0.465 | castled 0.58 median move 13 queen side 0.43 | king lost by move 18: ours 0.107 (black 0.135) theirs 0.095 | opp castled 0.17 | plies 74
+      new seeds only 0.487 [0.457 0.519]
+800 side       score 0.535 [0.505 0.567] white 0.537 black 0.532 | castled 0.18 median move 16 queen side 0.46 | king lost by move 18: ours 0.090 (black 0.105) theirs 0.104 | opp castled 0.18 | plies 74
+      new seeds only 0.549 [0.515 0.583]
+800 exact      score 0.603 [0.573 0.635] white 0.631 black 0.575 | castled 0.19 median move 17 queen side 0.48 | king lost by move 18: ours 0.086 (black 0.110) theirs 0.115 | opp castled 0.17 | plies 68
+      new seeds only 0.598 [0.560 0.633]
+800 castle60   score 0.545 [0.513 0.574] white 0.586 black 0.504 | castled 0.81 median move 12 queen side 0.49 | king lost by move 18: ours 0.079 (black 0.102) theirs 0.100 | opp castled 0.17 | plies 76
+      new seeds only 0.545 [0.510 0.578]
+800 lines20    score 0.494 [0.466 0.524] white 0.506 black 0.482 | castled 0.21 median move 17 queen side 0.44 | king lost by move 18: ours 0.059 (black 0.065) theirs 0.081 | opp castled 0.18 | plies 80
+      new seeds only 0.500 [0.468 0.532]
+800 both       score 0.574 [0.540 0.606] white 0.586 black 0.561 | castled 0.82 median move 12 queen side 0.44 | king lost by move 18: ours 0.052 (black 0.065) theirs 0.107 | opp castled 0.18 | plies 77
+      new seeds only 0.566 [0.529 0.605]
+by7 minus never: 0.010 [-0.021 0.041]
+by7 minus by10: 0.001 [-0.022 0.024]
+by10 minus by13: 0.012 [-0.016 0.040]
+by7 minus by13: 0.013 [-0.016 0.042]
+both minus castle60: 0.029 [-0.007 0.065]
+castle60 lost king by move 18: 63 of 800 | castled before that: 11
+both lost king by move 18: 42 of 800 | castled before that: 10
+never lost king by move 18: 72 of 800 | castled before that: 0

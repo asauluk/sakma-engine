@@ -1,0 +1,5 @@
+none  60 0.208 [0.108 0.317] W 12 D 1 king lost by ply 35: 0.32 plies 57
+dev   59 0.280 [0.186 0.381] W 10 D 13 king lost by ply 35: 0.12 plies 76
+aims  58 0.267 [0.172 0.371] W 10 D 11 king lost by ply 35: 0.16 plies 72
+(a) opening rule v none: new 59 0.068 [-0.068 0.195] | old 33 0.106 [0.000 0.212] | pooled 0.082 [-0.016 0.174]
+(b) switching v opening rule 57 -0.035 [-0.167 0.096]

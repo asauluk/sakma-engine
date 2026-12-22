@@ -1,0 +1,16 @@
+mfast.jsonl 26 games W 3 D 2 score 0.154 ms/move ours 39 misty 612
+  ours white 14 score 0.214 king lost by ply 35: 2 | taken on e8 by ply 35: 0
+  ours black 12 score 0.083 king lost by ply 35: 9 | taken on e8 by ply 35: 9
+   seed 2001 score 1.0 plies 156 | ahead by 3+ for good from ply 17 | balance at 20,40,60,end [3, 2, 8, 9] | last move a7a4 | castled at ply: Misty 28 ours None | real position lost from Misty view 42 times of 78
+   seed 3004 score 0.5 plies 97 | ahead by 3+ for good from ply None | balance at 20,40,60,end [1, -3, -2, -3] | last move d1e2 | castled at ply: Misty 7 ours None | real position lost from Misty view 8 times of 48
+   seed 1004 score 1.0 plies 141 | ahead by 3+ for good from ply 20 | balance at 20,40,60,end [8, 8, 7, 6] | last move a8g8 | castled at ply: Misty 21 ours None | real position lost from Misty view 7 times of 70
+   seed 1006 score 0.5 plies 83 | ahead by 3+ for good from ply None | balance at 20,40,60,end [-2, -2, -2, -2] | last move h1g2 | castled at ply: Misty 7 ours None | real position lost from Misty view 0 times of 41
+   seed 1008 score 1.0 plies 89 | ahead by 3+ for good from ply 10 | balance at 20,40,60,end [3, 6, 6, 2] | last move h1h7 | castled at ply: Misty 7 ours None | real position lost from Misty view 0 times of 44
+mequal.jsonl 22 games W 2 D 3 score 0.159 ms/move ours 857 misty 685
+  ours white 13 score 0.231 king lost by ply 35: 5 | taken on e8 by ply 35: 0
+  ours black 9 score 0.056 king lost by ply 35: 2 | taken on e8 by ply 35: 0
+   seed 4000 score 1.0 plies 91 | ahead by 3+ for good from ply 26 | balance at 20,40,60,end [1, 8, 10, 11] | last move g6h7 | castled at ply: Misty 7 ours 36 | real position lost from Misty view 0 times of 45
+   seed 6000 score 1.0 plies 95 | ahead by 3+ for good from ply 28 | balance at 20,40,60,end [2, 14, 10, 6] | last move c7g7 | castled at ply: Misty 9 ours None | real position lost from Misty view 4 times of 47
+   seed 5000 score 0.5 plies 82 | ahead by 3+ for good from ply None | balance at 20,40,60,end [0, -3, -3, -4] | last move g4e6 | castled at ply: Misty 7 ours 16 | real position lost from Misty view 0 times of 41
+   seed 7002 score 0.5 plies 76 | ahead by 3+ for good from ply None | balance at 20,40,60,end [2, 3, -1, -1] | last move d3d7 | castled at ply: Misty 7 ours None | real position lost from Misty view 1 times of 38
+   seed 4007 score 0.5 plies 104 | ahead by 3+ for good from ply None | balance at 20,40,60,end [0, 1, -2, -1] | last move d6c5 | castled at ply: Misty 20 ours None | real position lost from Misty view 0 times of 52

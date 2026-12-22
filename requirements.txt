@@ -1,0 +1,6 @@
+numpy
+# Only for some parts:
+# torch          train the networks
+# chess          normal chess matches and the castling study (GPL-3.0)
+# open_spiel     engine/tests/test_rules.py
+# ziglang        web/build_web.py

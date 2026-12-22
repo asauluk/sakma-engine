@@ -1,0 +1,104 @@
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=525706, total=1)
+30000 white 0.0 king-captured 50 ms/move ours 75 misty 1088
+30001 black 0.5 draw 87 ms/move ours 27 misty 290
+30002 white 0.0 king-captured 100 ms/move ours 31 misty 744
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=246895, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=322095, total=2)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=421541, total=3)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=481670, total=4)
+30003 black 0.5 draw 84 ms/move ours 46 misty 853
+30004 white 0.0 king-captured 50 ms/move ours 44 misty 331
+30005 black 0.0 king-captured 53 ms/move ours 32 misty 1006
+30006 white 0.0 king-captured 50 ms/move ours 41 misty 1255
+30007 black 0.0 king-captured 37 ms/move ours 50 misty 259
+30008 white 0.0 king-captured 50 ms/move ours 56 misty 756
+30009 black 0.0 king-captured 57 ms/move ours 37 misty 605
+30010 white 0.0 king-captured 44 ms/move ours 40 misty 236
+30011 black 0.0 king-captured 23 ms/move ours 43 misty 1182
+30012 white 0.0 king-captured 36 ms/move ours 44 misty 1307
+30013 black 0.0 king-captured 17 ms/move ours 40 misty 73
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=403953, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1548738, total=2)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1696615, total=3)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1106307, total=4)
+30014 white 1.0 king-captured 59 ms/move ours 37 misty 764
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=244508, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=221641, total=2)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=515796, total=3)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=335284, total=4)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1094097, total=5)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=2336966, total=6)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=211452, total=7)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=3221961, total=8)
+30015 black 1.0 king-captured 132 ms/move ours 50 misty 2089
+30016 white 0.0 king-captured 36 ms/move ours 92 misty 1521
+30017 black 0.0 king-captured 63 ms/move ours 51 misty 199
+30018 white 0.0 king-captured 38 ms/move ours 48 misty 902
+30019 black 0.0 king-captured 29 ms/move ours 26 misty 258
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=317604, total=1)
+30020 white 0.0 king-captured 60 ms/move ours 45 misty 696
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=500478, total=1)
+30021 black 0.5 draw 91 ms/move ours 26 misty 973
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=235225, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=400522, total=2)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=435995, total=3)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=950215, total=4)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1057050, total=5)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1655654, total=6)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1955465, total=7)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=308754, total=8)
+30022 white 0.0 king-captured 64 ms/move ours 37 misty 1823
+30023 black 0.5 draw 113 ms/move ours 31 misty 1190
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=302082, total=1)
+30024 white 0.0 king-captured 76 ms/move ours 64 misty 1560
+30025 black 0.0 king-captured 29 ms/move ours 47 misty 638
+30026 white 0.0 king-captured 44 ms/move ours 72 misty 680
+30027 black 0.5 draw 101 ms/move ours 15 misty 597
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=263728, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=327809, total=2)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=241777, total=3)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=345691, total=4)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=433957, total=5)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=363277, total=6)
+30028 white 0.5 draw 100 ms/move ours 40 misty 1965
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1288197, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=578662, total=2)
+30029 black None crash: RuntimeError('P became empty after own move d1f3; no candidate position admitted it. This is a soundness violation.') 29 ms/move ours 58 misty 1445
+30030 white 0.0 king-captured 20 ms/move ours 28 misty 938
+30031 black 1.0 king-captured 122 ms/move ours 27 misty 890
+30032 white 0.0 king-captured 46 ms/move ours 64 misty 562
+30033 black 0.0 king-captured 31 ms/move ours 46 misty 220
+30034 white 0.0 king-captured 32 ms/move ours 72 misty 1037
+30035 black 0.0 king-captured 43 ms/move ours 62 misty 672
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=372233, total=1)
+30036 white 0.0 king-captured 116 ms/move ours 40 misty 599
+30037 black 0.0 king-captured 33 ms/move ours 54 misty 551
+30038 white 0.0 king-captured 66 ms/move ours 37 misty 268
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=254917, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=834670, total=2)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=272267, total=3)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1649498, total=4)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=2171375, total=5)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=3859536, total=6)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=3834192, total=7)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=249286, total=8)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=352223, total=9)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1871594, total=10)
+30039 black 0.0 king-captured 101 ms/move ours 31 misty 749
+30040 white 0.0 king-captured 28 ms/move ours 59 misty 1079
+30041 black 0.0 king-captured 43 ms/move ours 40 misty 192
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=326972, total=1)
+30042 white 1.0 king-captured 103 ms/move ours 28 misty 804
+30043 black 0.0 king-captured 55 ms/move ours 39 misty 1945
+30044 white 0.0 king-captured 44 ms/move ours 35 misty 409
+30045 black 0.0 king-captured 47 ms/move ours 86 misty 630
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=525426, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1088845, total=2)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=684463, total=3)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=219299, total=4)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=315134, total=5)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=240086, total=6)
+30046 white 0.0 king-captured 82 ms/move ours 38 misty 1692
+30047 black 0.0 king-captured 31 ms/move ours 34 misty 402
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=200654, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1317275, total=2)

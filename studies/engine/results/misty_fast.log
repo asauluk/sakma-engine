@@ -1,0 +1,47 @@
+GAME 600 ours white 0.0 king-captured 56 22s, ours 0.07s a move
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=278459, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=210141, total=2)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=486282, total=3)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=2529192, total=4)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1811355, total=5)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=4398137, total=6)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=705203, total=7)
+GAME 601 ours black 1.0 king-captured 120 40s, ours 0.04s a move
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=223222, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1231865, total=2)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=422201, total=3)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=876811, total=4)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1965987, total=5)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1547338, total=6)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1662967, total=7)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=4126931, total=8)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=3598924, total=9)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=5872727, total=10)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=3586721, total=11)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=3218129, total=12)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=5866762, total=13)
+GAME 602 ours white 1.0 king-captured 111 47s, ours 0.04s a move
+GAME 603 ours black 0.0 king-captured 41 12s, ours 0.04s a move
+GAME 604 ours white 0.0 king-captured 98 55s, ours 0.04s a move
+GAME 605 ours black 0.0 king-captured 49 6s, ours 0.04s a move
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=387887, total=1)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=962791, total=2)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=1792820, total=3)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=2601245, total=4)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=3332137, total=5)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=3507152, total=6)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=3946420, total=7)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=3964162, total=8)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=4351766, total=9)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=4289970, total=10)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=4701384, total=11)
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=4625516, total=12)
+GAME 606 ours white 1.0 king-captured 167 57s, ours 0.04s a move
+GAME 607 ours black 0.0 king-captured 21 1s, ours 0.04s a move
+GAME 608 ours white 0.0 king-captured 50 13s, ours 0.04s a move
+GAME 609 ours black 0.0 king-captured 37 6s, ours 0.04s a move
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=339844, total=1)
+GAME 610 ours white 1.0 king-captured 117 13s, ours 0.04s a move
+GAME 611 ours black 0.0 king-captured 31 14s, ours 0.04s a move
+GAME 612 ours white 0.0 king-captured 36 10s, ours 0.04s a move
+GAME 613 ours black 0.0 king-captured 61 32s, ours 0.04s a move

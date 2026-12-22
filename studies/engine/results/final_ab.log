@@ -1,0 +1,12 @@
+seeds played by all four 33 | games finished {'gen': 57, 'stud': 47, 'dev': 35, 'both': 39}
+  gen 0.227 [0.121 0.348] king lost by ply 35: 0.24 W 3 D 9
+  stud 0.182 [0.076 0.303] king lost by ply 35: 0.24 W 3 D 6
+  dev 0.288 [0.182 0.394] king lost by ply 35: 0.12 W 3 D 13
+  both 0.333 [0.197 0.485] king lost by ply 35: 0.06 W 8 D 6
+opening rule effect 0.106 [0.000 0.212]
+studying Misty, new seeds 0.000 [-0.129 0.121] | first match 0.114 [-0.019 0.247]
+studying Misty, pooled 0.080 [-0.022 0.179]
+  all finished games gen 0.184 [0.105 0.272]
+  all finished games stud 0.149 [0.064 0.245]
+  all finished games dev 0.271 [0.171 0.386]
+  all finished games both 0.333 [0.205 0.474]

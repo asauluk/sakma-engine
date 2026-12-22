@@ -1,0 +1,3 @@
+belief downsample fired (bottom-k): |P|->200000 (cap=200000, M_est=844856, total=1)
+GAME 200 ours white 0.0 king-captured 34 40s, ours 0.05s a move
+GAME 201 ours black 0.0 king-captured 85 89s, ours 0.05s a move
