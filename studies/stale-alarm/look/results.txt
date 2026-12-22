@@ -1,0 +1,25 @@
+known_old  passive  checks/game 0.69 looks 0.00 | said 0.78 right 0.76 | by 50 0.020 [0.   0.06] by 100 0.050 [0.01 0.14] median 101 mean wait 98.9 | score 0.552
+known_old  0.05     checks/game 0.90 looks 0.46 | said 0.76 right 0.69 | by 50 0.046 [0.01 0.11] by 100 0.117 [0.04 0.26] median 101 mean wait 96.0 | score 0.569
+known_old  0.15     checks/game 1.15 looks 0.92 | said 0.77 right 0.72 | by 50 0.032 [0.   0.09] by 100 0.078 [0.02 0.19] median 101 mean wait 97.7 | score 0.527
+known_old  0.40     checks/game 1.49 looks 1.44 | said 0.77 right 0.74 | by 50 0.045 [0.01 0.11] by 100 0.104 [0.04 0.23] median 101 mean wait 96.2 | score 0.473
+known_new  passive  checks/game 0.41 looks 0.00 | said 0.72 right 0.68 | by 50 0.013 [0.   0.05] by 100 0.034 [0.  0.1] median 101 mean wait 99.6 | score 0.500
+known_new  0.05     checks/game 0.62 looks 0.35 | said 0.69 right 0.66 | by 50 0.025 [0.01 0.06] by 100 0.065 [0.03 0.13] median 101 mean wait 98.2 | score 0.505
+known_new  0.15     checks/game 0.80 looks 0.66 | said 0.69 right 0.66 | by 50 0.015 [0.   0.03] by 100 0.039 [0.01 0.07] median 101 mean wait 99.4 | score 0.490
+known_new  0.40     checks/game 1.22 looks 1.26 | said 0.68 right 0.60 | by 50 0.078 [0.04 0.13] by 100 0.196 [0.11 0.3 ] median 101 mean wait 92.7 | score 0.427
+past       passive  checks/game 0.52 looks 0.00 | said 0.73 right 0.28 | by 50 0.930 [0.82 0.98] by 100 0.999 [0.99 1.  ] median 25 mean wait 27.5 | score 0.500
+past       0.05     checks/game 0.76 looks 0.37 | said 0.75 right 0.31 | by 50 0.984 [0.95 1.  ] by 100 1.000 [1. 1.] median 20 mean wait 22.1 | score 0.519
+past       0.15     checks/game 0.90 looks 0.72 | said 0.75 right 0.29 | by 50 0.997 [0.98 1.  ] by 100 1.000 [1. 1.] median 17 mean wait 18.7 | score 0.502
+past       0.40     checks/game 1.24 looks 1.27 | said 0.74 right 0.31 | by 50 1.000 [1. 1.] by 100 1.000 [1. 1.] median 14 mean wait 14.4 | score 0.396
+nomove7    passive  checks/game 0.46 looks 0.00 | said 0.74 right 0.72 | by 50 0.004 [0.   0.02] by 100 0.009 [0.   0.05] median 101 mean wait 100.6 | score 0.462
+nomove7    0.05     checks/game 0.66 looks 0.35 | said 0.72 right 0.71 | by 50 0.012 [0.   0.06] by 100 0.031 [0.   0.12] median 101 mean wait 99.6 | score 0.460
+nomove7    0.15     checks/game 0.78 looks 0.55 | said 0.73 right 0.63 | by 50 0.038 [0.   0.12] by 100 0.106 [0.02 0.3 ] median 101 mean wait 96.7 | score 0.480
+nomove7    0.40     checks/game 1.13 looks 1.02 | said 0.72 right 0.65 | by 50 0.025 [0.   0.08] by 100 0.065 [0.01 0.19] median 101 mean wait 98.3 | score 0.425
+0.05 false alarms max 0.117 price score 0.5084 [0.4986 0.5182] wait vs passive 0.80 diff [-14.9 2.8] False
+0.15 false alarms max 0.078 price score 0.4933 [0.4797 0.5068] wait vs passive 0.68 diff [-17.7 -0.9] True
+0.40 false alarms max 0.196 price score 0.4314 [0.4155 0.4472] wait vs passive 0.52 diff [-22.2 -6.4] True
+Q0 True
+Q1 [False, True, False]
+Q2 [False, True, False]
+Q3 [False, False, False]
+Q4 [False, True, True]
+WHOLE True

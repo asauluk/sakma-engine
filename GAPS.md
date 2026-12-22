@@ -22,7 +22,11 @@ Alarms of this general kind already exist outside games. [PITMonitor](https://ar
 
 **What is still missing.** I found no such alarm for a player's guess about hidden pieces, working only from what comes into view. That is a new use of known tools, not a new method. Fog chess gives a cheap way to build one: each time a hidden square comes into view, the engine can check what it had predicted there.
 
-**We tried one, and it failed.** We wrote the rules first and played 9,000 fresh games. The old network was 74% sure of a castling enemy's king square and right 23% of the time, and its own doubt never rose. Our alarm caught this within 50 games in only 12% of runs, against a bar of 80%. False alarms stayed at 6 to 7% over 100 games. Shown every hidden square, the same alarm needed about 11 games. The engine rarely looked at the square it was wrong about.
+**Our first try failed.** We wrote the rules first and played 9,000 fresh games. The old network was 74% sure of a castling enemy's king square and right 23% of the time, and its own doubt never rose. Our alarm caught this within 50 games in only 12% of runs, against a bar of 80%. False alarms stayed at 6 to 7% over 100 games. Shown every hidden square, the same alarm needed about 11 games. The engine rarely looked at the square it was wrong about.
+
+**A second try worked on that failure.** We wrote the rules first again and played 26,800 fresh games. An alarm that follows the king guess alone caught the same failure within 50 games in 93% of runs, with no change to how the engine plays. The usual wait was 25 games. Letting the engine look at its favourite king square on purpose cut the wait to 17 games and cost about 0.7 points in 100 (range 2.0 lost to 0.7 gained). That passed our rule at one of three price levels, by a thin margin, so it needs a repeat.
+
+**What it still misses.** The alarm did not notice an enemy that stopped following the move 7 rule. The engine was too sure overall (said 77%, right 65%), but on the squares it could check it was about right. The squares you can check are not always the ones where you are wrong.
 
 **The weak points.** Squares that come into view are not a random sample, so the alarm could mislead. The repair also showed no gain against Misty, so the benefit is proven only against our own engine.
 
@@ -88,7 +92,7 @@ None of these four is proven against Misty. Three scored higher there, but the r
 - **Pointed at the wrong square.** A clue about the hidden king pointed to where it had just left. A control run caught it, and the earlier numbers were thrown out.
 - **Doubled an effect by accident.** One Art of War pattern went to the sealed games when it should not have. That sealed set is used up and can’t be replaced.
 - **Called draws too early.** The referee code ended 88 Stockfish games one move too soon. They were resumed and finished.
-- **Was too hopeful.** Claude wrote odds for 12 chess ideas before testing them, averaging 43%. None of the 12 passed. Ideas that did work had no odds written down, so this is a warning sign and not a fair score.
+- **Was too hopeful.** Claude wrote odds for 12 chess ideas before testing them, averaging 43%. None of the 12 passed. A thirteenth, given 20%, then passed narrowly (looking at the king square on purpose). Ideas that did work had no odds written down, so this is a warning sign and not a fair score.
 
 **What we do differently now**
 

@@ -13,7 +13,7 @@ This is independent work. There is no paper, no university behind it, and no mac
 ## What we have found so far
 
 1. **Better information helped where no attitude to risk did.** We tried caution, boldness and switching between them, in a study of about 80,000 games. Nothing beat playing the best average. Repairing the engine's picture of the hidden pieces scored 56.4% over 4,000 fresh games. ([016](log/016-how-much-risk-should-a-fog-chess-engine-take.md), [017](log/017-the-networks-picture-of-the-opponent-was-out-of.md))
-2. **A model goes out of date when behaviour changes, and doesn't notice.** We taught the engine to castle early. Its picture of the opponent still came from games without castling. When it was fairly sure where the king was, it was right 21% of the time. After retraining, 62%. We then built an alarm to catch this kind of failure early, and it failed its main test. ([017](log/017-the-networks-picture-of-the-opponent-was-out-of.md), [030](log/030-can-an-alarm-tell-when-the-guess-is-out-of-date.md))
+2. **A model goes out of date when behaviour changes, and doesn't notice.** We taught the engine to castle early. Its picture of the opponent still came from games without castling. When it was fairly sure where the king was, it was right 21% of the time. After retraining, 62%. Our first alarm for this failed. A second one, which follows only the guess about the king, caught this failure within 50 games in 93% of runs but missed another kind of change. ([017](log/017-the-networks-picture-of-the-opponent-was-out-of.md), [030](log/030-can-an-alarm-tell-when-the-guess-is-out-of-date.md), [031](log/031-does-following-the-king-guess-alone-make-a-better.md))
 3. **What the opponent did not do is evidence.** If the enemy could have taken our king last turn, it would have. Using that to sense new danger scored 54.1% over 1,000 fresh games. ([018](log/018-can-the-engine-sense-danger-to-its-king.md))
 4. **First-round winners are often luck.** Several ideas looked good in a first round and vanished on fresh games. ([006](log/006-does-studying-mistys-games-help-against-misty.md), [016](log/016-how-much-risk-should-a-fog-chess-engine-take.md), [022](log/022-does-the-risk-result-hold-three-moves-ahead.md), [026](log/026-does-guarding-attacked-men-help.md))
 
@@ -50,7 +50,7 @@ This creates a numbered file in `log/` from the template. Write the pass rule be
 ```
 python lab.py index     # rebuilds LOG.md
 python lab.py check     # looks for files that should stay private
-git add -A && git commit -m "Log experiment 031" && git push
+git add -A && git commit -m "Log experiment 032" && git push
 ```
 
 ## How we work

@@ -34,3 +34,4 @@ Built by `python lab.py index`. Edit the files in `log/`, not this one.
 | 028 | 2026-12-22 | [How does it do against Stockfish?](log/028-how-does-it-do-against-stockfish.md) | mixed | It works. Stockfish still wins |
 | 029 | 2026-12-22 | [Danger to every piece, or simply more guesses?](log/029-danger-to-every-piece-or-simply-more-guesses.md) | passed | 52.3% and 52.0%, both by a thin margin |
 | 030 | 2026-12-22 | [Can an alarm tell when the guess is out of date?](log/030-can-an-alarm-tell-when-the-guess-is-out-of-date.md) | failed | Caught the known failure in 12% of runs, needed 80% |
+| 031 | 2026-12-22 | [Does following the king guess alone make a better alarm?](log/031-does-following-the-king-guess-alone-make-a-better.md) | mixed | Caught the known failure in 93% of runs, missed a second kind |

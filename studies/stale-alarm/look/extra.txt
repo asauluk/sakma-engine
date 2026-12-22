@@ -1,0 +1,15 @@
+1. calibration games resampled too: past failure wait, looking minus passive; share by 50; false alarms by 100 (old, new)
+passive by 50 [0.74 0.93 0.99] false alarms old [0.   0.05 0.22] new [0.   0.04 0.16] wait diff 98.3% [0. 0. 0.] share of draws shorter 0.000 at least a quarter shorter 0.00
+0.05 by 50 [0.92 0.99 1.  ] false alarms old [0.02 0.14 0.37] new [0.02 0.07 0.23] wait diff 98.3% [-22.3  -4.8   7.2] share of draws shorter 0.823 at least a quarter shorter 0.31
+0.15 by 50 [0.97 1.   1.  ] false alarms old [0.02 0.09 0.23] new [0.   0.04 0.12] wait diff 98.3% [-26.7  -8.2   2.4] share of draws shorter 0.980 at least a quarter shorter 0.68
+0.40 by 50 [1. 1. 1.] false alarms old [0.02 0.09 0.24] new [0.07 0.2  0.4 ] wait diff 98.3% [-28.3 -12.1  -3.3] share of draws shorter 1.000 at least a quarter shorter 0.96
+2. stated and right: all fairly sure turns with king hidden, against the turns that got checked
+known_new passive all turns: said 0.75 right 0.73 (n 20494) | checked: said 0.72 right 0.68 (n 412) 
+known_new 0.15 all turns: said 0.76 right 0.73 (n 59982) | checked: said 0.69 right 0.66 (n 2397) | by a look: said 0.65 right 0.61 (n 1330)
+nomove7 passive all turns: said 0.77 right 0.65 (n 10747) | checked: said 0.74 right 0.72 (n 276) 
+nomove7 0.15 all turns: said 0.78 right 0.65 (n 10488) | checked: said 0.73 right 0.63 (n 470) | by a look: said 0.68 right 0.54 (n 221)
+known_old passive all turns: said 0.83 right 0.82 (n 20291) | checked: said 0.78 right 0.76 (n 691) 
+known_old 0.15 all turns: said 0.84 right 0.82 (n 19584) | checked: said 0.77 right 0.72 (n 1148) | by a look: said 0.74 right 0.70 (n 584)
+past passive all turns: said 0.83 right 0.46 (n 11413) | checked: said 0.73 right 0.28 (n 310) 
+past 0.15 all turns: said 0.84 right 0.47 (n 11035) | checked: said 0.75 right 0.29 (n 540) | by a look: said 0.72 right 0.22 (n 260)
+3. checks until the median warning {'passive': 13.0, '0.05': 15.2, '0.15': 15.3, '0.40': 17.4}
