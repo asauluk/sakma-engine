@@ -28,6 +28,8 @@ Work this project builds on or uses.
 - **Austin Parker, Dana Nau and V. S. Subrahmanian**, "Overconfidence or Paranoia? Search in Imperfect-Information Games" (AAAI 2006). Average against worst-case play in Kriegspiel. Our risk study extends this question. https://www.cs.umd.edu/~nau/papers/parker2006overconfidence.pdf
 - **Stockfish** (GPL-3.0). Opponent and judge, run as a separate program. https://github.com/official-stockfish/Stockfish
 - **python-chess**, Niklas Fiekas (GPL-3.0-or-later). Referee for the normal chess matches. https://github.com/niklasf/python-chess
+- **Vladimir Dal**, Explanatory Dictionary; **Brockhaus and Efron**, Encyclopedic Dictionary; **Max Vasmer**, Etymological Dictionary. Meaning and origin of "sakma".
+- **V. I. Tantsiura and O. O. Peresada**, article on the military and strategic role of Sloboda Ukraine from the 14th to the early 17th century (Visnyk of V. N. Karazin Kharkiv National University, No. 1119, 2014, in Ukrainian). Uses "sakma" for Tatar routes across the steppe, such as the Izium sakma. https://periodicals.karazin.ua/uahistory/article/download/1386/1143/
 - **Claude**, Anthropic. Wrote the code, ran the experiments and drafted the text, under Marko Asauľuk's direction.
 - **opowell**, obscuro-chess. An open project in the same field, found late and not yet compared with ours. https://github.com/opowell/obscuro-chess
 - **PITMonitor** (2026). Raises an alarm when a model's calibration changes. Earlier work for our alarm test. https://arxiv.org/abs/2603.13156

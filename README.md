@@ -2,13 +2,23 @@
 
 # sakma-engine
 
-*A sakma is the track riders leave behind. Scouts read it to learn what they can't see.*
+> **sakma** (сакма) *noun, historical*
+> 1. The track left on the steppe by passing riders.
+> 2. That track as evidence: frontier scouts read it to judge how many had passed, and which way they went.
+>
+> *Origin: probably Turkic.*
 
 An open notebook on one question: **how should a machine decide when it can't see the whole board?**
 
 In fog of war chess you see only the squares your pieces can move to, and you win by taking the king. We built a small engine that guesses what it can't see, then ran experiments on it. Every experiment is logged here, including the ones that failed.
 
 This is independent work. There is no paper, no university behind it, and no machine learning breakthrough.
+
+## Where this started
+
+Sakma began as a way to study the battlefield in Russia's war against Ukraine: how to reason when the picture is late and incomplete. Chess became the test bench, because in chess we can lift the fog and check who was right.
+
+The map research lives in a separate private repository, `sakma-maps`, and its methods stay closed on purpose. This engine is not trained on battlefield data.
 
 ## What we have found so far
 
