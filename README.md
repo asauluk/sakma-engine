@@ -69,7 +69,7 @@ What helped was fixing the engine's outdated picture of its opponent: 56.4% over
 |---|---|
 | Misty, in fog | 51% over 120 games, about level, but with Misty held to a short time and less memory. At its normal settings we expect Misty to be stronger |
 | Stockfish 16, in fog, using our engine's guesses | 49% over 200 games |
-| Stockfish 16 at full strength, normal chess | Lost 40 of 40 |
+| Stockfish 16 at full strength, normal chess | An earlier version lost 40 of 40 |
 
 In normal chess, at the strength of the playable page, we estimate about 1600 on the Lichess blitz scale. That comes from games against the Maia bots. The engine has never played on Lichess, and this is not a Chess.com rating. [How we measure](research/log/034-how-strong-is-each-version.md)
 
