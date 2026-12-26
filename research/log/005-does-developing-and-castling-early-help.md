@@ -7,7 +7,7 @@ short: 55% in self-play, not confirmed against Misty
 ---
 # Does developing and castling early help?
 
-**Question.** Marko's opening rule: develop fully and castle by move 7. Our engine almost never castled.
+**Question.** My opening rule: develop fully and castle by move 7. Our engine almost never castled.
 
 **Pass rule, written before running.** 95% interval of the score above 50% (E10c).
 

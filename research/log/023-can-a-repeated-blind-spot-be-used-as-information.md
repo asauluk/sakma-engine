@@ -7,7 +7,7 @@ short: 51.4% in games, not proven
 ---
 # Can a repeated blind spot be used as information?
 
-**Question.** Marko's idea: a weakness that repeats can be accounted for. Tried on unseen strikes against our queen.
+**Question.** The idea: a weakness that repeats can be accounted for. Tried on unseen strikes against our queen.
 
 **Pass rule, written before running.** Better ranking of dangerous moves, then above 50% on 2,000 fresh games (R14).
 

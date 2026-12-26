@@ -71,7 +71,7 @@ The gains came from sound basics, a better guess and a longer look ahead. None c
 
 | What was wrong | Fix | Gain |
 | --- | --- | --- |
-| The engine almost never castled | Reward early development and castling, from Marko’s move 7 rule | 55% over 700 fresh games |
+| The engine almost never castled | Reward early development and castling, castled by move 7 | 55% over 700 fresh games |
 | We thought looking further ahead didn’t help, after only 120 games | Tested again on 600 games | 56% at two moves ahead, 60% at three |
 | The guessing network had rarely seen a castled king | Retrained it on games with castling | 56.4% over 4,000 fresh games |
 | The engine didn’t notice danger to its own king | Used what the enemy did *not* do: if it could have taken our king last turn, it would have | 54.1% at one move ahead, 53.5% at three |
@@ -87,14 +87,14 @@ None of these four is proven against Misty. Three scored higher there, but the r
 | Study Misty’s own games | +11 points | 0 on new games, +8 pooled (range -2 to +18) |
 | More guessed boards to protect the queen | 53.7% | 51.4% (range 49.4 to 53.4) |
 
-**Claude’s own mistakes**
+**Mistakes along the way**
 
-- **Missed Misty.** Claude searched one site for existing engines and stopped. Marko found it. It is now our main sparring partner.
-- **Got the style wrong.** Claude built “sacrifice and strike” when Marko had said zugzwang first. It was rebuilt after Marko corrected it.
+- **Missed Misty.** The first search for existing engines checked one site and stopped. Misty turned up later and became the main sparring partner.
+- **Got the style wrong.** The first version was built to sacrifice and strike. The plan had been zugzwang first, so it was rebuilt.
 - **Pointed at the wrong square.** A clue about the hidden king pointed to where it had just left. A control run caught it, and the earlier numbers were thrown out.
 - **Doubled an effect by accident.** One Art of War pattern went to the sealed games when it should not have. That sealed set is used up and can’t be replaced.
 - **Called draws too early.** The referee code ended 88 Stockfish games one move too soon. They were resumed and finished.
-- **Was too hopeful.** Claude wrote odds for 12 chess ideas before testing them, averaging 43%. None of the 12 passed. A thirteenth, given 20%, then passed narrowly (looking at the king square on purpose). Ideas that did work had no odds written down, so this is a warning sign and not a fair score.
+- **Was too hopeful.** The AI wrote odds for 12 chess ideas before testing them, averaging 43%. None of the 12 passed. A thirteenth, given 20%, then passed narrowly (looking at the king square on purpose). Ideas that did work had no odds written down, so this is a warning sign and not a fair score.
 
 **What we do differently now**
 

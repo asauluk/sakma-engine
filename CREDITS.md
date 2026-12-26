@@ -16,7 +16,6 @@ Work this project builds on or uses.
 - **melkon13**, "Fog of War: Tips I Wish I Had From the Start" (Chess.com blog, not openly licensed, cited only). https://www.chess.com/blog/melkon13/fog-of-war-tips-i-wish-i-had-from-the-start
 - **Lichess**, rated standard games with Stockfish evaluations (CC0). Used for the castling study. https://huggingface.co/datasets/Lichess/standard-chess-games
 - **Michael Buro**, "Statistical Feature Combination for the Evaluation of Game Positions" (1995). Earlier work on fitting a position score to winning chances with logistic regression. https://arxiv.org/abs/cs/9512106
-- **Marko Asauľuk**, "Art of War" decision support skill (MIT License). Its reading of Sun Tzu's chapters guided the engine's strategy tests.
 - **FIDE**, Laws of Chess (in force from 1 January 2023). Cited by article number with our own summaries; the text is not stored because we found no reuse licence. https://handbook.fide.com/chapter/E012023
 - **Wikipedia**, "Zugzwang". https://en.wikipedia.org/wiki/Zugzwang
 - **C. Forsyth (Reyth)**, Chess.com post reading Sun Tzu's five factors as chess habits (not openly licensed, cited only). https://www.chess.com/blog/Reyth/aow
@@ -30,7 +29,7 @@ Work this project builds on or uses.
 - **python-chess**, Niklas Fiekas (GPL-3.0-or-later). Referee for the normal chess matches. https://github.com/niklasf/python-chess
 - **Vladimir Dal**, Explanatory Dictionary; **Brockhaus and Efron**, Encyclopedic Dictionary; **Max Vasmer**, Etymological Dictionary. Meaning and origin of "sakma".
 - **V. I. Tantsiura and O. O. Peresada**, article on the military and strategic role of Sloboda Ukraine from the 14th to the early 17th century (Visnyk of V. N. Karazin Kharkiv National University, No. 1119, 2014, in Ukrainian). Uses "sakma" for Tatar routes across the steppe, such as the Izium sakma. https://periodicals.karazin.ua/uahistory/article/download/1386/1143/
-- **Claude**, Anthropic. Wrote the code, ran the experiments and drafted the text, under Marko Asauľuk's direction.
+- **Claude**, Anthropic. Wrote the code, ran the experiments and drafted the text, under my direction.
 - **opowell**, obscuro-chess. An open project in the same field, found late and not yet compared with ours. https://github.com/opowell/obscuro-chess
 - **PITMonitor** (2026). Raises an alarm when a model's calibration changes. Earlier work for our alarm test. https://arxiv.org/abs/2603.13156
 - **World-model error in robots** (2025). Uses prediction error to spot unfamiliar situations. Earlier work for our alarm test. https://arxiv.org/abs/2503.02552

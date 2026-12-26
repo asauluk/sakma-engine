@@ -48,10 +48,10 @@ Going with winning isn't causing it. The best few then go to the engine study to
 - Full practice set, 80,000 games: 3 runs with nothing planted gave no false pass. With effects of about 0.5 points planted, safe moves and men around the king passed 3 times out of 3, two fronts never. So 0.5 points is about the smallest effect we can see.
 - Fog, 3,000 games: 10 runs with nothing planted gave no false pass. With effects of about 2.8 points planted, men around the king and two fronts each passed 9 times out of 10. **Safe moves never passed**, because it nearly repeats mobility, which the engine's score already contains. In fog, this method can't credit or reject safe moves. Smaller fog effects can also be missed.
 
-## If Marko moves a label
+## If a label moves
 Edit `map.txt`, then run `build.py giles_lines.csv` and `write_md.py`. A line moved to "doesn't fit" doesn't change the counters. Remove a counter from the study by deleting it from `SIGN`, before the real run.
 
-## Order of work once Marko says go
+## Order of work
 `snap.py` and `fog_snap.py` on the practice sets, `learn.py real`, report, then the sealed sets once.
 
 ## Checksums (sha256)
@@ -65,7 +65,7 @@ Edit `map.txt`, then run `build.py giles_lines.csv` and `write_md.py`. A line mo
 ## Changes made after the stress check, before the real run (2026-12-22)
 - King exits is a two-way test (see STRESS.md).
 - The sealed scoring is now written (`learn.py sealed`): score bands, scaling and weights come from practice games only. A counter is confirmed if its Holm-corrected interval is above zero and its direction on the sealed games matches practice at both moments. Tried on invented results: a planted effect was confirmed, two unplanted counters were not.
-- Marko handed the labels over on 2026-12-22: "stress it and if it checks out just see how you can use it".
+- 2026-12-22: the labels were left to the AI, with the instruction to stress them and use them only if they hold.
 
 ## Practice result, and what goes to the sealed games (written before opening them, 2026-12-22)
 - Ordinary, 80,000 games. Passed step 1: development, centre control, cut-off pieces, safe moves. On its own feet: development only. The other three carry much the same information.

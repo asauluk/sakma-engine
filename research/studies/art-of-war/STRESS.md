@@ -12,6 +12,6 @@ Holds up if all three are true:
 ## Result (before any game result was looked at)
 1. **Passes.** The passes agree on 93.8% of lines, kappa 0.88. 24 lines changed. Most were images (musical notes, water, crossbows) or definitions that the first pass had swept in with their neighbours. The stricter label was taken each time, so the totals are now 104 fit, 27 only in fog, 254 don't.
 2. **Passes.** Every counter keeps at least one line.
-3. **Failed for one counter, now corrected.** King exits was set to point the way of Marko's squeeze. Sun Tzu's own line (7.36, leave an outlet) points the opposite way. It is now a two-way test: whichever side wins is reported.
+3. **Failed for one counter, now corrected.** King exits was set to point the way of my squeeze. Sun Tzu's own line (7.36, leave an outlet) points the opposite way. It is now a two-way test: whichever side wins is reported.
 Conflicts with zugzwang: 11.25 and 11.27 say nothing about surrounded men fighting harder, so they no longer count. 17 lines remain.
 A leftover doubt: 11.11 says not to attack contested ground, while 10.3 and 10.8 say to take key ground first. The key-square counters follow 10.3 and 10.8.

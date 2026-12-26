@@ -7,7 +7,7 @@ short: About level with a time-limited Misty in fog
 ---
 # How strong is each version?
 
-**Question.** Marko asked for a rating of every version from now on.
+**Question.** What rating does each version get, measured the same way every time?
 
 **How it is measured.** In fog, our own ladder, with the first version set at 1000. In normal chess, games against the Maia bots, whose Lichess ratings are known. The rules were written first.
 

@@ -7,7 +7,7 @@ short: It squeezed more and finished less
 ---
 # Can the engine win by squeezing the opponent into zugzwang?
 
-**Question.** Marko's signature style: take away good moves until the enemy opens its own king, then strike.
+**Question.** The style I wanted: take away good moves until the enemy opens its own king, then strike.
 
 **Pass rule, written before running.** The full sequence happens more often than for the balanced engine, and the score stays above 45% (E7).
 

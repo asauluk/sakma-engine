@@ -7,7 +7,7 @@ short: 50.4%, no difference
 ---
 # Should the trap leave one false way out?
 
-**Question.** Sun Tzu says to leave a surrounded enemy an outlet. Marko's zugzwang closes every one.
+**Question.** Sun Tzu says to leave a surrounded enemy an outlet. A zugzwang closes every one.
 
 **Pass rule, written before running.** 95% interval of the score above 50%, 800 fog games (E11).
 

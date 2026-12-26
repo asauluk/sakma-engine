@@ -7,7 +7,7 @@ short: It works. Stockfish still wins
 ---
 # How does it do against Stockfish?
 
-**Question.** Marko asked for a plain check against the standard engine, and for any kind of position where ours has the upper hand.
+**Question.** A plain check against the standard engine. Is there any kind of position where ours has the upper hand?
 
 **Pass rule, written before running.** Set beforehand for "works", "decent at normal chess" and "strong at fog" (E24, E25).
 

@@ -73,7 +73,7 @@ Engine: today's engine/fog.cpp (md5 e05b6c43, 2026-12-22 11:08 UTC), net2, best 
 
 Nothing passed. The finding holds for the stronger engine, for effects above about 2 points. For comparison, better information at this depth (engine study, 600 games each): retrained guess 56.6% [52.9 60.2], king danger sense 53.5% [50.2 57.0]. That sense is itself a targeted form of caution, so "neutral" here means no caution beyond it.
 
-## The blind spot as information: strikes on our queen (R14, Marko's idea)
+## The blind spot as information: strikes on our queen (R14, my idea)
 Files: queen/. Danger = after our move the enemy could take our queen at a profit, checked on the true board for study only.
 - **It differs between moves of the same turn,** unlike the too-hopeful error above. The share of 200 guessed boards ranks a dangerous and a safe move of one turn in the right order 95.3% of the time.
 - **Learned situations added almost nothing:** 95.6%, gain +0.3 points [-0.04 +0.69], just short of the pass rule. Tested on 136,357 moves from 1,000 fresh games.

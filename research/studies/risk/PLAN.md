@@ -97,8 +97,8 @@ Claude's guesses: some arm passes 20%. Full caution loses 75%. Bold loses 80%.
 
 R13 round one (800 games each): half cautious 0.527 [0.494 0.559], half bold 0.459, full caution 0.427, bold when behind 0.467, cautious when behind 0.489. Half caution goes to 2,000 fresh games.
 
-# R14 The blind spot is itself information: unseen strikes on the queen (Marko's idea, written 2026-12-22 before any run)
-Marko: a repeated weakness is information and can be accounted for. In lost games the costliest turn was not foreseen 42% of the time, and the queen was lost 41% of the time.
+# R14 The blind spot is itself information: unseen strikes on the queen (my idea, written 2026-12-22 before any run)
+A repeated weakness is information and can be accounted for. In lost games the costliest turn was not foreseen 42% of the time, and the queen was lost 41% of the time.
 Danger = after our move, on the true board, an enemy piece can take our queen at a profit (queen undefended, or the attacker worth at least 200 less). Used as a study label only.
 What the engine says now = share of 200 guessed boards on which that is so (calibrated).
 Learned estimate = logistic model on what the player can know: that share, split into boards where the queen was already open to capture before our move (unlikely in truth, since the enemy just declined it) and boards where our move opens it; the network's odds of a hidden attacker on each line into the fog; number of such lines and hidden knight squares; queen defended or moved; how far forward it stands; unseen queen, rooks, minor pieces; stage; whether we just lost a piece to something.
@@ -108,7 +108,7 @@ Training 2,000 games of the engine (md5 as R13, one move ahead for speed; seeds 
 Then Misty only if passed: 60 paired seeds, direction only unless the interval is above 0.
 Claude's guesses: R14a passes 80%, R14b 35%.
 **R14a result** (1,000 fresh games, 136,357 moves, 1,930 dangers). The danger does differ between moves of a turn: the plain share of 200 guessed boards ranks a pair right 95.3% of the time. The learned estimate 95.6%, gain +0.3 points [-0.04 +0.69]: just misses. It saves 0.0007 bits [0.0002 0.0012]. So R14a did NOT pass as written. Of all queen dangers, 84% are rated 5% or more by 200 boards, so at least for the queen the danger is mostly in the engine's picture. With only 16 boards a 5% danger shows on none of them 44% of the time.
-**Change before R14b, no game played yet:** a third development arm, "share only": the same correction using the calibrated share of 200 boards and nothing learned about situations. It tells whether a gain comes from seeing more boards or from Marko's learned situations. 400 games as the others.
+**Change before R14b, no game played yet:** a third development arm, "share only": the same correction using the calibrated share of 200 boards and nothing learned about situations. It tells whether a gain comes from seeing more boards or from my learned situations. 400 games as the others.
 **R13 result:** half caution 0.500 [0.481 0.522] on 2,000 fresh games. Nothing passed, so the finding holds three moves ahead, for effects above about 2 points.
 **R14b development** (400 games each): learned w=1 0.520 [0.474 0.566], learned w=2 0.520 [0.472 0.568], share only 0.537 [0.495 0.584]. By the rule the best, share only, plays the 2,000 fresh games.
 **R14b result:** share only 0.514 [0.494 0.534] on 2,000 fresh games: NOT passed. No Misty games, as the rule says. The learned versions did not get fresh games.

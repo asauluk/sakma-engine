@@ -7,7 +7,7 @@ short: One at a time beats all at once, not the plain engine
 ---
 # All aims at once, or one at a time?
 
-**Question.** Safe first, then scout, then strike or squeeze, following Marko's Art of War skill.
+**Question.** Safe first, then scout, then strike or squeeze, following an Art of War reading.
 
 **Pass rule, written before running.** 95% interval of the score above 50%, 1,000 games (E12, E13).
 

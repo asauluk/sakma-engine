@@ -75,12 +75,12 @@ Castling rules differ in fog: it is legal out of, through and into attack, with 
 
 ---
 
-Frameworks from Marko Asauľuk's Art of War decision support skill, applied to the chess engine only.
+Frameworks from my Art of War decision support skill, applied to the chess engine only.
 
 1. **Be hard to beat first (ch. 4).** Castle and block open lines to the king. Tested: passes.
 2. **Then buy intelligence (ch. 13).** Learn the castling side, then the square. Tested: worth up to 3.5 and 10 points.
 3. **Attack where they are weak (ch. 6).** Strike before they castle, or once they have lost the right. Fog untested.
-4. **Shape their choice (ch. 7).** Marko's zugzwang: take away safe castling and quiet moves until the king has to step out. Fog untested.
+4. **Shape their choice (ch. 7).** My zugzwang: take away safe castling and quiet moves until the king has to step out. Fog untested.
 
 ## Next tests
 1. The two king-safety changes against Misty.

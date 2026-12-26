@@ -10,7 +10,7 @@ Players compared, identical search in all but the first two: random; greedy (tak
 
 E1 Does learning the hidden position help? Learned vs uniform, 600 games, colours swapped. Pass: 95% interval of the score above 0.50.
 E2 How much is hidden information worth? Learned vs cheat and uniform vs cheat.
-E3 Marko's style: enemy mobility x3, king pressure x4, own material valued at 0.7. Same network and search, vs the normal style. "Costs little" if the interval's lower end is at least 0.45. Also check it really gives up material: share of wins in which it was 3 or more pawns down at some point.
+E3 my style: enemy mobility x3, king pressure x4, own material valued at 0.7. Same network and search, vs the normal style. "Costs little" if the interval's lower end is at least 0.45. Also check it really gives up material: share of wins in which it was 3 or more pawns down at some point.
 E4 Habits: opponent A likes to advance on files e-h, opponent B on files a-d. Fine-tune the network on games against A only.
   Pass: specialist's score vs A beats the general network's by at least 0.03, interval above 0.
   The switch question: what does the specialist lose when the opponent switches to B?
@@ -19,7 +19,7 @@ Evaluation games use new seeds, never training games.
 # E5 left out
 It used one person's private game history, so neither the data nor the result is published.
 
-# E6 Marko's question: does training on fog first make a stronger normal-chess engine? (written before any E6 run)
+# E6 My question: does training on fog first make a stronger normal-chess engine? (written before any E6 run)
 One network, two uses: it reads the board (enemy pieces it cannot see are blank, plus a "visible" plane) and predicts the game result. Player = the network's judgment of the position after each legal move, one move ahead, full board, normal chess (taking the king wins, as in our engine).
 Arms, all with the same total number of training positions, fog included in the budget:
  N normal only; F first half fog views, then normal; R first half with the same share of enemy pieces hidden at random, then normal.
@@ -28,7 +28,7 @@ Strength: every F and R network plays the N network of the same seed and budget,
 Pass, per budget: F's score against N above 0.50 with the 95% interval (over seeds and game pairs) excluding 0.50, and F also above R if we want to credit fog itself.
 Claude's guesses beforehand: 50% that fog-first learns faster at small budgets, 10% that it is stronger at the full budget.
 
-# E7 Marko's order: squeeze into zugzwang, king opened by the enemy's own move, strike (rule written after tuning on development seeds, before the final seeds)
+# E7 My order: squeeze into zugzwang, king opened by the enemy's own move, strike (rule written after tuning on development seeds, before the final seeds)
 Chosen setting: 40 per safe move taken away, 30 per step of king exposure. Squeezed = enemy with 6+ men has 13 or fewer safe moves (lowest tenth or so). Sequence = squeezed, then within 5 turns the enemy's own move opens its king to 3+ attacked squares, then we take the king within 10 turns.
 Final: 800 new games against balanced, next to balanced against itself on the same seeds. Pass: full sequence more often, interval above 0, and score lower end at least 0.45.
 
@@ -46,8 +46,8 @@ E9b Learn this opponent: fine-tune the hidden-piece network on the saved Misty g
 
 # E10 Where is the king? (written before running)
 E10a Placement: in self-play positions from new seeds where the enemy king is hidden, the odds the network gives the true king square, by move number. Baseline: how often kings stand on each square at that move number, for that colour, in separate training games, limited to squares we cannot see. Pass: network better in bits, interval above 0 (by game).
-E10b Marko's question, does the reply to a threat give the king away? For every enemy reply, compare the network's odds on the hidden king before and after it. Replies after we newly attack a visible enemy piece ("provocations") against replies after ordinary moves. To keep direct sight apart, only count turns where the king stayed hidden, and subtract what is learned merely from squares that changed visibility by also scoring a version in which the reply is ignored (memory frozen, only sight updated). Pass: provocations give more reply-information than ordinary moves, interval above 0. Claude's guesses beforehand: 70% that provoking helps against simple opponents, 30% against Misty.
-E10c Marko's move-7 rule: how often our engine castles, by which move, and the score by when the king leaves the centre. Then the same engine with a reward for castling and developing by move 7. Pass: scores above 0.50 against the engine without the reward, interval above 0.50.
+E10b my question, does the reply to a threat give the king away? For every enemy reply, compare the network's odds on the hidden king before and after it. Replies after we newly attack a visible enemy piece ("provocations") against replies after ordinary moves. To keep direct sight apart, only count turns where the king stayed hidden, and subtract what is learned merely from squares that changed visibility by also scoring a version in which the reply is ignored (memory frozen, only sight updated). Pass: provocations give more reply-information than ordinary moves, interval above 0. Claude's guesses beforehand: 70% that provoking helps against simple opponents, 30% against Misty.
+E10c my move-7 rule: how often our engine castles, by which move, and the score by when the king leaves the centre. Then the same engine with a reward for castling and developing by move 7. Pass: scores above 0.50 against the engine without the reward, interval above 0.50.
 Claude's guess for the later "leave one false way out" test: 60% that it beats taking away every safe move.
 
 # E9c Final Misty comparison (written after 79 paired seeds gave the Misty-studied network +11 points, interval -2 to +25, not yet a pass)
@@ -61,7 +61,7 @@ One extension, then we stop whatever it shows. Four engines on the same new seed
 5. Variants, in this order: sniper pawn (a pawn takes an unguarded rook from a distance: how far does a rook's worth fall, and how many pieces get tied to guarding?), secret queen, trophy chess (only captured rooks and bishops come back for the capturer; self-play), antichess (zugzwang measure only).
 
 # E11 One false way out, or none? (written before running)
-From Sun Tzu ("leave an outlet when you surround"), against Marko's zugzwang (take every safe move).
+From Sun Tzu ("leave an outlet when you surround"), against my zugzwang (take every safe move).
 Exits = squares next to the enemy king not held by its own men. Closed = we attack it. False = we attack it only with pieces the enemy cannot see, so it looks safe and is not.
 "Close all": reward for every exit we attack, seen or not. "False way out": the same reward, plus a bonus when every exit is attacked and exactly one of them looks safe. Same network, search, thinking time and opening rule (40). Weights picked on development seeds, then fresh seeds.
 Main test, in fog: False way out against Close all, 800 games. Pass: score above 0.50, interval above 0.50. Same match with both sides seeing everything: we expect no gain there, because the trap needs fog.
@@ -73,7 +73,7 @@ Claude's guess beforehand: 60% that the false way out does better in fog.
 Secure: castling study's settings (bonus 60 for castling, cost 60 for losing both rights, cost 20 per open line to our king while the enemy queen lives), on top of the opening rule. Find: reward for looking at squares where the network thinks the hidden enemy king may be (weight picked on development seeds). Squeeze: reward for closed king exits (40, from E11).
 Each part alone, and all three together, against the engine with only the opening rule: 500 games each on the same fresh seeds. A part passes if its interval is above 0.50. The plan "adds up" only if the full plan also beats the best single part head to head, 600 games, interval above 0.50.
 
-# E13 Switching aims, from Marko's Art of War skill (written before running)
+# E13 Switching aims, from my Art of War skill (written before running)
 E12 showed that chasing every aim at once does not add up (46.8%). Here only one aim is active at a time, and the engine picks it from what it knows itself. Translated into chess rules only:
 - Chapter 4, be hard to beat first. SAFE while our king can still castle (first 12 moves, enemy queen alive) or when we are 2+ pawns behind: the castling study's settings.
 - Chapter 13, advance knowledge. SCOUT when safe but no square holds the enemy king with odds of one half: reward for looking where it may be (40).
@@ -107,7 +107,7 @@ The best version by score then plays Misty.
 Result E15: ceiling 63.9% [61.5, 66.3], fair version 50.2% [47.2, 53.1]. The ceiling passes, the fair version does not. Follow-up written before running: the ceiling also learns from the enemy's memory whether our king is attacked right now. A version that only gets that one bit (king attacked: yes or no) on the same 1,000 seeds shows how much of the 64% is hiding and how much is simply not leaving the king to be taken.
 
 # E17 Sniper pawn (written before running)
-Exact rule, our reading of Marko's idea: a pawn may also take an enemy rook further along its two forward diagonals, any distance with nothing in between, as long as no enemy piece or pawn guards that rook. The pawn moves to the rook's square and promotes if that is the last rank. Everything else is normal chess. Alternatives we did not pick: shooting without moving, or along files.
+Exact rule, our reading of my idea: a pawn may also take an enemy rook further along its two forward diagonals, any distance with nothing in between, as long as no enemy piece or pawn guards that rook. The pawn moves to the rook's square and promotes if that is the last rank. Everything else is normal chess. Alternatives we did not pick: shooting without moving, or along files.
 Played with both sides seeing everything and with normal legal-move rules as in our engine (king capture wins), two moves ahead, four random opening moves.
 Rook's worth: (1) one side starts without a rook, the other without a knight or without a bishop, in normal and in sniper chess, 1,000 games each. The rook is worth less if the side without the rook scores better under the sniper rule: difference with an interval above 0. (2) The rook value the engine plays best with: 500 against 400, 325 and 250 in both games, 1,000 games each.
 Pawn's worth: one side starts a random pawn down, normal against sniper, 2,000 games each.
@@ -152,7 +152,7 @@ Result E19. (d) Price 0.35 against none: 70.5% [67.8, 72.9], passed; the secret 
 Limit: the owner is our own engine, so its moves are what the watcher expects. A person will be harder to read.
 
 # E20 Trophy chess (written before running)
-Rule, Marko's version of Crazyhouse: a captured rook or bishop joins the capturer, who may later put it on any empty square instead of making a move. Pawns, knights and queens don't come back. A promoted piece that is captured comes back only if it is a rook or bishop. Everything is visible. A piece in hand counts as much as on the board. Both sides look two moves ahead.
+Rule, my version of Crazyhouse: a captured rook or bishop joins the capturer, who may later put it on any empty square instead of making a move. Pawns, knights and queens don't come back. A promoted piece that is captured comes back only if it is a rook or bishop. Everything is visible. A piece in hand counts as much as on the board. Both sides look two moves ahead.
 Question: are rooks and bishops guarded more, and are even trades avoided, compared with normal chess? 1,500 games each on the same seeds.
 Guarding: share of own rooks and bishops guarded at the end of the owner's own move, from move 5. Pass per piece: trophy minus normal, interval above 0 (by game).
 Even trades: whenever a side can take a guarded rook with a rook, or a guarded bishop with a bishop or knight, how often it does. Pass: lower in trophy chess, interval of the difference below 0. Knight for knight is the comparison that the rule does not touch directly.
@@ -172,7 +172,7 @@ Prior work read first: inverse planning (Baker, Saxe, Tenenbaum 2009), Bayes' Bl
 Method. After each enemy move, for each square where the network puts at least 1% odds on the enemy king (at most 8 squares), we guess 6 boards with the king there, as things stood before the move. On each board our own one-move search scores every enemy move. The evidence for that square is the chance of what we saw: the exact move if we saw it start and land, only the start, only the landing, a capture on a known square, or nothing. The enemy is taken to see only what its guessed pieces see. The logs of the evidence are added to the network's log odds with weight b, and older evidence fades by a factor g a turn.
 b, g and the search temperature are fitted on 1,000 training games and then frozen.
 E21a King: bits saved on the true square over net2 alone, 1,000 fresh self-play games with the move 7 rule, king hidden. Pass: interval above 0 (by game).
-E21b Threats, Marko's question again: the evidence from one reply, after we newly attack a visible piece worth a knight or more, against ordinary moves. Pass: threats give more bits, matched on move number, interval above 0. Claude's guess: it may work now.
+E21b Threats, my question again: the evidence from one reply, after we newly attack a visible piece worth a knight or more, against ordinary moves. Pass: threats give more bits, matched on move number, interval above 0. Claude's guess: it may work now.
 E21c Opponents it was not built on, same frozen settings: an enemy that looks three moves ahead, the squeeze style, one that never learned (guesses hidden pieces at random), one that only grabs material, and Misty (our saved games: replayed, from our side only). Reported for each with interval. "The edge holds" for an opponent if its interval is above 0. Misty is the main one.
 E21d Games: the engine with the improved king odds against the same engine without them, one move ahead, 1,000 fresh games. Pass: interval above 0.50. Then Misty only if this passes.
 
@@ -212,7 +212,7 @@ Ceiling from E15: knowing the answer for free scored 65.6%.
 E22 note: the first network (5 passes over the training moves) had learned them by heart: 0.098 bits on held-out moves against 0.072 for the share of guessed boards. It fails. Next, chosen without the test games: fewer passes, the odds fitted on a training file kept out of training, and the network used together with the share. Also tried: the share of 200 guessed boards instead of 32, with no search on them, which costs little.
 
 Fewer passes plus the share: 0.0690 bits against 0.0716 for the share alone, false warnings 28% against 34% at the level that catches half the dangers. Better, but small.
-Next idea, from Marko's "know what they wouldn't do": the enemy did not take our king on its last turn, so nothing attacked it then. A guessed board on which our king is already attacked now is only possible if the enemy's last move created the attack. Our guesses ignored this. So weigh each guessed board by: 1 if the king is not attacked now; L1 if one piece attacks it and that piece is the one we saw land; L2 if one attacks but we saw another piece land; L3 if one attacks and we did not see the last move; L4 if two or more attack. L1 to L4 fitted on calibration games, 200 boards. Same tests as before (E22a to c).
+Next idea, from my "know what they wouldn't do": the enemy did not take our king on its last turn, so nothing attacked it then. A guessed board on which our king is already attacked now is only possible if the enemy's last move created the attack. Our guesses ignored this. So weigh each guessed board by: 1 if the king is not attacked now; L1 if one piece attacks it and that piece is the one we saw land; L2 if one attacks but we saw another piece land; L3 if one attacks and we did not see the last move; L4 if two or more attack. L1 to L4 fitted on calibration games, 200 boards. Same tests as before (E22a to c).
 
 Result E22a (1,000 fresh games, 75,468 moves, 1,612 of them leaving the king open to capture): weighed 200 boards 0.0696 bits against 0.0768 for 32 boards, saves 0.0072; plain 200 boards save 0.0043 [0.0032, 0.0054]; the "enemy did not take our king" weights save another 0.0029 [0.0023, 0.0035]; the trained network adds only 0.0003 [0.0001, 0.0004] on top and is dropped. Fitted weights 0.51, 0.05, 0.39, 0.16. When half the dangers are caught, 31% of warnings are false (39% with 32 boards) and 0.49% of safe moves get a false warning (0.69%).
 For E22b the danger p is this weighed share for the best six moves. Everything else as set above.
@@ -230,7 +230,7 @@ On top of the current best engine (net2, move 7 rule, danger sense). w from 0.05
 
 Result E23: development, weights 0.05, 0.15, 0.3: 56.2, 54.9, 51.4%; 0.05 picked. Fresh games: one move ahead 51.2% [47.9, 54.3], three moves ahead 48.7% [44.8, 52.6] (97.5% intervals). Neither passes. The development score was luck. Off by default, Misty not played.
 
-# E24 Our engine against Stockfish 16 (asked for by Marko; written before running)
+# E24 Our engine against Stockfish 16 (my question; written before running)
 Match 1, normal chess, both sides see everything. Our side: the same search and evaluation, given the true board, one board instead of 32 guesses, highest score wins, with the move 7 rule. No guessing, no danger sense, so this tests the chess underneath, not the fog skill. Two versions: three moves ahead (as it plays in fog) and five (about what the time saved on guessing buys). Rules that differ: our search has no check, it just sees the king being taken. So only moves that are legal in normal chess are offered at our own move (python-chess is the referee), checkmate, stalemate and repetition are recognised one move deep, and we count how often its own first choice was illegal. Stockfish: its limited strengths (UCI_Elo 1320 to 2500) and full strength, 0.1 s a move, 1 thread. Those ratings were set by Stockfish's authors at longer time limits, so ours is only a rough computer-list number, not a Chess.com one. 2 random opening moves, colours swapped.
 Match 2, fog, fair: Stockfish's side has only its own sight and memory. The same guesser (net2) draws possible boards for it, full-strength Stockfish scores every move on each board, and the move with the best average (tanh(cp/600), as ours) is played. A move that normal chess forbids on a guessed board counts as lost there. If it can take our king it does. Ours: the Strong level of the page (3 ahead, 32 guesses, move 7 rule, danger sense). 200 games with about equal time a move, 100 with Stockfish given several times more.
 Match 3, fog, unfair: Stockfish sees the true board. We see fog. 100 games. Its lack of king-capture rules is handled the same way; if it is checkmated it plays any move.
@@ -239,7 +239,7 @@ Verdict rule. Works = no illegal moves or crashes, and 95%+ against random moves
 Seeds 217,000,000 on.
 Speed fix during E24: the normal chess move choice now gives up early on moves that can't be best (same choice on 24 of 24 test positions, about 4 times faster at 4 ahead). The first 14 games at five ahead against 1320 were stopped for this and are not counted.
 
-# E25 Where do we have the upper hand in normal chess? (asked for by Marko; written before looking at any position)
+# E25 Where do we have the upper hand in normal chess? (my question; written before looking at any position)
 Games: our side five moves ahead against Stockfish held to 1850, about where we break even (the first plan said 1700; changed after the E24 score against 1900, before any position was judged): 200 fresh games, seeds 218,000,000 on. Judge: full Stockfish 16, depth 12, on every position after the 2 random moves. For each move, the winning chance it gives away, 1/(1+10^(-cp/400)) before minus after, for whoever moves. Positions where one side is past 95% are left out. Edge = what they give away per move minus what we give away. Both sides move in the same kinds of positions, so the comparison is fair.
 Kinds (position before the move): opening (first 24 plies), endgame (6 or fewer pieces besides kings and pawns on the board), middlegame (the rest); open (two or more files without pawns), closed (two or more pairs of pawns locked head to head on files c to f, and not open), mixed; queens on, queens off; castled: both, only us, only them, neither. 12 kinds.
 Also described, not tested: how often each side wins once it is clearly ahead (first time past 75%).
@@ -270,7 +270,7 @@ Gate a: on held-back games the squared error of the winning chance (1/(1+exp(-v/
 Then in fog, on top of the current best (net2, move 7 rule, danger sense): weight of the network 0.5 or 1, picked on 400 development games one ahead (222,000,000). Fresh games: b. 1,000 one ahead (222,100,000), c. 600 three ahead (222,200,000), same settings otherwise. Each passes if its 97.5% interval is above 0.50. The new version may be slower; the time a move is reported.
 d. Replay of the fair fog match against Stockfish (24 boards, depth 5): 200 fresh seeds (223,000,000), once with and once without the judge. Passes if the paired gain has a 95% interval above 0. Played only if c passes.
 Also shown, not a pass mark: normal chess against Stockfish at 1700.
-It stays a separate version until c passes. Nothing here is trained on Marko's games, the sealed set, or anything but chess positions.
+It stays a separate version until c passes. Nothing here is trained on my games, the sealed set, or anything but chess positions.
 Before the data run: 700 nodes instead of 1,500 and three guessed boards a turn instead of one, for speed.
 
 Result E26a: 1,024,178 positions, 49,960 from held-back games. Squared error of the winning chance 0.01305 by hand (0.01294 at its best scale), 0.00722 with the network, 44% lower. Passed.

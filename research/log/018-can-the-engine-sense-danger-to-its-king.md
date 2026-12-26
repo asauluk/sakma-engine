@@ -13,7 +13,7 @@ short: 54% in self-play, not proven against Misty
 
 **Result.** 54.1% [51.2, 56.9] one move ahead, 53.5% [50.2, 57.0] three ahead. Misty: 47% with, 39% without, paired gain 7 points [-5, +19].
 
-**The useful clue.** It came from Marko's "know what they would not do". The enemy did not take our king last turn, so any attack on it must be new.
+**The useful clue.** Ask what the opponent would not do. The enemy did not take our king last turn, so any attack on it must be new.
 
 **Error found, and the fix.** A trained danger network had learned its training moves by heart. A better trained one added almost nothing, so we dropped it.
 

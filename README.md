@@ -17,7 +17,7 @@ In fog of war chess you see only the squares your pieces can reach. You win by t
 
 ![A real game: on the left what the engine sees, on the right the real board](assets/game.gif)
 
-*A real game against our first version, won in seven moves. Red marks where the engine thinks the enemy king is. When the king castles out of sight, the engine stays sure of the old square until a line opens and it sees the king.*
+*A real game against the first version, won in seven moves. Red marks where the engine thinks the enemy king is. When the king castles out of sight, the engine stays sure of the old square until a line opens and it sees the king.*
 
 ## Play it
 
@@ -40,44 +40,40 @@ After the game you can lift the fog and see what each side missed.
 
 ## The problem
 
-Most real decisions are made on a partial, slightly outdated picture. A system that must act on such a picture needs to know three things: what is probably out there, how sure it is, and how much risk to take. Chess in the fog is a small, honest test, because afterwards you can lift the fog and check who was right.
+Most real decisions are made on a partial, slightly outdated picture. Whoever acts on it has to judge three things: what is probably out there, how sure they are, and how much risk to take. I wanted to test that where the answer can be checked. In fog chess, the fog lifts after the game and shows who was right.
 
-## Decisions that shaped it
+## Choices I made
 
-All four are Marko Asauľuk's:
+- **Fog of war chess instead of ordinary chess,** because the truth is hidden during play and available afterwards.
+- **Some games are locked away.** No version trains on them, so the final test stays fair.
+- **An outside opponent.** The engine is measured against [Misty](https://github.com/brianhliou/misty) by Brian Liou, not only against copies of itself.
+- **Risk is a separate question** from scouting, guessing and position.
 
-1. **Use a game where the truth can be checked.** Fog of war chess hides the board during play and reveals it afterwards.
-2. **Lock some games away.** No version of the engine trains on them, so a final test stays a fair one.
-3. **Measure against an outside rival.** Marko found Misty, an open-source fog engine that the first search had missed. It became the main sparring partner.
-4. **Treat risk as its own question,** separate from scouting, guessing and position.
+## What worked
 
-## One idea that held up
+If the enemy could have taken our king last turn, it would have. So any threat to the king now must come from its last move. The engine uses that to sense danger.
 
-Marko's hint was to ask what an opponent would *not* do. If the enemy could have taken our king last turn, it would have. So any threat to the king now must come from its last move.
+It scored 54.1% over 1,000 new games against the same engine without it, and 53.5% when both looked three moves ahead. The gain is small, but it held on new games. Against Misty it is not proven. ([Details](research/log/018-can-the-engine-sense-danger-to-its-king.md))
 
-That became the engine's sense of danger. It scored 54.1% over 1,000 new games against the same engine without it, and 53.5% when both looked three moves ahead. The gain is small, but it held on new games. Against Misty it is not proven. ([Details](research/log/018-can-the-engine-sense-danger-to-its-king.md))
+## What didn't
 
-## One idea that failed
+My idea was that the right amount of risk depends on the situation. Caution, boldness and switching between them were tested in a study of about 80,000 games. Nothing beat playing the best average.
 
-Marko's idea was that the right appetite for risk depends on the situation. We tested caution, boldness and switching between them in a study of about 80,000 games. Nothing beat playing the best average.
-
-What helped was fixing the engine's outdated picture of its opponent: 56.4% over 4,000 new games. **The lesson: improve the information before tuning the attitude to risk.** ([Risk](research/log/016-how-much-risk-should-a-fog-chess-engine-take.md), [the outdated picture](research/log/017-the-networks-picture-of-the-opponent-was-out-of.md))
+What helped was fixing the engine's outdated picture of its opponent: 56.4% over 4,000 new games. **Better information came before any attitude to risk.** ([Risk](research/log/016-how-much-risk-should-a-fog-chess-engine-take.md), [the outdated picture](research/log/017-the-networks-picture-of-the-opponent-was-out-of.md))
 
 ## How strong is it?
 
 | Opponent | Result |
 |---|---|
-| Misty, in fog | 51% over 120 games, about level, but with Misty held to a short time and less memory. At its normal settings we expect Misty to be stronger |
-| Stockfish 16, in fog, using our engine's guesses | 49% over 200 games |
+| Misty, in fog | 51% over 120 games, about level, but with Misty held to a short time and less memory. At its normal settings I expect Misty to be stronger |
+| Stockfish 16, in fog, using this engine's guesses | 49% over 200 games |
 | Stockfish 16 at full strength, normal chess | An earlier version lost 40 of 40 |
 
-In normal chess, at the strength of the playable page, we estimate about 1600 on the Lichess blitz scale. That comes from games against the Maia bots. The engine has never played on Lichess, and this is not a Chess.com rating. [How we measure](research/log/034-how-strong-is-each-version.md)
+In normal chess, at the strength of the playable page, it is about 1600 on the Lichess blitz scale by my estimate. That comes from games against the Maia bots. The engine has never played on Lichess, and this is not a Chess.com rating. [How it is measured](research/log/034-how-strong-is-each-version.md)
 
 ## How it was made
 
-This is an augmented intelligence project, inspired by [AI² from MIT and PatternEx (2016)](https://news.mit.edu/2016/ai-system-predicts-85-percent-cyber-attacks-using-input-human-experts-0418), which paired machine detection with analyst judgment in cybersecurity.
-
-The idea, the direction and the decisions are Marko Asauľuk's. AI (Claude, by Anthropic) wrote the code under Marko's direction, ran the experiments and drafted the write-ups. It is independent work, with no university or published paper behind it.
+AI wrote the code and ran the experiments under my direction. The way of working is augmented intelligence, inspired by [AI² from MIT and PatternEx (2016)](https://news.mit.edu/2016/ai-system-predicts-85-percent-cyber-attacks-using-input-human-experts-0418). This is independent work, with no university or published paper behind it.
 
 ## Where this started
 
@@ -95,4 +91,4 @@ Sakma began as a way to study the battlefield in Russia's war against Ukraine: h
 
 ## Licence
 
-[MIT](LICENSE). Some research scripts use python-chess or Misty, which are GPL-3.0 and installed separately. The logo is the project's identity and is not covered by the MIT licence.
+[MIT](LICENSE), © 2026 Marko Asauľuk. Some research scripts use python-chess or Misty, which are GPL-3.0 and installed separately. The logo is the project's identity and is not covered by the MIT licence.
