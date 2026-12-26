@@ -21,9 +21,9 @@ In fog of war chess you see only the squares your pieces can reach. You win by t
 
 ## Play it
 
-Click **Code**, then **Download ZIP**, unpack it and open `docs/index.html`. It runs in your browser, with nothing to install.
+**[Play in your browser](https://asauluk.github.io/sakma-engine/)**. Nothing to install. It works on a phone too.
 
-Or from a terminal, with Python 3:
+To run your own copy, download the repository and open `docs/index.html`, or use a terminal with Python 3:
 
 ```
 git clone https://github.com/asauluk/sakma-engine.git
@@ -31,6 +31,12 @@ python3 sakma-engine/play.py
 ```
 
 After the game you can lift the fog and see what each side missed.
+
+## How it works
+
+1. **Guess.** A network trained on the engine's games against itself estimates where the hidden pieces are.
+2. **Imagine.** The engine fills in the fog many times, each time with a different likely board.
+3. **Choose.** It looks up to three moves ahead on those boards and picks the move that does best on average. A second network, trained on about 1 million positions scored by [Stockfish](https://github.com/official-stockfish/Stockfish), helps it judge them.
 
 ## The problem
 
@@ -65,7 +71,7 @@ What helped was fixing the engine's outdated picture of its opponent: 56.4% over
 | Stockfish 16, in fog, using our engine's guesses | 49% over 200 games |
 | Stockfish 16 at full strength, normal chess | Lost 40 of 40 |
 
-In normal chess it plays at about 1600 on the Lichess blitz scale, measured against bots. That is not a Chess.com rating. [How we measure](research/log/034-how-strong-is-each-version.md)
+In normal chess, at the strength of the playable page, we estimate about 1600 on the Lichess blitz scale. That comes from games against the Maia bots. The engine has never played on Lichess, and this is not a Chess.com rating. [How we measure](research/log/034-how-strong-is-each-version.md)
 
 ## How it was made
 
