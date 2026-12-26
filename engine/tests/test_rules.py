@@ -1,5 +1,6 @@
 """Check fog.cpp against OpenSpiel dark_chess: legal moves, both players' views, captures of the king."""
 import pyspiel,numpy as np,random,ctypes as C,collections
+import os, sys; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from fog import *
 g=pyspiel.load_game("dark_chess"); L.g_new.restype=None; buf=np.zeros(256,np.int32);bd=np.zeros(64,np.int32);v=np.zeros(64,np.int32);m=np.zeros(64,np.int32)
 sym=".PNBRQK"; bad=collections.Counter();ex={}; plies=0; ends=collections.Counter()

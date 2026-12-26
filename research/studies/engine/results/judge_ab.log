@@ -1,0 +1,7 @@
+one ahead      1000 games 0.511 95% [0.484 0.539] 97.5% [0.480 0.544] draws 0.15 plies 89 166s
+three ahead    100 games 0.580 95% [0.490 0.670] 97.5% [0.475 0.680] draws 0.04 plies 86 120s
+three ahead    200 games 0.578 95% [0.517 0.637] 97.5% [0.507 0.647] draws 0.07 plies 85 224s
+three ahead    300 games 0.572 95% [0.520 0.623] 97.5% [0.512 0.630] draws 0.08 plies 84 330s
+three ahead    400 games 0.562 95% [0.516 0.609] 97.5% [0.509 0.615] draws 0.07 plies 86 438s
+three ahead    500 games 0.562 95% [0.520 0.604] 97.5% [0.514 0.610] draws 0.08 plies 86 549s
+three ahead    600 games 0.559 95% [0.522 0.597] 97.5% [0.516 0.603] draws 0.08 plies 86 672s

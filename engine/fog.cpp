@@ -112,7 +112,7 @@ static void forward(const Net&n,const float*x,float*pr){ static thread_local std
  for(int q=0;q<64;q++){float mx=-1e9,sm=0;for(int t=0;t<7;t++)mx=std::max(mx,o[t*64+q]);for(int t=0;t<7;t++){pr[t*64+q]=std::exp(o[t*64+q]-mx);sm+=pr[t*64+q];}for(int t=0;t<7;t++)pr[t*64+q]/=sm;}}
 // ---------- players ----------
 enum {RANDOM,GREEDY,SIGHT,UNIFORM,LEARNED,CHEAT};
-struct Player{ int kind,net,samples,depth; float wm,wown,wopp,wking,temp,openTemp,habit,wsq,wexp,wdev,wcl,wfa,cb,cl,ln,wfind,wloose,sw,whide,hideFair,wleaf,keep,drook,wdan,dnet,wbal; };
+struct Player{ int kind,net,samples,depth; float wm,wown,wopp,wking,temp,openTemp,habit,wsq,wexp,wdev,wcl,wfa,cb,cl,ln,wfind,wloose,sw,whide,hideFair,wleaf,keep,drook,wdan,dnet,wbal,wjud,jslot; };
 // wbal: reward per centipawn for enemy men attacked more often than guarded, minus ours, on each guessed board after the move
 // wdan: weight of the danger to our king on the best six moves; dnet: slot of the danger network, or minus the number of guessed boards
 // drook: added to the rook's value in the evaluation
@@ -155,14 +155,19 @@ static void exits(const Board&h,int o,int&open,int&fals,int&total){open=fals=tot
  for(int q=0;q<64;q++)if(h.b[q]*o<0&&!(v>>q&1))w.b[q]=0; Att all,seen;Board a=h;a.b[k]=0;attacks(a.b,-o,all);attacks(w.b,-o,seen);
  for(int i=0;i<T.kk[k];i++){int t=T.km[k][i];if(h.b[t]*o>0)continue;total++;if(!all.n[t])open++;else if(!seen.n[t])fals++;}}
 static float exitTerm(const Board&h,const Player&p){int a,b,n;exits(h,h.stm,a,b,n);if(!n)return 0;return -p.wcl*a+((a==0&&b==1)?p.wfa:0);}
+// position judge learned from Stockfish's scores: a correction in centipawns, for the side to move, added to the hand-made evaluation
+static const int JH=128; struct Judge{bool on=false;alignas(64) float e[768][JH];alignas(64) float b[JH],o[2*JH];float c;}; static Judge JD[4];
+static float judge(const i8*b,int stm,const Judge&J){alignas(64) float a[2][JH];memcpy(a[0],J.b,sizeof J.b);memcpy(a[1],J.b,sizeof J.b);
+ for(int q=0;q<64;q++){int p=b[q];if(!p)continue;for(int k=0;k<2;k++){int s=k?-stm:stm,m=p*s;const float*w=J.e[((m>0?m-1:5-m)<<6)|(s>0?q:q^56)];float*x=a[k];for(int i=0;i<JH;i++)x[i]+=w[i];}}
+ float v=J.c;for(int k=0;k<2;k++){const float*o=J.o+k*JH;float t=0;for(int i=0;i<JH;i++){float x=a[k][i];x=x<0?0:x>1?1:x;t+=x*o[i];}v+=t;}return std::max(-600.f,std::min(600.f,v));}
 static int evalB(const Board&g,const Ctx&c,int al,int be){int r=c.root;float mat=0,pos=0;
  for(int q=0;q<64;q++){int p=g.b[q];if(!p)continue;int s=p>0?1:-1,t=p*s;if(t<K)mat+=s*r*(VAL[t]+(t==R?c.p->drook:0));int rk=s>0?q>>3:7-(q>>3),f=q&7;
   if(t==P)pos+=s*r*(rk>=4?(rk-3)*(rk-3)*8:(f>2&&f<5?rk*4:0)); else if(t==K)pos-=s*r*rk*12;}
   if(g.sec[0]|g.sec[1])mat+=(VAL[Q]-VAL[P])*r*((g.sec[0]>0)-(g.sec[1]>0));
   if(TROPHY)mat+=r*(VAL[R]*(g.hand[0][0]-g.hand[1][0])+VAL[B]*(g.hand[0][1]-g.hand[1][1]));
-  const Player&p=*c.p; {float v0=(p.wm*mat+pos)*(g.stm==r?1:-1),mg=30*std::max(p.wown,p.wopp)+15*p.wking+100+8*p.wleaf; if(v0-mg>=be||v0+mg<=al)return (int)v0;}
+  const Player&p=*c.p; {float v0=(p.wm*mat+pos)*(g.stm==r?1:-1),mg=30*std::max(p.wown,p.wopp)+15*p.wking+100+8*p.wleaf+600*p.wjud; if(v0-mg>=be||v0+mg<=al)return (int)v0;}
  int h1,h2;u64 a1,a2,ring=ringOf(g.b,-r);int m1=scan(g.b,r,ring,h1,a1),m2=scan(g.b,-r,ringOf(g.b,r),h2,a2);
- float v=p.wm*mat+pos+p.wown*m1-p.wopp*m2+p.wking*(h1-h2); if(p.wleaf!=0){u64 e=ring&~a1;int o=0;for(;e;e&=e-1)o+=g.b[__builtin_ctzll(e)]*r>=0;v-=p.wleaf*o;} return (int)(g.stm==r?v:-v);}
+ float v=p.wm*mat+pos+p.wown*m1-p.wopp*m2+p.wking*(h1-h2); if(p.wleaf!=0){u64 e=ring&~a1;int o=0;for(;e;e&=e-1)o+=g.b[__builtin_ctzll(e)]*r>=0;v-=p.wleaf*o;} if(g.stm!=r)v=-v; if(p.wjud>0)v+=p.wjud*judge(g.b,g.stm,JD[(int)p.jslot]); return (int)v;}
 static int search(const Board&g,int al,int be,int depth,int qd,const Ctx&c){ Move mv[256];int n; bool q=depth<=0; int best=-WIN*2;
  n=gen(g,mv,q); int sc[256]; for(int i=0;i<n;i++){int cp=abs(g.b[mv[i].t]);if(cp==K)return WIN-g.ply%2; sc[i]=cp?cp*16-abs(g.b[mv[i].f]):(mv[i].pr?mv[i].pr*8:-50);}
  if(q){best=evalB(g,c,al,be);if(best>=be||qd<=0)return best;if(best>al)al=best;} else if(!n)return 0;
@@ -263,17 +268,19 @@ API void g_view(int s,int*vis,int*must){for(int i=0;i<64;i++){vis[i]=G1.m[s<0].v
 API void g_belief(int net,int s,float*pr){float x[NF*64];features(G1.m[s<0],G1.g,s,x);forward(nets[net],x,pr);}
 API void g_features(int s,float*x){features(G1.m[s<0],G1.g,s,x);}
 // normal chess: raw score of every move (in gen order) on a given board; the caller drops the moves chess forbids
+API void set_judge(int k,const float*e,const float*b,const float*o,float c){Judge&J=JD[k];memcpy(J.e,e,sizeof J.e);memcpy(J.b,b,sizeof J.b);memcpy(J.o,o,sizeof J.o);J.c=c;J.on=true;}
+API void eval_many(const i8*b,const i8*stm,int n,float w,int slot,int*out){Player p{CHEAT,0,1,1,1,4,4,6,0,0,0};p.wjud=w;p.jslot=slot;Ctx c{&p,1};for(int k=0;k<n;k++){Board g;memset(&g,0,sizeof g);memcpy(g.b,b+k*64,64);g.stm=stm[k];g.ep=-1;out[k]=evalB(g,c,-3*WIN,3*WIN);}}
 API int n_scores(const int*b,int stm,int castle,int ep,int ply,int depth,const float*w,int*mv,int*sc){Board g;memset(&g,0,sizeof g);for(int i=0;i<64;i++)g.b[i]=b[i];g.stm=stm;g.castle=castle;g.ep=ep;g.ply=ply;
- Player p{CHEAT,0,1,depth,w[0],w[1],w[2],w[3],0,0,0};Ctx c{&p,stm};Move l[256];int n=gen(g,l);for(int i=0;i<n;i++){Board h=g;apply(h,l[i]);int v=-search(h,-2*WIN,2*WIN,depth-1,4,c);if(abs(v)<WIN/2)v+=(int)openingTerm(g,l[i],w[9]);mv[i]=l[i].f|l[i].t<<6|l[i].pr<<12;sc[i]=v;}return n;}
+ Player p{CHEAT,0,1,depth,w[0],w[1],w[2],w[3],0,0,0};p.wjud=w[25];p.jslot=w[26];Ctx c{&p,stm};Move l[256];int n=gen(g,l);for(int i=0;i<n;i++){Board h=g;apply(h,l[i]);int v=-search(h,-2*WIN,2*WIN,depth-1,4,c);if(abs(v)<WIN/2)v+=(int)openingTerm(g,l[i],w[9]);mv[i]=l[i].f|l[i].t<<6|l[i].pr<<12;sc[i]=v;}return n;}
 // the same choice faster: searches only the moves listed in mv, best-looking first, and gives up on a move once it cannot come within 4 of the best (its score is then only an upper bound)
 API void n_best(const int*b,int stm,int castle,int ep,int ply,int depth,const float*w,int nl,const int*lm,int*sc){Board g;memset(&g,0,sizeof g);for(int i=0;i<64;i++)g.b[i]=b[i];g.stm=stm;g.castle=castle;g.ep=ep;g.ply=ply;
- Player p{CHEAT,0,1,depth,w[0],w[1],w[2],w[3],0,0,0};Ctx c{&p,stm};Move l[256];int n=gen(g,l);std::vector<std::pair<int,int>> o;std::vector<int> at(nl,-1);for(int j=0;j<nl;j++)for(int i=0;i<n;i++)if((l[i].f|l[i].t<<6|l[i].pr<<12)==lm[j])at[j]=i;
+ Player p{CHEAT,0,1,depth,w[0],w[1],w[2],w[3],0,0,0};p.wjud=w[25];p.jslot=w[26];Ctx c{&p,stm};Move l[256];int n=gen(g,l);std::vector<std::pair<int,int>> o;std::vector<int> at(nl,-1);for(int j=0;j<nl;j++)for(int i=0;i<n;i++)if((l[i].f|l[i].t<<6|l[i].pr<<12)==lm[j])at[j]=i;
  for(int j=0;j<nl;j++){if(at[j]<0){sc[j]=-3*WIN;continue;}Board h=g;apply(h,l[at[j]]);o.push_back({search(h,-2*WIN,2*WIN,0,4,c),j});}std::sort(o.begin(),o.end());int best=-2*WIN;
  for(auto&e:o){int j=e.second,t=(int)openingTerm(g,l[at[j]],w[9]);Board h=g;apply(h,l[at[j]]);int al=std::max(-2*WIN,best-4-abs(t));int v=-search(h,-2*WIN,-al,depth-1,4,c);if(abs(v)<WIN/2)v+=t;sc[j]=v;best=std::max(best,v);}}
 // guessed boards for the side to move in the g_ game, from its own sight and memory only
 API void g_sample(int net,int S,int seed,int*o){int s=G1.g.stm;float x[NF*64],pr[7*64];features(G1.m[s<0],G1.g,s,x);forward(nets[net],x,pr);Rng r{(u64)seed*0x9E3779B97F4A7C15ULL+88172645463325252ULL};for(int i=0;i<5;i++)r.next();for(int k=0;k<S;k++){Board b;sampleBoard(G1.m[s<0],G1.g,s,pr,r,b);for(int q=0;q<64;q++)o[k*64+q]=b.b[q];}}
 API int g_castle(){return G1.g.castle;} API int g_ep(){return G1.g.ep;}
-API int g_think(int kind,int net,int samples,int depth,const float*w,int seed){Player p{kind,net,samples,depth,w[0],w[1],w[2],w[3],w[4],w[5],w[6],w[7],w[8],w[9],w[16],w[17],w[10],w[11],w[12],w[13],w[14],w[15],w[18],w[19],w[20],w[21],0,w[22],w[23],w[24]};Rng r{(u64)seed*0x9E3779B97F4A7C15ULL+88172645463325252ULL};for(int i=0;i<5;i++)r.next();Move m=choose(G1,p,r);int n=gen(G1.g,L1);for(int i=0;i<n;i++)if(!memcmp(&L1[i],&m,sizeof m))return i;return 0;}
+API int g_think(int kind,int net,int samples,int depth,const float*w,int seed){Player p{kind,net,samples,depth,w[0],w[1],w[2],w[3],w[4],w[5],w[6],w[7],w[8],w[9],w[16],w[17],w[10],w[11],w[12],w[13],w[14],w[15],w[18],w[19],w[20],w[21],0,w[22],w[23],w[24],w[25],w[26]};Rng r{(u64)seed*0x9E3779B97F4A7C15ULL+88172645463325252ULL};for(int i=0;i<5;i++)r.next();Move m=choose(G1,p,r);int n=gen(G1.g,L1);for(int i=0;i<n;i++)if(!memcmp(&L1[i],&m,sizeof m))return i;return 0;}
 #ifndef __wasm__
 // Asymmetries in the spirit of Smet, Calbert, Scholz et al. (2003) and Scholz et al. (2005), DSTO: side A starts without a piece
 // (HP 1 pawn .. 5 queen), sees each hidden square with chance HS, or moves twice in a row with chance HT.
@@ -299,7 +306,7 @@ static int SQ=6; API void set_squeeze(int t){SQ=t;}
 // passing was better, squeezed turns with no harmless quiet move, all turns where passing was better, all turns tested.
 // rec: optional training rows (features*255, truth classes), sampled at rate recp from side(s) recWho (1 A, 2 B, 3 both)
 API long match(const float*pa,const float*pb,int games,long seed,int threads,int*out,uint8_t*X,uint8_t*Y,long cap,float recp,int recWho,int randPlies){
- auto mk=[](const float*a){return Player{(int)a[0],(int)a[1],(int)a[2],(int)a[3],a[4],a[5],a[6],a[7],a[8],a[9],a[10],a[11],a[12],a[13],a[14],a[15],a[16],a[17],a[18],a[19],a[20],a[21],a[22],a[23],a[24],a[25],a[26],a[27],a[28],a[29]};};Player A=mk(pa),Bp=mk(pb);
+ auto mk=[](const float*a){return Player{(int)a[0],(int)a[1],(int)a[2],(int)a[3],a[4],a[5],a[6],a[7],a[8],a[9],a[10],a[11],a[12],a[13],a[14],a[15],a[16],a[17],a[18],a[19],a[20],a[21],a[22],a[23],a[24],a[25],a[26],a[27],a[28],a[29],a[30],a[31]};};Player A=mk(pa),Bp=mk(pb);
  std::atomic<int> nx(0);std::atomic<long> rows(0);std::vector<std::thread> th;
  for(int t=0;t<threads;t++)th.emplace_back([&]{for(;;){int i=nx++;if(i>=games)break;Rng r{(u64)(seed+i/2)*0x9E3779B97F4A7C15ULL+88172645463325252ULL};for(int k=0;k<8;k++)r.next();
   Game G;startGame(G);int as=i%2?-1:1;G.er.s=r.next()|1;G.sight[as<0]=HS;

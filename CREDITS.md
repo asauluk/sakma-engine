@@ -34,3 +34,5 @@ Work this project builds on or uses.
 - **opowell**, obscuro-chess. An open project in the same field, found late and not yet compared with ours. https://github.com/opowell/obscuro-chess
 - **PITMonitor** (2026). Raises an alarm when a model's calibration changes. Earlier work for our alarm test. https://arxiv.org/abs/2603.13156
 - **World-model error in robots** (2025). Uses prediction error to spot unfamiliar situations. Earlier work for our alarm test. https://arxiv.org/abs/2503.02552
+- **AI²**, Kalyan Veeramachaneni and others, MIT and PatternEx (2016). Pairs machine detection with analyst judgment in cybersecurity. The way of working here is inspired by it. https://news.mit.edu/2016/ai-system-predicts-85-percent-cyber-attacks-using-input-human-experts-0418
+- **Maia**, the Computational Social Science Lab, University of Toronto. Human-like chess bots, used to rate our engine in normal chess. https://github.com/CSSLab/maia-chess

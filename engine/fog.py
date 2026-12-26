@@ -8,7 +8,7 @@ f=lambda a:a.ctypes.data_as(F); i=lambda a:a.ctypes.data_as(I); u=lambda a:None 
 KIND=dict(random=0,greedy=1,sight=2,uniform=3,learned=4,cheat=5)
 # eval weights: material, own mobility, enemy mobility, king pressure
 NORMAL=(1.,4.,4.,6.); SACRIFICE=(.7,4.,12.,24.)  # first attempt at the style, sacrifice first
-def player(kind,net=0,samples=12,depth=2,style=NORMAL,temp=.004,open_temp=.03,habit=0.,squeeze=0.,expose=0.,dev=0.,close=0.,false=0.,cb=0.,cl=0.,ln=0.,find=0.,loose=0.,switch=0.,hide=0.,fair=0.,leaf=0.,keep=0.,drook=0.,danger=0.,dnet=-200,balance=0.): return np.array([KIND[kind],net,samples,depth,*style,temp,open_temp,habit,squeeze,expose,dev,close,false,cb,cl,ln,find,loose,switch,hide,fair,leaf,keep,drook,danger,dnet,balance],np.float32)
+def player(kind,net=0,samples=12,depth=2,style=NORMAL,temp=.004,open_temp=.03,habit=0.,squeeze=0.,expose=0.,dev=0.,close=0.,false=0.,cb=0.,cl=0.,ln=0.,find=0.,loose=0.,switch=0.,hide=0.,fair=0.,leaf=0.,keep=0.,drook=0.,danger=0.,dnet=-200,balance=0.,judge=0.,jslot=0.): return np.array([KIND[kind],net,samples,depth,*style,temp,open_temp,habit,squeeze,expose,dev,close,false,cb,cl,ln,find,loose,switch,hide,fair,leaf,keep,drook,danger,dnet,balance,judge,jslot],np.float32)
 def match(a,b,games,seed=1,threads=4,rec=0,cap=0,who=3,rand_plies=0):
     out=np.zeros((games,30),np.int32); X=np.zeros((cap,NF,64),np.uint8) if cap else None; Y=np.zeros((cap,64),np.uint8) if cap else None
     n=L.match(f(a),f(b),games,C.c_long(seed),threads,i(out),u(X),u(Y),C.c_long(cap),C.c_float(rec),who,rand_plies)
@@ -19,5 +19,7 @@ def score(out,rng=np.random.default_rng(0)):
     return s.mean(),np.quantile(b,.025),np.quantile(b,.975),(out[:,0]>0).mean(),(out[:,0]==0).mean()
 def load_net(path,slot):
     z=np.load(path); w=z['w'].astype(np.float32); L.set_net(slot,int(z['ch']),int(z['layers']),f(w),len(w))
+def load_judge(path,slot=0):
+    z=np.load(path); L.set_judge(slot,*[f(np.ascontiguousarray(z[k],np.float32)) for k in('e','b','o')],C.c_float(float(z['c'])))
 
 def handicap(piece=0,tempo=0.,sight=0.): L.set_handicap(piece,C.c_float(tempo),C.c_float(sight))

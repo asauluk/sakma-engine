@@ -11,82 +11,82 @@
 >
 > *Origin: probably Turkic.*
 
-An open notebook on one question: **how should a machine decide when it can't see the whole board?**
+**A chess engine that can't see the whole board, and a game you can play against it.**
 
-In fog of war chess you see only the squares your pieces can move to, and you win by taking the king. We built a small engine that guesses what it can't see, then ran experiments on it. Every experiment is logged here, including the ones that failed.
+In fog of war chess you see only the squares your pieces can reach. You win by taking the king. The engine plays under the same fog, so it has to guess what is hidden and act on the guess.
 
-This is independent work. There is no paper, no university behind it, and no machine learning breakthrough.
+![A real game: on the left what the engine sees, on the right the real board](assets/game.gif)
 
-## Where this started
+*A real game against our first version, won in seven moves. Red marks where the engine thinks the enemy king is. When the king castles out of sight, the engine stays sure of the old square until a line opens and it sees the king.*
 
-Sakma began as a way to study the battlefield in Russia's war against Ukraine: how to reason when the picture is late and incomplete. Chess became the test bench, because in chess we can lift the fog and check who was right.
+## Play it
 
-The map research lives in a separate private repository, `sakma-maps`, and its methods stay closed on purpose. This engine is not trained on battlefield data.
+Click **Code**, then **Download ZIP**, unpack it and open `docs/index.html`. It runs in your browser, with nothing to install.
 
-## What we have found so far
+Or from a terminal, with Python 3:
 
-1. **Better information helped where no attitude to risk did.** We tried caution, boldness and switching between them, in a study of about 80,000 games. Nothing beat playing the best average. Repairing the engine's picture of the hidden pieces scored 56.4% over 4,000 fresh games. ([016](log/016-how-much-risk-should-a-fog-chess-engine-take.md), [017](log/017-the-networks-picture-of-the-opponent-was-out-of.md))
-2. **A model goes out of date when behaviour changes, and doesn't notice.** We taught the engine to castle early. Its picture of the opponent still came from games without castling. When it was fairly sure where the king was, it was right 21% of the time. After retraining, 62%. We built an alarm for it. It repeats on the failure it was built on (85% of runs) and does not carry over to new ones (7% and 2%). ([017](log/017-the-networks-picture-of-the-opponent-was-out-of.md), [030](log/030-can-an-alarm-tell-when-the-guess-is-out-of-date.md), [031](log/031-does-following-the-king-guess-alone-make-a-better.md), [032](log/032-does-the-king-guess-alarm-hold-up-on-new-games.md))
-3. **What the opponent did not do is evidence.** If the enemy could have taken our king last turn, it would have. Using that to sense new danger scored 54.1% over 1,000 fresh games. ([018](log/018-can-the-engine-sense-danger-to-its-king.md))
-4. **First-round winners are often luck.** Several ideas looked good in a first round and vanished on fresh games. ([006](log/006-does-studying-mistys-games-help-against-misty.md), [016](log/016-how-much-risk-should-a-fog-chess-engine-take.md), [022](log/022-does-the-risk-result-hold-three-moves-ahead.md), [026](log/026-does-guarding-attacked-men-help.md))
+```
+git clone https://github.com/asauluk/sakma-engine.git
+python3 sakma-engine/play.py
+```
 
-All of these come from the engine playing copies of itself. **None is proven against another engine.**
+After the game you can lift the fog and see what each side missed.
+
+## The problem
+
+Most real decisions are made on a partial, slightly outdated picture. A system that must act on such a picture needs to know three things: what is probably out there, how sure it is, and how much risk to take. Chess in the fog is a small, honest test, because afterwards you can lift the fog and check who was right.
+
+## Decisions that shaped it
+
+All four are Marko Asauľuk's:
+
+1. **Use a game where the truth can be checked.** Fog of war chess hides the board during play and reveals it afterwards.
+2. **Lock some games away.** No version of the engine trains on them, so a final test stays a fair one.
+3. **Measure against an outside rival.** Marko found Misty, an open-source fog engine that the first search had missed. It became the main sparring partner.
+4. **Treat risk as its own question,** separate from scouting, guessing and position.
+
+## One idea that held up
+
+Marko's hint was to ask what an opponent would *not* do. If the enemy could have taken our king last turn, it would have. So any threat to the king now must come from its last move.
+
+That became the engine's sense of danger. It scored 54.1% over 1,000 new games against the same engine without it, and 53.5% when both looked three moves ahead. The gain is small, but it held on new games. Against Misty it is not proven. ([Details](research/log/018-can-the-engine-sense-danger-to-its-king.md))
+
+## One idea that failed
+
+Marko's idea was that the right appetite for risk depends on the situation. We tested caution, boldness and switching between them in a study of about 80,000 games. Nothing beat playing the best average.
+
+What helped was fixing the engine's outdated picture of its opponent: 56.4% over 4,000 new games. **The lesson: improve the information before tuning the attitude to risk.** ([Risk](research/log/016-how-much-risk-should-a-fog-chess-engine-take.md), [the outdated picture](research/log/017-the-networks-picture-of-the-opponent-was-out-of.md))
 
 ## How strong is it?
 
 | Opponent | Result |
 |---|---|
-| Stockfish 16, normal chess, limited strength | Breaks even near 1750 on Stockfish's own scale. Not a Chess.com rating |
-| Stockfish 16, normal chess, full strength | Lost 40 of 40 |
-| Stockfish 16 in fog, using our guesses, equal time | We score 36.5% of 200 games |
-| Misty, open-source fog engine | 47% over 115 games, with Misty held to our time and memory limits, which may weaken it |
+| Misty, in fog | 51% over 120 games, about level, but with Misty held to a short time and less memory. At its normal settings we expect Misty to be stronger |
+| Stockfish 16, in fog, using our engine's guesses | 49% over 200 games |
+| Stockfish 16 at full strength, normal chess | Lost 40 of 40 |
 
-## Try it
+In normal chess it plays at about 1600 on the Lichess blitz scale, measured against bots. That is not a Chess.com rating. [How we measure](research/log/034-how-strong-is-each-version.md)
 
-**Play it:** download the repository and open `web/index.html` in a browser. Nothing to install.
+## How it was made
 
-**Run a match** (needs Python with numpy, and a C++ compiler):
+This is an augmented intelligence project, inspired by [AI² from MIT and PatternEx (2016)](https://news.mit.edu/2016/ai-system-predicts-85-percent-cyber-attacks-using-input-human-experts-0418), which paired machine detection with analyst judgment in cybersecurity.
 
-```
-pip install numpy
-python examples/quick_match.py
-```
+The idea, the direction and the decisions are Marko Asauľuk's. AI (Claude, by Anthropic) wrote the code under Marko's direction, ran the experiments and drafted the write-ups. It is independent work, with no university or published paper behind it.
 
-## Add an experiment
+## Where this started
 
-```
-python lab.py new "Does scouting early help?"
-```
+Sakma began as a way to study the battlefield in Russia's war against Ukraine: how to reason when the picture is late and incomplete. The map research lives in a separate private repository, `sakma-maps`, and its methods stay closed on purpose. This engine is not trained on battlefield data.
 
-This creates a numbered file in `log/` from the template. Write the pass rule before you run anything, then fill in the result and set `verdict` and `short`. Then:
-
-```
-python lab.py index     # rebuilds LOG.md
-python lab.py check     # looks for files that should stay private
-git add -A && git commit -m "Log experiment 033" && git push
-```
-
-## How we work
-
-- The pass rule is written before the run, and guesses are written down too.
-- A first-round winner is only a lead. It has to win again on fresh games.
-- Some games are sealed and opened once.
-- Failures and our own errors stay in the log.
-
-Marko Asauľuk sets the questions and picks the direction. Claude, Anthropic's AI model, writes the code, runs the experiments and drafts the write-ups. The loop, where a person directs, a machine tests and the result changes the next question, is a form of augmented intelligence. It owes something to [AI² by MIT and PatternEx (2016)](https://news.mit.edu/2016/ai-system-predicts-85-percent-cyber-attacks-using-input-human-experts-0418), which paired machine detection with "analyst intuition" in cybersecurity.
-
-## What is where
+## What is inside
 
 | Folder | What it holds |
 |---|---|
-| [LOG.md](LOG.md), `log/` | Every experiment, one file each |
-| `engine/` | Rules, search and the hidden-piece network. `net2` is the current network |
-| [GAPS.md](GAPS.md) | What seems to be missing in the field, and our record of errors and fixes |
-| `web/` | The playable version |
-| `examples/` | A two-minute match to run |
-| `studies/` | Full plans, scripts and raw results behind the log. [Start here](studies/README.md) |
+| `docs/` | The playable page |
+| `engine/` | The engine in C++, its trained networks and a Python wrapper |
+| `examples/` | A short match between two versions, to run yourself |
+| [`research/`](research/README.md) | Every experiment, including the failures |
 | [CREDITS.md](CREDITS.md) | The work this builds on |
 
 ## Licence
 
-[MIT](LICENSE). Reuse it as long as you keep the copyright notice. Some scripts import python-chess or Misty, which are GPL-3.0 and installed separately. The logo is the project's identity and is not covered by the MIT licence.
+[MIT](LICENSE). Some research scripts use python-chess or Misty, which are GPL-3.0 and installed separately. The logo is the project's identity and is not covered by the MIT licence.
