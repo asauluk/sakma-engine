@@ -11,9 +11,11 @@
 >
 > *Origin: probably Turkic.*
 
-**A chess engine that can't see the whole board, and a game you can play against it.**
+**How much is information worth, and when does being confident in it become a liability?**
 
-In fog of war chess you see only the squares your pieces can reach. You win by taking the king. The engine plays under the same fog, so it has to guess what is hidden and act on the guess.
+I use fog of war chess as a lab for that question. You see only the squares your pieces can reach, and you win by taking the king. My engine plays under the same fog, so it has to guess what is hidden and act on the guess. After each game I can check what it believed against what was true.
+
+Chess is the lab, not the subject. Large AI models never have all the information either, and people act on their answers. I want to know what it takes to get sound analysis from a system that can't see everything. Nothing here has been tested on large models. This is a small engine where a wrong belief can be measured.
 
 ![A real game: on the left what the engine sees, on the right the real board](assets/game.gif)
 
@@ -32,13 +34,37 @@ python3 sakma-engine/play.py
 
 After the game you can lift the fog and see what each side missed.
 
-## What it builds on
+## What I found
 
-In 2003 a group of Australian defence researchers (Smet, Calbert, Scholz and others) used chess to ask what matters more: material, tempo or thinking further ahead. In [2005](https://www.mssanz.org.au/modsim05/papers/scholz.pdf) (Scholz, Hengst, Calbert and others) they went on to hidden pieces and machine learning.
+### 1. The engine was confidently wrong and didn't know it
 
-I checked one of their numbers first. They report that looking one move deeper scores 85 to 98%. My engine got 82 to 88%.
+When its opponents started castling early, the engine's picture of them went out of date. It was 74% sure of the enemy king's square on average and right 23% of the time. Its own confidence never showed a problem. ([Details](research/log/030-can-an-alarm-tell-when-the-guess-is-out-of-date.md))
 
-Then I asked what seeing is worth. In my engine's games, seeing about 5% more of the hidden squares makes up for a missing knight, 9% for a rook and 17% for a queen. ([Details](research/log/004-how-much-sight-makes-up-for-a-missing-piece.md))
+Training it again on current games helped: the updated engine scored 56.4% against the old one over 4,000 new games. Against Misty, an outside engine, it showed no gain. ([Details](research/log/017-the-networks-picture-of-the-opponent-was-out-of.md))
+
+The engine never flagged the problem. It came out of a separate study of recorded games, so I tried to build an alarm that would flag it. On new games it caught the failure it was built for in 85% of runs. Against two kinds of opponent it had never met, it caught 7% and 2%. **How a system can tell that its picture is out of date, in a case nobody prepared it for, is still open.** ([Details](research/log/032-does-the-king-guess-alarm-hold-up-on-new-games.md))
+
+### 2. Seeing a little more can be worth a piece
+
+This part builds on work by Australian defence researchers. In 2003 a group of them (Smet, Calbert, Scholz and others) used chess to ask what matters more: material, tempo or thinking further ahead. In [2005](https://www.mssanz.org.au/modsim05/papers/scholz.pdf) (Scholz, Hengst, Calbert and others) they went on to hidden pieces and machine learning.
+
+I started with one of their numbers. They report that looking one move deeper scores 85 to 98%. My engine got 82 to 88%, which is close. I have read only the abstract of the 2003 paper, so my set-up may differ from theirs and this is not a replication.
+
+Then I asked what seeing is worth. In my engine's games, seeing about 5% of the hidden squares makes up for a missing knight, 9% for a rook and 17% for a queen. These numbers belong to this engine and these games. I haven't checked them with another engine. ([Details](research/log/004-how-much-sight-makes-up-for-a-missing-piece.md))
+
+### 3. Better information helped more than any attitude to risk
+
+My idea was that the right amount of risk depends on the situation. I tested caution, boldness and switching between them in a study of about 80,000 games. Nothing beat playing the best average. Fixing the outdated picture did. ([Details](research/log/016-how-much-risk-should-a-fog-chess-engine-take.md))
+
+### 4. Silence is information too
+
+If the enemy could have taken the engine's king last turn, it would have. So any threat to the king now must come from the enemy's last move. The engine uses that to sense danger. It scored 54.1% over 1,000 new games against the same engine without it. The gain is small, and against Misty it is not proven. ([Details](research/log/018-can-the-engine-sense-danger-to-its-king.md))
+
+## What comes next
+
+- Measure how often each version is confident and wrong, next to how strong it is.
+- Train against varied opponents and test on styles the engine has never seen. The goal is that it starts to doubt when things change.
+- Measure what seeing is worth again, at another search depth and against an outside engine.
 
 ## How it works
 
@@ -46,28 +72,12 @@ Then I asked what seeing is worth. In my engine's games, seeing about 5% more of
 2. **Imagine.** The engine fills in the fog many times, each time with a different likely board.
 3. **Choose.** It looks up to three moves ahead on those boards and picks the move that does best on average. A second network, trained on about 1 million positions scored by [Stockfish](https://github.com/official-stockfish/Stockfish), helps it judge them.
 
-## The problem
-
-Most real decisions are made on a partial, slightly outdated picture. Whoever acts on it has to judge three things: what is probably out there, how sure they are, and how much risk to take. I wanted to test that where the answer can be checked. In fog chess, the fog lifts after the game and shows who was right.
-
 ## Choices I made
 
 - **Fog of war chess instead of ordinary chess,** because the truth is hidden during play and available afterwards.
 - **Some games are locked away.** No version trains on them, so the final test stays fair.
 - **An outside opponent.** The engine is measured against [Misty](https://github.com/brianhliou/misty) by Brian Liou, not only against copies of itself.
 - **Risk is a separate question** from scouting, guessing and position.
-
-## What worked
-
-If the enemy could have taken our king last turn, it would have. So any threat to the king now must come from its last move. The engine uses that to sense danger.
-
-It scored 54.1% over 1,000 new games against the same engine without it, and 53.5% when both looked three moves ahead. The gain is small, but it held on new games. Against Misty it is not proven. ([Details](research/log/018-can-the-engine-sense-danger-to-its-king.md))
-
-## What didn't
-
-My idea was that the right amount of risk depends on the situation. Caution, boldness and switching between them were tested in a study of about 80,000 games. Nothing beat playing the best average.
-
-What helped was fixing the engine's outdated picture of its opponent: 56.4% over 4,000 new games. **Better information came before any attitude to risk.** ([Risk](research/log/016-how-much-risk-should-a-fog-chess-engine-take.md), [the outdated picture](research/log/017-the-networks-picture-of-the-opponent-was-out-of.md))
 
 ## How strong is it?
 
