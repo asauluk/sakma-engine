@@ -32,6 +32,14 @@ python3 sakma-engine/play.py
 
 After the game you can lift the fog and see what each side missed.
 
+## What it builds on
+
+In 2003 a group of Australian defence researchers (Smet, Calbert, Scholz and others) used chess to ask what matters more: material, tempo or thinking further ahead. In [2005](https://www.mssanz.org.au/modsim05/papers/scholz.pdf) (Scholz, Hengst, Calbert and others) they went on to hidden pieces and machine learning.
+
+I checked one of their numbers first. They report that looking one move deeper scores 85 to 98%. My engine got 82 to 88%.
+
+Then I asked what seeing is worth. In my engine's games, seeing about 5% more of the hidden squares makes up for a missing knight, 9% for a rook and 17% for a queen. ([Details](research/log/004-how-much-sight-makes-up-for-a-missing-piece.md))
+
 ## How it works
 
 1. **Guess.** A network trained on the engine's games against itself estimates where the hidden pieces are.
@@ -69,7 +77,7 @@ What helped was fixing the engine's outdated picture of its opponent: 56.4% over
 | Stockfish 16, in fog, using this engine's guesses | 49% over 200 games |
 | Stockfish 16 at full strength, normal chess | An earlier version lost 40 of 40 |
 
-In normal chess, at the strength of the playable page, it is about 1600 on the Lichess blitz scale by my estimate. That comes from games against the Maia bots. The engine has never played on Lichess, and this is not a Chess.com rating. [How it is measured](research/log/034-how-strong-is-each-version.md)
+In normal chess, at the strength of the playable page, it is about 1600 on the Lichess blitz scale by my estimate, and about 1800 when it looks five moves ahead instead of three. That comes from games against the Maia bots. The engine has never played on Lichess, and this is not a Chess.com rating. [How it is measured](research/log/034-how-strong-is-each-version.md)
 
 ## How it was made
 

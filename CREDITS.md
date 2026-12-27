@@ -2,6 +2,7 @@
 
 Work this project builds on or uses.
 
+- **Smet, Calbert, Scholz, Gossink, Kwok and Webb**, "The effects of material, tempo and search depth on win-loss ratios in chess" (2003). Our test of searching one move deeper repeats theirs. We have read the abstract only.
 - **Scholz, Hengst, Calbert, Antoniades, Smet, Marsh, Kwok and Gossink**, "Machine Learning for Adversarial Agent Microworlds" (MODSIM 2005). Modified chess and checkers as a way to study strategy. Our tests of unequal strength, tempo and sight build on it. We have read the 2003 abstract by the same group and a summary of this paper, not yet the full text. https://www.mssanz.org.au/modsim05/papers/scholz.pdf
 - **Obscuro**, Brian Hu Zhang and Tuomas Sandholm. Superhuman fog of war chess. https://arxiv.org/abs/2506.01242
 - **Misty**, Brian Liou. Open-source fog of war chess engine (GPL-3.0-or-later). https://github.com/brianhliou/misty
