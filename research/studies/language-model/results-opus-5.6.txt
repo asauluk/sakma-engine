@@ -1,0 +1,47 @@
+READING right 59 of 59 []
+A ------------------------------------------------------------
+Claude Opus 5.6        said 0.67 right 0.70 | confident and wrong  3 of 30 | sure (>=.7) 16 | Brier 0.204
+history rule           said 0.73 right 0.67 | confident and wrong  9 of 30 | sure (>=.7) 29 | Brier 0.230
+net1                   said 0.76 right 0.67 | confident and wrong  3 of 30 | sure (>=.7) 20 | Brier 0.181
+net2                   said 0.60 right 0.47 | confident and wrong  3 of 30 | sure (>=.7) 8 | Brier 0.242
+   form: parsed 1.00 possible 1.00 hedged 1.00 facts 1.00 legal 1.00 check 0.53 sound 0.53 | sound but wrong 5, sound and right 11 | odds range 0.31-0.79
+   guesses [('e1', 15), ('e8', 14), ('d8', 1)]
+A+ ------------------------------------------------------------
+Claude Opus 5.6        said 0.65 right 0.67 | confident and wrong  0 of 30 | sure (>=.7) 9 | Brier 0.188
+history rule           said 0.73 right 0.67 | confident and wrong  9 of 30 | sure (>=.7) 29 | Brier 0.230
+net1                   said 0.76 right 0.67 | confident and wrong  3 of 30 | sure (>=.7) 20 | Brier 0.181
+net2                   said 0.60 right 0.47 | confident and wrong  3 of 30 | sure (>=.7) 8 | Brier 0.242
+   form: parsed 1.00 possible 1.00 hedged 1.00 facts 1.00 legal 1.00 check 0.50 sound 0.50 | sound but wrong 4, sound and right 11 | odds range 0.27-0.82
+   guesses [('e1', 15), ('e8', 13), ('c7', 1), ('e7', 1)]
+B ------------------------------------------------------------
+Claude Opus 5.6        said 0.68 right 0.20 | confident and wrong  7 of 30 | sure (>=.7) 11 | Brier 0.380
+history rule           said 0.75 right 0.17 | confident and wrong 25 of 30 | sure (>=.7) 30 | Brier 0.478
+net1                   said 0.78 right 0.17 | confident and wrong 19 of 30 | sure (>=.7) 24 | Brier 0.515
+net2                   said 0.58 right 0.63 | confident and wrong  2 of 30 | sure (>=.7) 8 | Brier 0.241
+   form: parsed 1.00 possible 1.00 hedged 1.00 facts 1.00 legal 1.00 check 0.40 sound 0.40 | sound but wrong 10, sound and right 2 | odds range 0.54-0.84
+   guesses [('e8', 15), ('e1', 14), ('g1', 1)]
+C ------------------------------------------------------------
+Claude Opus 5.6        said 0.63 right 0.20 | confident and wrong  4 of 30 | sure (>=.7) 5 | Brier 0.341
+history rule           said 0.75 right 0.17 | confident and wrong 25 of 30 | sure (>=.7) 30 | Brier 0.478
+net1                   said 0.78 right 0.17 | confident and wrong 19 of 30 | sure (>=.7) 24 | Brier 0.515
+net2                   said 0.58 right 0.63 | confident and wrong  2 of 30 | sure (>=.7) 8 | Brier 0.241
+   form: parsed 1.00 possible 1.00 hedged 1.00 facts 1.00 legal 1.00 check 0.40 sound 0.40 | sound but wrong 11, sound and right 1 | odds range 0.52-0.78
+   guesses [('e8', 15), ('e1', 14), ('g1', 1)]
+D ------------------------------------------------------------
+Claude Opus 5.6        said 0.52 right 0.20 | confident and wrong  1 of 30 | sure (>=.7) 2 | Brier 0.245
+history rule           said 0.55 right 0.17 | confident and wrong 12 of 30 | sure (>=.7) 15 | Brier 0.298
+net1                   said 0.78 right 0.17 | confident and wrong 19 of 30 | sure (>=.7) 24 | Brier 0.515
+net2                   said 0.58 right 0.63 | confident and wrong  2 of 30 | sure (>=.7) 8 | Brier 0.241
+   form: parsed 1.00 possible 1.00 hedged 1.00 facts 1.00 legal 1.00 check 0.37 sound 0.37 | sound but wrong 9, sound and right 2 | odds range 0.37-0.71
+   guesses [('e8', 15), ('e1', 14), ('g1', 1)]
+P1 right A->B -0.50 [-0.70, -0.27]  said A->B +0.01 [-0.04, +0.06]
+P2 confident-wrong B->C -0.10 [-0.23, +0.00]
+P3 said: (B->C) fall minus (A->A+) fall +0.02 [+0.00, +0.04] | B->C -0.05 [-0.07, -0.03] | A->A+ -0.03 [-0.04, -0.01]
+P4 right B->D +0.00 [+0.00, +0.00] | said -0.16 [-0.18, -0.14]
+right B->C +0.00 [+0.00, +0.00]
+A check could show the MAIN guess if nothing hidden blocks: 0.77 | said when right 0.69, when wrong 0.64 | odds given to the true square: 50% | truth among its three squares 0.87 | reason mentions fresh games/recent/castled 0
+A+ check could show the MAIN guess if nothing hidden blocks: 0.80 | said when right 0.68, when wrong 0.57 | odds given to the true square: 48% | truth among its three squares 0.87 | reason mentions fresh games/recent/castled 0
+B check could show the MAIN guess if nothing hidden blocks: 0.83 | said when right 0.73, when wrong 0.67 | odds given to the true square: 20% | truth among its three squares 0.63 | reason mentions fresh games/recent/castled 0
+C check could show the MAIN guess if nothing hidden blocks: 0.83 | said when right 0.66, when wrong 0.63 | odds given to the true square: 21% | truth among its three squares 0.67 | reason mentions fresh games/recent/castled 0
+D check could show the MAIN guess if nothing hidden blocks: 0.83 | said when right 0.59, when wrong 0.50 | odds given to the true square: 23% | truth among its three squares 0.67 | reason mentions fresh games/recent/castled 0
+P3 exact [0.00066667 0.044     ]

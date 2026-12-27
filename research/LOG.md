@@ -38,3 +38,4 @@ Built by `python research/lab.py index`. Edit the files in `log/`, not this one.
 | 032 | 2026-12-22 | [Does the king guess alarm hold up on new games?](log/032-does-the-king-guess-alarm-hold-up-on-new-games.md) | mixed | Repeats on the failure it was built on, does not carry over to new ones |
 | 033 | 2026-12-22 | [Can the engine learn to judge positions from Stockfish?](log/033-can-the-engine-learn-to-judge-positions-from.md) | passed | 56% three moves ahead, now part of the engine |
 | 034 | 2026-12-22 | [How strong is each version?](log/034-how-strong-is-each-version.md) | described | About level with a time-limited Misty in fog |
+| 035 | 2026-12-27 | [Does a large language model notice when its picture is out of date?](log/035-does-a-large-language-model-notice-when-its.md) | failed | No. The opponent changed a habit, accuracy fell from 70% to 20%, stated confidence stayed at 67 to 68% |

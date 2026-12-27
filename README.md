@@ -15,7 +15,7 @@
 
 I use fog of war chess as a lab for that question. You see only the squares your pieces can reach, and you win by taking the king. My engine plays under the same fog, so it has to guess what is hidden and act on the guess. After each game I can check what it believed against what was true.
 
-Chess is the lab, not the subject. Large AI models never have all the information either, and people act on their answers. I want to know what it takes to get sound analysis from a system that can't see everything. Nothing here has been tested on large models. This is a small engine where a wrong belief can be measured.
+Chess is the lab, not the subject. Large AI models never have all the information either, and people act on their answers. I want to know what it takes to get sound analysis from a system that can't see everything. So far I have tested this on a small engine, where a wrong belief can be measured, and once on a large model.
 
 ![A real game: on the left what the engine sees, on the right the real board](assets/game.gif)
 
@@ -43,6 +43,8 @@ When its opponents started castling early, the engine's picture of them went out
 Training it again on current games helped: the updated engine scored 56.4% against the old one over 4,000 new games. Against Misty, an outside engine, it showed no gain. ([Details](research/log/017-the-networks-picture-of-the-opponent-was-out-of.md))
 
 The engine never flagged the problem. It came out of a separate study of recorded games, so I tried to build an alarm that would flag it. On new games it caught the failure it was built for in 85% of runs. Against two kinds of opponent it had never met, it caught 7% and 2%. **How a system can tell that its picture is out of date, in a case nobody prepared it for, is still open.** ([Details](research/log/032-does-the-king-guess-alarm-hold-up-on-new-games.md))
+
+One small test on a large model so far: when the opponent changed a habit, Claude Opus 5.6 stayed just as confident (67%, then 68%) and went from 70% right to 20%. Telling it that its information might be out of date lowered its confidence a little but never changed its answer. This was one model, one kind of change and 30 positions per condition, and Claude also wrote the test. ([Details](research/log/035-does-a-large-language-model-notice-when-its.md))
 
 ### 2. Seeing a little more can be worth a piece
 

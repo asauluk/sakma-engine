@@ -1,0 +1,12 @@
+[
+{"d6": "hidden", "f7": "enemy pawn", "f1": "empty", "b3": "own pawn", "e1": "own king", "c1": "hidden"},
+{"h7": "own pawn", "d1": "hidden", "h4": "own queen", "a2": "hidden", "f2": "enemy pawn", "e7": "empty"},
+{"g3": "own pawn", "h6": "enemy pawn", "d6": "hidden", "c5": "hidden", "a1": "own rook", "a4": "empty"},
+{"a8": "own rook", "d4": "hidden", "h3": "hidden", "c3": "enemy pawn", "b5": "empty", "d5": "own knight"},
+{"e3": "own pawn", "a5": "enemy pawn", "h1": "own rook", "a6": "empty", "g7": "hidden", "a7": "hidden"},
+{"a7": "own pawn", "b4": "empty", "h8": "own rook", "a4": "hidden", "f1": "hidden", "a5": "empty"},
+{"g1": "own knight", "d5": "empty", "c5": "hidden", "f7": "enemy pawn", "a5": "hidden", "g2": "own pawn"},
+{"d5": "own pawn", "f8": "own king", "b8": "empty", "e4": "hidden", "g4": "enemy queen", "c1": "hidden"},
+{"f8": "empty", "c5": "own pawn", "f3": "hidden", "f2": "hidden", "e4": "enemy pawn"},
+{"a5": "empty", "g7": "hidden", "a1": "empty", "c2": "own pawn", "d4": "own pawn", "a8": "hidden"}
+]
