@@ -27,12 +27,14 @@ h1{font:700 30px/1.2 Vollkorn,Georgia,serif;margin:0}header{display:flex;flex-wr
 fieldset{border:0;padding:0;margin:0 0 14px}legend{font-weight:700;padding:0;margin-bottom:6px}
 .opts{display:grid;gap:6px}.two{grid-template-columns:repeat(2,minmax(0,1fr))}.note{font-size:14px;line-height:1.35;margin-top:6px;min-height:38px}.opts label{display:grid;grid-template-columns:22px 1fr;gap:8px;padding:9px 12px;background:var(--panel);border-radius:8px;cursor:pointer;min-height:44px;align-items:center}.opts label:has(:checked){box-shadow:inset 0 0 0 2px var(--hot)}
 input{accent-color:var(--hot);width:18px;height:18px}
-.row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}.btn{font:600 16px Figtree,sans-serif;min-height:44px;padding:0 16px;border-radius:8px;border:0;background:#2b463d;color:var(--ink);cursor:pointer}.btn.go{background:var(--hot);color:#1b0d08}.btn:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:2px}.btn:disabled{opacity:.45;cursor:default}
-#replay{margin-bottom:16px}[hidden]{display:none!important}#ply{width:100%;height:28px}
-#rules{border-top:1px solid #2f4a41;padding-top:20px;display:grid;gap:20px 32px}
-/* wide windows: the board takes the height that is left under the title, so everything needed to play fits on one screen */
-@media(min-width:760px){main{--b:max(260px,min(720px,100vh - 156px,100vw - 372px));grid-template-columns:var(--b) minmax(300px,400px);justify-content:center}#msg{min-height:24px}#side{padding-top:4px}#rules{grid-column:1/-1;grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(min-width:760px) and (max-height:640px){main{--b:max(260px,min(100vh - 118px,100vw - 372px))}#sub{display:none}#msg{margin-top:4px}fieldset,.row{margin-bottom:8px}.opts label,.btn{min-height:38px;padding-block:5px}.note{min-height:0}}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}.btn{font:600 16px Figtree,sans-serif;min-height:44px;padding:0 14px;border-radius:8px;border:0;background:#2b463d;color:var(--ink);cursor:pointer}.btn.go{background:var(--hot);color:#1b0d08}.btn:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:2px}.btn:disabled{opacity:.45;cursor:default}
+#replay{margin-bottom:16px}[hidden]{display:none!important}#ply{width:100%;height:28px;display:block;margin:0 0 4px}.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0}.three .btn{padding-inline:4px}#promo .btn{padding-inline:12px}#promo span{flex-basis:100%}
+dialog{border:0;border-radius:12px;padding:20px 24px 24px;width:min(760px,calc(100vw - 32px));max-height:calc(100vh - 32px);overflow:auto;background:var(--panel);color:var(--ink)}dialog::backdrop{background:#000a}
+#rules{display:grid;gap:20px 32px;margin-bottom:20px}
+/* wide windows: title, board, settings and replay always fit in the window, so the page never scrolls */
+@media(min-width:760px){main{--b:max(260px,min(760px,100vh - 136px,100vw - 402px));grid-template-columns:var(--b) minmax(330px,400px);justify-content:center;padding-bottom:12px}#msg{min-height:24px}#side{padding-top:4px}#rules{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:760px) and (max-height:700px){main{--b:max(260px,min(100vh - 104px,100vw - 402px));padding-top:8px}#sub{display:none}#msg{margin-top:4px}#side{padding-top:0}fieldset,.row,#replay{margin-bottom:8px}.opts label,.btn{min-height:36px;padding-block:4px}legend{margin-bottom:3px}.note{min-height:0;margin-top:4px}#ply{height:22px}}
+@media(min-width:760px) and (max-height:580px){.note{display:none}}
 ul{margin:0;padding-left:20px;color:var(--soft)}li{margin:3px 0}
 </style></head><body><main>
 <section><header><h1>Fog of war chess</h1><p id="brand"><a href="https://github.com/asauluk/sakma-engine"><img src="icon.svg" alt="" width="28" height="28">Project Sakma</a></p></header><p id="sub">You see only the squares your pieces can move to. Capture the king to win.</p>
@@ -40,17 +42,18 @@ ul{margin:0;padding-left:20px;color:var(--soft)}li{margin:3px 0}
 <div id="board" aria-label="Chess board"></div></section>
 <aside id="side">
 <div id="promo" class="row" hidden></div>
-<div class="row"><button class="btn go" id="new">New game</button><button class="btn" id="resign">Resign</button><button class="btn" id="copy">Copy game</button></div>
-<div id="replay" hidden><h2>Replay with the fog lifted</h2><input type="range" id="ply" min="0" value="0" aria-label="Move in the game">
-<div class="row"><button class="btn" id="v0">Everything</button><button class="btn" id="v1">What you saw</button><button class="btn" id="v2">What the enemy saw</button></div></div>
+<div class="row"><button class="btn go" id="new">New game</button><button class="btn" id="resign">Resign</button><button class="btn" id="copy">Copy</button><button class="btn" id="help">Rules</button></div>
+<div id="replay" hidden><b>Replay with the fog lifted</b><input type="range" id="ply" min="0" value="0" aria-label="Move in the game">
+<div class="row three"><button class="btn" id="v0">Everything</button><button class="btn" id="v1">You saw</button><button class="btn" id="v2">Enemy saw</button></div></div>
 <fieldset><legend>You play</legend><div class="opts two"><label><input type="radio" name="col" value="1" checked>White</label><label><input type="radio" name="col" value="-1">Black</label></div></fieldset>
 <fieldset><legend>Level</legend><div class="opts two" id="levels"></div><p class="note" id="levelsnote"></p></fieldset>
 <fieldset><legend>Enemy style</legend><div class="opts two" id="styles"></div><p class="note" id="stylesnote"></p></fieldset>
 <div class="opts"><label><input type="checkbox" id="guess"><span>Show what the enemy guesses about you</span></label><label><input type="checkbox" id="kmap"><span>Show where the enemy thinks your king is</span></label></div>
 </aside>
-<div id="rules"><div><h2>How it differs from chess</h2><ul><li>There is no check. If your king can be taken, nobody warns you, and nobody warns the enemy either.</li><li>If you attack the enemy king, you see it. The enemy sees your attacker only if one of its own pieces could move to that square.</li><li>A “?” marks a square where a hidden enemy piece must be, such as one blocking your pawn.</li><li>You may castle through danger, or walk into it.</li><li>No legal move, threefold repetition and 50 quiet moves are draws.</li></ul></div>
-<div><h2>The two hints</h2><ul><li><b>What the enemy guesses about you.</b> The number on each of your pieces is how sure the enemy is that it stands there. This is a hint: 100 means it can see the piece.</li><li><b>Where the enemy thinks your king is.</b> Darker red means more likely. Also works in the replay.</li></ul></div></div>
 </main>
+<dialog id="help_d" aria-label="Rules and hints"><div id="rules"><div><h2>How it differs from chess</h2><ul><li>There is no check. If your king can be taken, nobody warns you, and nobody warns the enemy either.</li><li>If you attack the enemy king, you see it. The enemy sees your attacker only if one of its own pieces could move to that square.</li><li>A “?” marks a square where a hidden enemy piece must be, such as one blocking your pawn.</li><li>You may castle through danger, or walk into it.</li><li>No legal move, threefold repetition and 50 quiet moves are draws.</li></ul></div>
+<div><h2>The two hints</h2><ul><li><b>What the enemy guesses about you.</b> The number on each of your pieces is how sure the enemy is that it stands there. This is a hint: 100 means it can see the piece.</li><li><b>Where the enemy thinks your king is.</b> Darker red means more likely. Also works in the replay.</li></ul></div></div>
+<button class="btn go" id="help_x">Back to the game</button></dialog>
 <script src="engine.js"></script>
 <script>{
 const $=i=>document.getElementById(i),store={get(){try{return JSON.parse(localStorage.getItem('sakma1'))}catch(e){return null}},set(v){try{localStorage.setItem('sakma1',JSON.stringify(v))}catch(e){}}};
@@ -89,7 +92,7 @@ function draw(){
  $('replay').hidden=!done;$('resign').disabled=done||!moves.length;$('copy').disabled=!moves.length;['v0','v1','v2'].forEach((x,i)=>$(x).classList.toggle('go',i===mode))}
 const say=t=>$('msg').textContent=t;
 function save(){store.set({moves,W,style,level,resigned})}
-function finish(){over=true;res=resigned?-W:E.g_res();mode=0;$('ply').max=moves.length;$('ply').value=moves.length;say(res===W?'You captured the king. You win.':res?resigned?'You resigned. The fog is lifted.':'The enemy captured your king. See how it got there in the replay.':'Draw. See what you both missed in the replay.')}
+function finish(){over=true;res=resigned?-W:E.g_res();mode=0;$('ply').max=moves.length;$('ply').value=moves.length;say(res===W?'You captured the king. You win.':res?resigned?'You resigned. The fog is lifted.':'The enemy captured your king. You lose.':'Draw. See what you both missed in the replay.')}
 function step(i){const before=board();const m=legal().find(x=>x.i===i);const cap=before[m.t];moves.push(i);E.g_play(i);last=m.t;save();return{m,cap}}
 function mine(i){const{m,cap}=step(i);sel=-1;$('promo').hidden=true;if(E.g_over()){finish();draw();return}busy=true;say(cap?`You took a ${NAME[Math.abs(cap)]}. The enemy is thinking…`:'The enemy is thinking…');draw();setTimeout(enemy,260)}
 function enemy(){new Float32Array(E.memory.buffer,ptr,27).set([...STY[style][2],.004,.03,0,STY[style][3]||0,STY[style][4]||0,STY[style][5]||0,0,0,0,0,0,0,0,0,0,0,0,8,level?0:2,level?0:-200,0,level?0:.5,0]);
@@ -97,9 +100,10 @@ function enemy(){new Float32Array(E.memory.buffer,ptr,27).set([...STY[style][2],
  say(cap?`The enemy took your ${NAME[Math.abs(cap)]} on ${sq(m.t)}. Your move.`:moves.length<2?'The enemy has moved. Your move.':'Your move.');if(!view(W)[0][m.t])last=-1;draw()}
 function start(){moves=[];over=false;resigned=false;sel=-1;busy=false;last=-1;mode=0;W=+document.querySelector('[name=col]:checked').value;$('promo').hidden=true;E.g_new();save();say('Your move.');if(W<0){busy=true;say('The enemy is thinking…');setTimeout(enemy,260)}draw()}
 $('board').onclick=e=>{const el=e.target.closest('button');if(!el||busy||over||E.g_stm()!==W)return;const q=+el.dataset.q,L=legal(),t=L.filter(m=>m.f===sel&&m.t===q);
- $('promo').hidden=true;if(t.length>1){$('promo').innerHTML='<span style="align-self:center">Promote to</span>'+t.map(m=>`<button class="btn" data-i="${m.i}">${NAME[m.p]}</button>`).join('');$('promo').hidden=false;return}
+ $('promo').hidden=true;if(t.length>1){$('promo').innerHTML='<span>Promote to</span>'+t.map(m=>`<button class="btn" data-i="${m.i}">${NAME[m.p]}</button>`).join('');$('promo').hidden=false;return}
  if(t.length){mine(t[0].i);return}sel=q!==sel&&L.some(m=>m.f===q)?q:-1;draw()};
 $('promo').onclick=e=>{const i=e.target.dataset.i;if(i!==undefined)mine(+i)};
+$('help').onclick=()=>$('help_d').showModal();$('help_x').onclick=()=>$('help_d').close();$('help_d').onclick=e=>{if(e.target===$('help_d'))$('help_d').close()};
 $('new').onclick=start;$('resign').onclick=()=>{if(busy)return;resigned=true;save();finish();draw()};
 $('guess').onchange=$('kmap').onchange=draw;$('ply').oninput=()=>{rebuild(+$('ply').value);last=-1;draw()};['v0','v1','v2'].forEach((x,i)=>$(x).onclick=()=>{mode=i;draw()});
 $('copy').onclick=async()=>{const n=over?moves.length:0;if(!over){say('Finish the game first, then copy it.');return}E.g_new();const o=[];for(const i of moves){const m=legal().find(x=>x.i===i);o.push(sq(m.f)+sq(m.t)+LET[m.p].toLowerCase());E.g_play(i)}rebuild(+$('ply').value);
