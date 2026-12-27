@@ -38,7 +38,7 @@ After the game you can lift the fog and see what each side missed.
 
 ### 1. The engine was confidently wrong and didn't know it
 
-When its opponents started castling early, the engine's picture of them went out of date. It was 74% sure of the enemy king's square on average and right 23% of the time. Its own confidence never showed a problem. ([Details](research/log/030-can-an-alarm-tell-when-the-guess-is-out-of-date.md))
+When its opponents started castling early, the engine's picture of them went out of date. When it was fairly sure where the enemy king was (45 to 95%), it averaged 74% confidence and was right 23% of the time. Its own confidence never showed a problem. ([Details](research/log/030-can-an-alarm-tell-when-the-guess-is-out-of-date.md))
 
 Training it again on current games helped: the updated engine scored 56.4% against the old one over 4,000 new games. Against Misty, an outside engine, it showed no gain. ([Details](research/log/017-the-networks-picture-of-the-opponent-was-out-of.md))
 
@@ -48,7 +48,7 @@ The engine never flagged the problem. It came out of a separate study of recorde
 
 This part builds on work by Australian defence researchers. In 2003 a group of them (Smet, Calbert, Scholz and others) used chess to ask what matters more: material, tempo or thinking further ahead. In [2005](https://www.mssanz.org.au/modsim05/papers/scholz.pdf) (Scholz, Hengst, Calbert and others) they went on to hidden pieces and machine learning.
 
-I started with one of their numbers. They report that looking one move deeper scores 85 to 98%. My engine got 82 to 88%, which is close. I have read only the abstract of the 2003 paper, so my set-up may differ from theirs and this is not a replication.
+I started with one of their numbers. They report an advantage of 85 to 98% from looking one move deeper. In my own set-up the deeper side scored 82 to 88% of the points, counting a draw as half, which is close. I have read only the abstract of the 2003 paper, so my set-up may differ from theirs and this is not a replication.
 
 Then I asked what seeing is worth. In my engine's games, seeing about 5% of the hidden squares makes up for a missing knight, 9% for a rook and 17% for a queen. These numbers belong to this engine and these games. I haven't checked them with another engine. ([Details](research/log/004-how-much-sight-makes-up-for-a-missing-piece.md))
 

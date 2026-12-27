@@ -10,7 +10,7 @@ Rules written first (PLAN.md), thresholds and scoring code frozen before the tes
 | All three | | Failed | 45% |
 | P4 The engine's own doubt gives no warning of the past failure | It never fired | Passed | 55% |
 
-**The problem itself is confirmed.** Old network against castling opponents: on average 74% sure of the king's square, right 23% of the time. Its doubt did not rise, and its score stayed at 50%.
+**The problem itself is confirmed.** Old network against castling opponents: when it was fairly sure of the king's square (45 to 95%), it averaged 74% confidence and was right 23% of the time (7,108 guesses). Over every guess above 45% it was 83% and 48%. Its doubt did not rise, and its score stayed at 50%.
 
 | Opponent change | Truly stale (rise in unexpected error) | Alarm within 100 games | Result alarm | Own doubt |
 |---|---|---|---|---|
