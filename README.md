@@ -21,6 +21,8 @@ Chess is the lab, not the subject. Large AI models never have all the informatio
 
 *A real game against the first version, won in seven moves. Red marks where the engine thinks the enemy king is. When the king castles out of sight, the engine stays sure of the old square until a line opens and it sees the king.*
 
+**Current strength, normal chess:** about 1826 on the Lichess blitz scale when it looks five moves ahead (95% range 1784 to 1882), and about 1605 when it looks three moves ahead (1570 to 1644). These are my estimates from 300 games each against open-source Maia bots, played on 2026-12-22, with the bots' Lichess ratings read on 2026-12-24. A second opinion from Stockfish 16 at limited strength puts the five-move version at about 1745 (1719 to 1771, 800 games), measured before the judge network was added. These are not a rating on Lichess or Chess.com. Fog of war has its own ladder, where the first version is 1000 and the current one 1175, and that scale cannot be compared with these. [How it is measured](research/log/034-how-strong-is-each-version.md)
+
 ## Play it
 
 **[Play in your browser](https://asauluk.github.io/sakma-engine/)**. Nothing to install. It works on a phone too.
